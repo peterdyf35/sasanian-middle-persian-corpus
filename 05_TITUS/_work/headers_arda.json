@@ -1,0 +1,2229 @@
+[
+ {
+  "file": "arda_arda001.htm",
+  "title": "Ardā Virāz Nāmag",
+  "labels": {
+   "Chapter": "1",
+   "Book": "AV"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": "Data entry by P . Vavroušek , Prague 1995",
+  "version": "Jost Gippert , Frankfurt a/M , 28.2.1998 / 22.6.1998 / 26.9.1999 / 24.6.2000 / 23.11.2002 / 9.12.2008",
+  "version_dates": [
+   "28.2.1998",
+   "22.6.1998",
+   "26.9.1999",
+   "24.6.2000",
+   "23.11.2002",
+   "9.12.2008"
+  ],
+  "last_change": "9.12.2008",
+  "sentences": 22,
+  "lines_ms": 0,
+  "lines_ed": 64,
+  "words": 949,
+  "first_words": "ēdōn gōwēnd kū ēw-bār ahlaw zardušt",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Book: AV   Ardā Virāz Nāmag Data entry by P . Vavroušek , Prague 1995; TITUS version by Jost Gippert , Frankfurt a/M , 28.2.1998 / 22.6.1998 / 26.9.1999 / 24.6.2000 / 23.11.2002 / 9.12.2008 [References as to chapters and sentences were added in accordance with the edition by P . Gignoux . J .G .] Page of edition: 1   Chapter: 1     Line of edition: 1       pad nām ī yazdān Line of edition: 2"
+ },
+ {
+  "file": "arda_arda002.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "2",
+   "Part No": "2"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 19,
+  "lines_ms": 0,
+  "lines_ed": 44,
+  "words": 678,
+  "first_words": "ud ōy wirāz rāy haft xwah",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 2 Chapter: 2"
+ },
+ {
+  "file": "arda_arda003.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "3",
+   "Part No": "3"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 14,
+  "lines_ms": 0,
+  "lines_ed": 30,
+  "words": 468,
+  "first_words": "ud ruwān ī ōy wirāz az tan ō čagād ī dāidīg",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 3 Chapter: 3     Line of edition: 8"
+ },
+ {
+  "file": "arda_arda004.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "4",
+   "Part No": "4"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 14,
+  "lines_ms": 0,
+  "lines_ed": 47,
+  "words": 718,
+  "first_words": "u-š ēdōn framūd nibištan kū pad ān ī fradom",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 4 Chapter: 4     Line of edition: 18"
+ },
+ {
+  "file": "arda_arda005.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "5",
+   "Part No": "5"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 9,
+  "lines_ms": 0,
+  "lines_ed": 26,
+  "words": 439,
+  "first_words": "pas ān činwad-puhl noh nēzag pahnāy",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 5 Chapter: 5"
+ },
+ {
+  "file": "arda_arda006.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "6",
+   "Part No": "6"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 14,
+  "words": 239,
+  "first_words": "gyāg-ē frāz mad ham u-m dīd ruwān ī",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 6 Chapter: 6     Line of edition: 11"
+ },
+ {
+  "file": "arda_arda007.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "7",
+   "Part No": "7"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 12,
+  "words": 207,
+  "first_words": "ud pas",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 7 Chapter: 7"
+ },
+ {
+  "file": "arda_arda008.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "8",
+   "Part No": "8"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 9,
+  "words": 178,
+  "first_words": "ka",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 8 Chapter: 8"
+ },
+ {
+  "file": "arda_arda009.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "9",
+   "Part No": "9"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 11,
+  "words": 181,
+  "first_words": "ka sidīgar gām frāz niham pad huwaršt",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 9 Chapter: 9     Line of edition: 6"
+ },
+ {
+  "file": "arda_arda010.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "10",
+   "Part No": "10"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 8,
+  "lines_ms": 0,
+  "lines_ed": 18,
+  "words": 318,
+  "first_words": "čahārom gām frāz niham",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 10 Chapter: 10"
+ },
+ {
+  "file": "arda_arda011.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "11",
+   "Part No": "11"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 8,
+  "lines_ms": 0,
+  "lines_ed": 19,
+  "words": 313,
+  "first_words": "ud pas ul",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 11 Chapter: 11"
+ },
+ {
+  "file": "arda_arda012.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "12",
+   "Part No": "12"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 13,
+  "lines_ms": 0,
+  "lines_ed": 21,
+  "words": 337,
+  "first_words": "u-m gyāg-ē frāz mad ham ud dīd ān ī",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 12 Chapter: 12     Line of edition: 14"
+ },
+ {
+  "file": "arda_arda013.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "13",
+   "Part No": "13"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 15,
+  "words": 255,
+  "first_words": "u-m dīd ruwān ī awēšān nārīgān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 13 Chapter: 13"
+ },
+ {
+  "file": "arda_arda014.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "14",
+   "Part No": "14"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 11,
+  "lines_ms": 0,
+  "lines_ed": 25,
+  "words": 399,
+  "first_words": "u-m",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 14 Chapter: 14"
+ },
+ {
+  "file": "arda_arda015.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "15",
+   "Part No": "15"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 10,
+  "lines_ms": 0,
+  "lines_ed": 29,
+  "words": 467,
+  "first_words": "u-m",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 15 Chapter: 15"
+ },
+ {
+  "file": "arda_arda016.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "16",
+   "Part No": "16"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 7,
+  "lines_ms": 0,
+  "lines_ed": 18,
+  "words": 309,
+  "first_words": "pas srōš-ahlaw",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 16 Chapter: 16"
+ },
+ {
+  "file": "arda_arda017.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "17",
+   "Part No": "17"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 18,
+  "lines_ms": 0,
+  "lines_ed": 44,
+  "words": 716,
+  "first_words": "u-m did-iz abāz ō činwad-puhl āmad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 17 Chapter: 17"
+ },
+ {
+  "file": "arda_arda018.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "18",
+   "Part No": "18"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 9,
+  "lines_ms": 0,
+  "lines_ed": 17,
+  "words": 302,
+  "first_words": "ud pas srōš-ahlaw",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 18 Chapter: 18"
+ },
+ {
+  "file": "arda_arda019.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "19",
+   "Part No": "19"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 9,
+  "words": 174,
+  "first_words": "gyāg-ē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 19 Chapter: 19"
+ },
+ {
+  "file": "arda_arda020.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "20",
+   "Part No": "20"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 148,
+  "first_words": "gyāg-ē frāz mad ham u-m dīd ruwān ī",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 20 Chapter: 20     Line of edition: 13"
+ },
+ {
+  "file": "arda_arda021.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "21",
+   "Part No": "21"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 125,
+  "first_words": "u-m dīd ruwān ī mard-ē kē-š kamāl Page of edition: 25",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 21 Chapter: 21"
+ },
+ {
+  "file": "arda_arda022.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "22",
+   "Part No": "22"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 149,
+  "first_words": "u-m dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 22 Chapter: 22"
+ },
+ {
+  "file": "arda_arda023.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "23",
+   "Part No": "23"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 11,
+  "words": 209,
+  "first_words": "u-m dīd ruwān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 23 Chapter: 23"
+ },
+ {
+  "file": "arda_arda024.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "24",
+   "Part No": "24"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 139,
+  "first_words": "u-m dīd ruwān ī zan-ē kē pad pestān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 24 Chapter: 24"
+ },
+ {
+  "file": "arda_arda025.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "25",
+   "Part No": "25"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 145,
+  "first_words": "u-m dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 25 Chapter: 25"
+ },
+ {
+  "file": "arda_arda026.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "26",
+   "Part No": "26"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 134,
+  "first_words": "u-m dīd ruwān ī zan-ē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 26 Chapter: 26"
+ },
+ {
+  "file": "arda_arda027.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "27",
+   "Part No": "27"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 163,
+  "first_words": "u-m dīd ruwān ī mard-ē kē pad kabīz ud dōlag xāk",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 27 Chapter: 27"
+ },
+ {
+  "file": "arda_arda028.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "28",
+   "Part No": "28"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 151,
+  "first_words": "u-m dīd ruwān ī mard-ē kē-š",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 28 Chapter: 28     Line of edition: 9"
+ },
+ {
+  "file": "arda_arda029.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "29",
+   "Part No": "29"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 143,
+  "first_words": "u-m dīd ruwān ī mard-ē kē uzwān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 29 Chapter: 29"
+ },
+ {
+  "file": "arda_arda030.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "30",
+   "Part No": "30"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 130,
+  "first_words": "u-m dīd ruwān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 30 Chapter: 30"
+ },
+ {
+  "file": "arda_arda031.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "31",
+   "Part No": "31"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 154,
+  "first_words": "u-m dīd ruwān ī mard-ē kē sar tā pāy",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 31 Chapter: 31"
+ },
+ {
+  "file": "arda_arda032.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "32",
+   "Part No": "32"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 160,
+  "first_words": "u-m",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 32 Chapter: 32"
+ },
+ {
+  "file": "arda_arda033.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "33",
+   "Part No": "33"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 120,
+  "first_words": "u-m dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 33 Chapter: 33"
+ },
+ {
+  "file": "arda_arda034.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "34",
+   "Part No": "34"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 141,
+  "first_words": "u-m dīd ruwān ī zan-ē kē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 34 Chapter: 34"
+ },
+ {
+  "file": "arda_arda035.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "35",
+   "Part No": "35"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 4,
+  "words": 110,
+  "first_words": "u-m",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 35 Chapter: 35"
+ },
+ {
+  "file": "arda_arda036.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "36",
+   "Part No": "36"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 149,
+  "first_words": "u-m dīd ruwān ī mard-ē kē andar dušox pad ēwēnag ī mār-ē ī",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 36 Chapter: 36     Line of edition: 18"
+ },
+ {
+  "file": "arda_arda037.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "37",
+   "Part No": "37"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 151,
+  "first_words": "u-m dīd ruwān ī mardōm-ē čand ud zan-ē čand kē-šān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 37 Chapter: 37"
+ },
+ {
+  "file": "arda_arda038.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "38",
+   "Part No": "38"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 156,
+  "first_words": "u-m dīd ruwān ī mard-ē kē gōšt ud",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 38 Chapter: 38"
+ },
+ {
+  "file": "arda_arda039.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "39",
+   "Part No": "39"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 135,
+  "first_words": "u-m",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 39 Chapter: 39"
+ },
+ {
+  "file": "arda_arda040.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "40",
+   "Part No": "40"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 150,
+  "first_words": "u-m dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 40 Chapter: 40"
+ },
+ {
+  "file": "arda_arda041.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "41",
+   "Part No": "41"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 160,
+  "first_words": "u-m",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 41 Chapter: 41"
+ },
+ {
+  "file": "arda_arda042.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "42",
+   "Part No": "42"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 135,
+  "first_words": "u-m dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 42 Chapter: 42"
+ },
+ {
+  "file": "arda_arda043.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "43",
+   "Part No": "43"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 139,
+  "first_words": "u-m dīd ruwān ī mard-ē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 43 Chapter: 43"
+ },
+ {
+  "file": "arda_arda044.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "44",
+   "Part No": "44"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 144,
+  "first_words": "u-m dīd ruwān ī zan-ē kē pad pestān ī xwēš",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 44 Chapter: 44     Line of edition: 12"
+ },
+ {
+  "file": "arda_arda045.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "45",
+   "Part No": "45"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 123,
+  "first_words": "u-m",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 45 Chapter: 45"
+ },
+ {
+  "file": "arda_arda046.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "46",
+   "Part No": "46"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 145,
+  "first_words": "u-m",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 46 Chapter: 46"
+ },
+ {
+  "file": "arda_arda047.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "47",
+   "Part No": "47"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 160,
+  "first_words": "u-m dīd was",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 47 Chapter: 47"
+ },
+ {
+  "file": "arda_arda048.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "48",
+   "Part No": "48"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 165,
+  "first_words": "u-m dīd ruwān ī",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 48 Chapter: 48"
+ },
+ {
+  "file": "arda_arda049.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "49",
+   "Part No": "49"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 9,
+  "words": 183,
+  "first_words": "u-m dīd ruwān ī mard-ē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 49 Chapter: 49"
+ },
+ {
+  "file": "arda_arda050.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "50",
+   "Part No": "50"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 144,
+  "first_words": "u-m dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 50 Chapter: 50"
+ },
+ {
+  "file": "arda_arda051.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "51",
+   "Part No": "51"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 127,
+  "first_words": "u-m dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 51 Chapter: 51"
+ },
+ {
+  "file": "arda_arda052.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "52",
+   "Part No": "52"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 140,
+  "first_words": "u-m dīd ruwān ī mard-ē kē *pad-iz *šēbāg tigr ud sang",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 52 Chapter: 52     Line of edition: 7"
+ },
+ {
+  "file": "arda_arda053.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "53",
+   "Part No": "53"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 12,
+  "words": 237,
+  "first_words": "ud pas",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 53 Chapter: 53"
+ },
+ {
+  "file": "arda_arda054.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "54",
+   "Part No": "54"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 13,
+  "words": 250,
+  "first_words": "u-m dīd ān ī sēǰōmand",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 54 Chapter: 54"
+ },
+ {
+  "file": "arda_arda055.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "55",
+   "Part No": "55"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 14,
+  "words": 255,
+  "first_words": "ēg-im dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 55 Chapter: 55"
+ },
+ {
+  "file": "arda_arda056.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "56",
+   "Part No": "56"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 114,
+  "first_words": "ēg-im dīd ruwān ī awēšān kē-šān mārān gazīd ud",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 56 Chapter: 56     Line of edition: 12"
+ },
+ {
+  "file": "arda_arda057.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "57",
+   "Part No": "57"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 130,
+  "first_words": "u-m dīd ruwān ī zanān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 57 Chapter: 57"
+ },
+ {
+  "file": "arda_arda058.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "58",
+   "Part No": "58"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 146,
+  "first_words": "ēg-im dīd ruwān ī mard-ē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 58 Chapter: 58"
+ },
+ {
+  "file": "arda_arda059.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "59",
+   "Part No": "59"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 137,
+  "first_words": "u-m dīd ruwān ī zan-ē kē hamē griyist ud",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 59 Chapter: 59     Line of edition: 8"
+ },
+ {
+  "file": "arda_arda060.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "60",
+   "Part No": "60"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 179,
+  "first_words": "u-m dīd ruwān ī mard-ē kē tan andar dēg-ē rōyēn kard",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 60 Chapter: 60     Line of edition: 14"
+ },
+ {
+  "file": "arda_arda061.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "61",
+   "Part No": "61"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 154,
+  "first_words": "u-m dīd ruwān ī awēšān druwandān kē-šān be ōbārd ud rīd ud did-iz",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 61 Chapter: 61     Line of edition: 2"
+ },
+ {
+  "file": "arda_arda062.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "62",
+   "Part No": "62"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 145,
+  "first_words": "u-m dīd ruwān ī zan-ē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 62 Chapter: 62"
+ },
+ {
+  "file": "arda_arda063.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "63",
+   "Part No": "63"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 9,
+  "words": 185,
+  "first_words": "u-m dīd ruwān ī zan-ē kē pad uzwān brēzan-ē *ī garm",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 63 Chapter: 63     Line of edition: 15"
+ },
+ {
+  "file": "arda_arda064.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "64",
+   "Part No": "64"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 7,
+  "lines_ms": 0,
+  "lines_ed": 13,
+  "words": 252,
+  "first_words": "u-m dīd ruwān ī zan-ē kē griyān ud brāmān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 64 Chapter: 64"
+ },
+ {
+  "file": "arda_arda065.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "65",
+   "Part No": "65"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 163,
+  "first_words": "u-m dīd ruwān-ē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 65 Chapter: 65"
+ },
+ {
+  "file": "arda_arda066.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "66",
+   "Part No": "66"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 124,
+  "first_words": "u-m dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 66 Chapter: 66"
+ },
+ {
+  "file": "arda_arda067.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "67",
+   "Part No": "67"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 190,
+  "first_words": "u-m dīd ruwān ī mard-ē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 67 Chapter: 67"
+ },
+ {
+  "file": "arda_arda068.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "68",
+   "Part No": "68"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 12,
+  "lines_ms": 0,
+  "lines_ed": 24,
+  "words": 435,
+  "first_words": "u-m dīd ruwān ī mard-ē ud zan-ē kē-šān ān mard ō wahišt ud ān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 68 Chapter: 68     Line of edition: 17"
+ },
+ {
+  "file": "arda_arda069.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "69",
+   "Part No": "69"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 10,
+  "words": 210,
+  "first_words": "u-m dīd ruwān ī zanān kē-šān mēx ī dārēn andar har dō",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 69 Chapter: 69     Page of edition: 43     Line of edition: 1"
+ },
+ {
+  "file": "arda_arda070.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "70",
+   "Part No": "70"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 10,
+  "words": 188,
+  "first_words": "u-m dīd ruwān ī zanān kē-šān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 70 Chapter: 70"
+ },
+ {
+  "file": "arda_arda071.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "71",
+   "Part No": "71"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 174,
+  "first_words": "u-m dīd Page of edition: 44",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 71 Chapter: 71"
+ },
+ {
+  "file": "arda_arda072.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "72",
+   "Part No": "72"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 158,
+  "first_words": "u-m dīd ruwān ī zanān kē-šān daštān ī xwēš hamē xward",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 72 Chapter: 72     Line of edition: 9"
+ },
+ {
+  "file": "arda_arda073.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "73",
+   "Part No": "73"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 9,
+  "words": 162,
+  "first_words": "u-m dīd ruwān ī zanān kē-šān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 73 Chapter: 73"
+ },
+ {
+  "file": "arda_arda074.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "74",
+   "Part No": "74"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 123,
+  "first_words": "u-m dīd ruwān ī awēšān kē-šān nigūnsār",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 74 Chapter: 74"
+ },
+ {
+  "file": "arda_arda075.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "75",
+   "Part No": "75"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 151,
+  "first_words": "u-m dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 75 Chapter: 75"
+ },
+ {
+  "file": "arda_arda076.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "76",
+   "Part No": "76"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 181,
+  "first_words": "u-m dīd ruwān ī zanān kē-šān pad xwēš dast ud xwēš",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 76 Chapter: 76     Line of edition: 18"
+ },
+ {
+  "file": "arda_arda077.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "77",
+   "Part No": "77"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 9,
+  "words": 181,
+  "first_words": "ēg-im dīd ruwānān kē-šān pušt ud dast ud pāy rēš dāšt",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 77 Chapter: 77     Line of edition: 6"
+ },
+ {
+  "file": "arda_arda078.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "78",
+   "Part No": "78"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 180,
+  "first_words": "ēg-im dīd ruwān ī zan-ē kē pad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 78 Chapter: 78"
+ },
+ {
+  "file": "arda_arda079.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "79",
+   "Part No": "79"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 160,
+  "first_words": "ēg-im dīd ruwān ī mard-ē kē-š",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 79 Chapter: 79"
+ },
+ {
+  "file": "arda_arda080.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "80",
+   "Part No": "80"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 157,
+  "first_words": "ēg-im dīd ruwān ē-čand kē-šān nigūn/sār",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 80 Chapter: 80"
+ },
+ {
+  "file": "arda_arda081.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "81",
+   "Part No": "81"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 160,
+  "first_words": "ēg-im",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 81 Chapter: 81"
+ },
+ {
+  "file": "arda_arda082.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "82",
+   "Part No": "82"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 121,
+  "first_words": "ēg-im dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 82 Chapter: 82"
+ },
+ {
+  "file": "arda_arda083.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "83",
+   "Part No": "83"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 4,
+  "words": 116,
+  "first_words": "ēg-im dīd ruwān ī zan-ē kē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 83 Chapter: 83"
+ },
+ {
+  "file": "arda_arda084.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "84",
+   "Part No": "84"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 6,
+  "words": 132,
+  "first_words": "ēg-im",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 84 Chapter: 84"
+ },
+ {
+  "file": "arda_arda085.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "85",
+   "Part No": "85"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 155,
+  "first_words": "ēg-im dīd ruwān ī",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 85 Chapter: 85"
+ },
+ {
+  "file": "arda_arda086.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "86",
+   "Part No": "86"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 3,
+  "words": 112,
+  "first_words": "ēg-im dīd ruwān ī zan-ē kē mār-ē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 86 Chapter: 86"
+ },
+ {
+  "file": "arda_arda087.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "87",
+   "Part No": "87"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 159,
+  "first_words": "ēg-im dīd ruwān ī zan-ē kē pad šānag ī āhanēn tan ud rōy ī xwēš hamē randīd ud pad pestān kōf ī āhanēn hamē kand",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 87 Chapter: 87"
+ },
+ {
+  "file": "arda_arda088.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "88",
+   "Part No": "88"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 148,
+  "first_words": "ēg-im dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 88 Chapter: 88"
+ },
+ {
+  "file": "arda_arda089.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "89",
+   "Part No": "89"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 7,
+  "lines_ms": 0,
+  "lines_ed": 11,
+  "words": 242,
+  "first_words": "ēg-im dīd ruwān i awēšān kē andar dušox Page of edition: 50",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 89 Chapter: 89"
+ },
+ {
+  "file": "arda_arda090.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "90",
+   "Part No": "90"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 122,
+  "first_words": "ēg-im dīd ruwān [ī] awēšān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 90 Chapter: 90"
+ },
+ {
+  "file": "arda_arda091.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "91",
+   "Part No": "91"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 8,
+  "words": 167,
+  "first_words": "ēg-im dīd ruwān ī mard-ē kē",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 91 Chapter: 91"
+ },
+ {
+  "file": "arda_arda092.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "92",
+   "Part No": "92"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 119,
+  "first_words": "ēg-im",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 92 Chapter: 92"
+ },
+ {
+  "file": "arda_arda093.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "93",
+   "Part No": "93"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 158,
+  "first_words": "u-m dīd ruwān ī awēšān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 93 Chapter: 93"
+ },
+ {
+  "file": "arda_arda094.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "94",
+   "Part No": "94"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 147,
+  "first_words": "ēg-im dīd ruwān ī awēšān *zanān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 94 Chapter: 94"
+ },
+ {
+  "file": "arda_arda095.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "95",
+   "Part No": "95"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 146,
+  "first_words": "ēg-im",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 95 Chapter: 95"
+ },
+ {
+  "file": "arda_arda096.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "96",
+   "Part No": "96"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 153,
+  "first_words": "ēg-im dīd ruwān ī mard-ē kē uzwān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 96 Chapter: 96"
+ },
+ {
+  "file": "arda_arda097.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "97",
+   "Part No": "97"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 127,
+  "first_words": "ēg-im dīd ruwān ī",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 97 Chapter: 97"
+ },
+ {
+  "file": "arda_arda098.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "98",
+   "Part No": "98"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 3,
+  "lines_ms": 0,
+  "lines_ed": 7,
+  "words": 145,
+  "first_words": "ēg-im dīd ruwān ī zan-ē ud mard-ē kē abar rīd ud be",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 98 Chapter: 98     Line of edition: 11"
+ },
+ {
+  "file": "arda_arda099.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "99",
+   "Part No": "99"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 12,
+  "words": 232,
+  "first_words": "[u-m] any-z was",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 99 Chapter: 99"
+ },
+ {
+  "file": "arda_arda100.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "100",
+   "Part No": "100"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 1,
+  "lines_ms": 0,
+  "lines_ed": 5,
+  "words": 125,
+  "first_words": "ēg-im dīd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 100 Chapter: 100"
+ },
+ {
+  "file": "arda_arda101.htm",
+  "title": "Arda Viraz (Pahlavi)",
+  "labels": {
+   "Chapter": "101",
+   "Part No": "101"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 16,
+  "lines_ms": 0,
+  "lines_ed": 36,
+  "words": 563,
+  "first_words": "pas srōš-ahlaw ud adur-yazad ān ī man dast frāz",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Arda Viraz (Pahlavi) Part No. 101 Chapter: 101     Line of edition: 15"
+ }
+]

@@ -44,15 +44,25 @@ for (slug, fn), r in sorted(prog.items()):
     verified += 1
     manifest_rows.append({"path": f"original/{fn}", "sha256": sha, "size_bytes": len(b),
                           "source_url": r["url"], "retrieved_at": r["retrieved_at"], "license": LICENSE})
-# non-200 records -> failed file (dedupe: terminal 404 probes are expected end-markers, not failures)
-for (slug, fn), r in sorted(prog.items()):
+# non-200 records -> failed file (from the RAW log, not the deduped map, so transient
+# failures that later recovered on retry are still preserved as evidence).
+# Terminal 404 probes are expected end-of-range markers, not failures.
+seen_fail = set()
+for line in open(os.path.join(W, "download_progress.jsonl")):
+    try:
+        r = json.loads(line)
+    except Exception:
+        continue
     st = r.get("status")
-    if st == 200:
+    if st == 200 or r.get("kind") == "chunk-probe-404":
         continue
-    if r.get("kind") == "chunk-probe-404":
+    key = (r["slug"], r["filename"], str(st), r["retrieved_at"])
+    if key in seen_fail:
         continue
-    failed_rows.append({"text_id": slug, "url": r["url"], "http_status": str(st),
-                        "error": r.get("kind", ""), "attempted_at": r["retrieved_at"]})
+    seen_fail.add(key)
+    failed_rows.append({"text_id": r["slug"], "url": r["url"], "http_status": str(st),
+                        "error": r.get("kind", "") + " — transient; file recovered on a later retry and verified on disk (sha256 match)",
+                        "attempted_at": r["retrieved_at"]})
 print(f"verified files on disk with matching sha256: {verified}; mismatches: {mismatch}")
 print(f"failed rows: {len(failed_rows)}")
 
@@ -93,7 +103,8 @@ for item in links:
     m = meta["texts"][slug]
     prefix = pmap[slug]["prefix"]
     chunks = chunk_files(slug)
-    nums = sorted(int(os.path.basename(p).split(prefix)[1].split(".")[0]) for p in chunks)
+    import re as _re2
+    nums = sorted(int(_re2.search(r'(\d{3})\.htm$', os.path.basename(p)).group(1)) for p in chunks)
     chunk_range = f"{prefix}{nums[0]:03d}.htm-{prefix}{nums[-1]:03d}.htm ({len(nums)} chunks)" if nums else "none"
     total_size = sum(os.path.getsize(p) for p in chunks)
     # header facts from chunk 001

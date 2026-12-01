@@ -1,0 +1,68 @@
+<HTML>
+<HEAD>
+<TITLE>TITUS Texts: Shayast-ne-shayast (trs.): Index</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">
+<META NAME="Author" CONTENT="Jost Gippert">
+<META NAME="Description" CONTENT="TITUS: Texts: Shayast-ne-shayast (trs.): Index>
+<META NAME="KeyWords" CONTENT="TITUS Texte Texts Shayast-ne-shayast (trs.)">
+</HEAD>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+function frcheck() {
+  bIsframe = top.location.href.indexOf ('snstr.htm');
+  if (bIsframe == -1)
+	{
+		top.location= 'snstr.htm';
+	}
+}
+function mm(mx) {
+mx = "titus"
+mx = mx + "@";
+mx = "lto:" + mx;
+mx = "mai" + mx;
+mx = mx + "em.uni-frankfurt.de";
+location.href = mx;
+}
+// -->
+</script>
+<SCRIPT language="JavaScript">
+<!--
+function TTref() {
+var reference="snstr";
+var selInd=0;
+var xxx=0;
+var indexnr=1;
+
+indexnr = document.TTForm.TT2.selectedIndex + 1;
+if (indexnr>99) reference="snst";
+reference=reference+"x"+indexnr+".htm";
+TTaufruf(reference);
+return;
+}
+
+function TTaufruf(reference) {
+tframe=window.open(reference, target="etaindexb");
+return;
+}
+
+// -->
+</SCRIPT>
+<BODY onload="JavaScript:frcheck()" background="/pergtxt.jpg"><DIV ALIGN=CENTER>
+<font size=+2 color="007777"><b>TITUS</b></font><br>
+<font size=+1 color="000077"><b>Shayast-ne-shayast (trs.)</b></font><br>
+<b>Index</b><br>
+<i>First select here:</i>
+<FORM NAME="TTForm" onSubmit="return TTref()">
+Text level no. 1:<BR>
+Text: 
+<INPUT NAME="TT1" TYPE="hidden" value="Sns"><B>Sns</B><br>
+Text level no. 2:<BR>
+Book: 
+<SELECT NAME="TT2" onchange="TTref()">
+<OPTION VALUE="MT">MT
+<OPTION VALUE="ST">ST
+</SELECT><br>
+<i>Then select next level from list below and press "lookup"</i>
+</FORM>
+</DIV>
+</BODY></HTML>

@@ -1,42 +1,234 @@
 {
  "license_note": "TITUS terms — free for scholarly use with citation (editor + date of last change); NO commercial usage; NO republication without permission; no open licence. Keep in separately licensed collection.",
  "texts": {
-  "mirma": {"title": "Corpus of Manichaean Texts (arranged by editions)", "title_de": "Corpus of Manichaean Texts (arr. by eds.)", "editor_index": "J. Gippert, D.N. MacKenzie and others", "language": "Mixed: Middle Persian / Parthian / Sogdian (per part)", "language_flag": "mixed-per-chunk", "version_notes": "Complete edition, transliteration, arranged by editions (Mir.Man. Andreas/Henning; HR Muller; WL; etc.). Chunk = one Part (sequential). Language varies per part; separate per chunk header. Contains Manichaean-script Unicode. TITUS version by J. Gippert, last change 17.1.2021 (from mirma001 header)."},
-  "manre": {"title": "Middle Persian Manichaean texts — Reader edition (arranged by reader texts)", "editor_index": "J. Gippert, D.N. MacKenzie and others", "language": "Mixed: Middle Persian / Parthian (per reader text)", "language_flag": "mixed-per-chunk", "version_notes": "Reader edition: transliteration with additional transcription, arranged by Boyce Reader texts (134 texts, codes a..dz). Chunk = one reader text. Language varies per text; separate per chunk header."},
-  "serms": {"title": "Sermon of the Soul", "editor_index": "W. Sundermann (Berlin)", "language": "TO VERIFY from chunk header — same file listed under Parthian, Middle Persian and Sogdian sections of the index", "language_flag": "verify-header", "version_notes": "23 fragments/parts (H, P1-P10, S1, 2-6, O1-O5, OT). Chunk = one fragment/part."},
-  "arda": {"title": "Arda-viraf-namag (Arda Viraz)", "editor_index": "P. Vavrousek (Praha)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "Data entry by P. Vavrousek, Prague 1995; TITUS version by Jost Gippert; chapter/sentence references per Gignoux edition. 101 chapters."},
-  "andoshn": {"title": "Andarz-i Oshnar-i Danag (Handarz-i Oshnar-i Danag)", "editor_index": "Th. Juel (Frankfurt)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "16 paragraphs."},
-  "bundahis": {"title": "Bundahisn (Indian Bundahisn)", "editor_index": "P. Olivier, J. Gippert (Frankfurt), C.G. Cereti (Vienna)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "Frameset title: 'Indian Bundahisn'. 29 chapters (I-XXIX)."},
-  "dadden": {"title": "Dadistan-i Denig", "editor_index": "B. Ataei (Berlin)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "41 chapters (Intr...40)."},
-  "dk4": {"title": "Denkard Book 4", "editor_index": "M. Hale (Concordia)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "111 chapters (1..120-124)."},
-  "dk5": {"title": "Denkard Book 5", "editor_index": "M. Hale (Concordia)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "24 chapters."},
-  "dk6": {"title": "Denkard Book 6", "editor_index": "M. Hale (Concordia)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "613 chapters (0A..E45N) — largest single text in the MP section."},
-  "dk7": {"title": "Denkard Book 7", "editor_index": "I. Shafiee (Tehran)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "12 chapters (Intr...11)."},
-  "kap": {"title": "Karnamag-i Ardasir-i Pabagan", "editor_index": "D.N. MacKenzie", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "Data entry by D.N. MacKenzie, Gottingen 1993; additions by Elio Provasi, Pisa 2010. 19 chapters (0..xviii)."},
-  "mx": {"title": "Menog-i xrad", "editor_index": "D.N. MacKenzie", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "Data entry by D.N. MacKenzie, Gottingen 1993; corrections by Thomas Juel, Frankfurt 2007-2008. 63 chapters (i..lxiii). Ch. lxiii lines 5-7 missing in Pahlavi version (NB in header)."},
-  "mhd": {"title": "Madigan-i hazar Dadastan", "editor_index": "M. Macuch, C. Naumann (Berlin)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "Frameset title marks '(trl.)' = transliteration. 42 chapters."},
-  "psalter": {"title": "Middle Persian Psalter", "editor_index": "Th. Juel (Frankfurt)", "language": "Middle Persian (translation of the Psalms)", "language_flag": "mp-translation", "version_notes": "MP translation of the Psalms; 27 manuscript pages (1r..Notes). Index page notes images available."},
-  "pahlriv": {"title": "Pahlavi Rivayat", "editor_index": "I. Safi'i, M. Taghi Asl (Tehran)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "65 chapters."},
-  "yvrpt": {"title": "Pahlavi version of Yasna and Vispered", "editor_index": "P.O. Skjaervo (Harvard)", "language": "Middle Persian (translation of Avestan)", "language_flag": "mp-translation-avestan", "version_notes": "Pahlavi Zand of Yasna + Visperad. 72 chapters (0..71). Avestan original NOT included; MP translation only."},
-  "oavpt": {"title": "Pahlavi version of Old Avestan Texts", "editor_index": "R. Musavi (Tehran)", "language": "Middle Persian (translation of Avestan)", "language_flag": "mp-translation-avestan", "version_notes": "Pahlavi Zand of Old Avestan texts. 23 chapters (Yasna 28..54)."},
-  "yavpt": {"title": "Pahlavi version of Young Avestan Texts (Yasna, Niyayish, Hadokht Nask, Vaetha Nask)", "editor_index": "M. A. Andres-Toledo (Salamanca)", "language": "Middle Persian (translation of Avestan)", "language_flag": "mp-translation-avestan", "version_notes": "4 chapters (Yasna 9..57)."},
-  "purs": {"title": "Pahlavi version of the Pursisniha", "editor_index": "M. A. Andres Toledo (Salamanca)", "language": "Middle Persian (translation of Avestan)", "language_flag": "mp-translation-avestan", "version_notes": "59 paragraphs (1..59_(58))."},
-  "vdp": {"title": "Pahlavi version of the Videvdad (Chapters 1-3 and 10-15)", "editor_index": "A. Cantera Glera, M. A. Andres Toledo (Salamanca)", "language": "Middle Persian (translation of Avestan)", "language_flag": "mp-translation-avestan", "version_notes": "9 chapters (1..15, partial coverage)."},
-  "vd19": {"title": "Pahlavi version of the Videvdad (Chapter 19)", "editor_index": "Celine Redard (London)", "language": "Middle Persian (translation of Avestan)", "language_flag": "mp-translation-avestan", "version_notes": "50 paragraphs (1..Not.)."},
-  "snstrl": {"title": "Sayast-ne-sayast (transliteration)", "editor_index": "D. Durkin-Meisterernst (Berlin)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "Transliteration version. 10 chapters. Stored separately from the transcription version (snstrs); never merge."},
-  "snstrs": {"title": "Sayast-ne-sayast (transcription)", "editor_index": "D. Durkin-Meisterernst (Berlin)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "Transcription version. 10 chapters. Stored separately from the transliteration version (snstrl); never merge."},
-  "zadspram": {"title": "Vizidagiha-i Zadspram", "editor_index": "L. Paul (Gottingen)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "36 chapters (0..35)."},
-  "zwy": {"title": "Zand-i vohuman yasn", "editor_index": "D. Durkin-Meisterernst (Berlin)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "11 chapters (pro..col)."},
-  "jamas": {"title": "Corpus of minor Middle Persian (Pahlavi) texts (Jamasp-Asana)", "editor_index": "J. Gippert (Frankfurt), C.G. Cereti (Vienna)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "37 minor texts, one chunk each, in fixed order: Ay.Zar., Sahr.Er., Abd.Sah.Sist., Husr.Kaw.Red., Hand.Pes.A-D, Cid.Hand.Por., Hand.Dan.Mazd., Hand.Husr.Kaw., Hand.Adurb.Marasp., Frgm., Hand.Wehz.Farr.Per., Pass.A-B, Saxw.Ad.Farr., Waz.Baxt-Afr., Nih.Get., Col.A-B, Ner.Zahr, Ay.Wuz.Mihr, Fraw.Hord., Dr.Asur., Wiz.Catr., Hand.Dastw., Mad.Sih-roz.Fragm., Panj-Xem, Nam.nibes., Paym.Kad.Xwad., Waz.Adurb.Marasp., Dar.Hunsand., Stayen.Afr., Wahr.Warz., Xem-Xr.Farr.Mard, Frazam.Nib. Basis: Jamasp-Asana, Pahlavi Texts, reedited with transcription/translation by Said Orian, Tehran 1992."},
-  "mpt": {"title": "Other minor Middle Persian (Pahlavi) texts", "editor_index": "B. Ataei (Berlin)", "language": "Middle Persian", "language_flag": "mp-original", "version_notes": "5 chapters (I..V). Index lists 3 texts: Madayan i Yost i Friyan, Farrox Namag, Abar Cim i dron. Chunk-to-text mapping from chunk headers."}
+  "mirma": {
+   "title": "Corpus of Manichaean Texts (arranged by editions)",
+   "title_de": "Corpus of Manichaean Texts (arr. by eds.)",
+   "editor_index": "J. Gippert, D.N. MacKenzie and others",
+   "language": "Mixed: Middle Persian / Parthian / Sogdian (per part)",
+   "language_flag": "mixed-per-chunk",
+   "version_notes": "Complete edition, transliteration, arranged by editions (Mir.Man. Andreas/Henning; HR Muller; WL; etc.). Chunk = one Part (sequential). Language varies per part; separate per chunk header. Contains Manichaean-script Unicode. TITUS version by J. Gippert, last change 17.1.2021 (from mirma001 header)."
+  },
+  "manre": {
+   "title": "Middle Persian Manichaean texts — Reader edition (arranged by reader texts)",
+   "editor_index": "J. Gippert, D.N. MacKenzie and others",
+   "language": "Mixed: Middle Persian / Parthian (per reader text)",
+   "language_flag": "mixed-per-chunk",
+   "version_notes": "Reader edition: transliteration with additional transcription, arranged by Boyce Reader texts (134 texts, codes a..dz). Chunk = one reader text. Language varies per text; separate per chunk header."
+  },
+  "serms": {
+   "title": "Sermon of the Soul",
+   "editor_index": "W. Sundermann (Berlin)",
+   "language": "Parthian and Sogdian (NO Middle Persian)",
+   "language_flag": "non-mp-excluded",
+   "version_notes": "23 fragments/parts (H, P1-P10, S1, 2-6, O1-O5, OT). PROVEN NOT Middle Persian: chunk 001 header reads 'The Manichaean Sermon of The Soul (Parthian and Sogdian) as edited by Werner Sundermann, Der Sermon von der Seele. Edition der parthischen und soghdischen Version... Berlin 1988'; chunk 002 is headed 'Parthischer Text'. The same file is cross-listed under the Parthian, Middle Persian and Sogdian sections of the index — the MP listing is a cataloguing cross-reference, not a language claim. EXCLUDE from the MP corpus proper; kept downloaded and recorded for the record."
+  },
+  "arda": {
+   "title": "Arda-viraf-namag (Arda Viraz)",
+   "editor_index": "P. Vavrousek (Praha)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "Data entry by P. Vavrousek, Prague 1995; TITUS version by Jost Gippert; chapter/sentence references per Gignoux edition. 101 chapters."
+  },
+  "andoshn": {
+   "title": "Andarz-i Oshnar-i Danag (Handarz-i Oshnar-i Danag)",
+   "editor_index": "Th. Juel (Frankfurt)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "16 paragraphs."
+  },
+  "bundahis": {
+   "title": "Bundahisn (Indian Bundahisn)",
+   "editor_index": "P. Olivier, J. Gippert (Frankfurt), C.G. Cereti (Vienna)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "Frameset title: 'Indian Bundahisn'. 29 chapters (I-XXIX)."
+  },
+  "dadden": {
+   "title": "Dadistan-i Denig",
+   "editor_index": "B. Ataei (Berlin)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "93 parts in two books: Book 1-40 (Intr.+ch.1-40, parts 1-41) + Book 41-92 (ch.41-92, parts 42-93); the x1 form lists only the 41 units of Book 1-40. Basis: Jaafari-Dehaghi 1998 (part 1) and Mirfakhra'i (part 2, questions 41-92)."
+  },
+  "dk4": {
+   "title": "Denkard Book 4",
+   "editor_index": "M. Hale (Concordia)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "111 chapters (1..120-124)."
+  },
+  "dk5": {
+   "title": "Denkard Book 5",
+   "editor_index": "M. Hale (Concordia)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "24 chapters."
+  },
+  "dk6": {
+   "title": "Denkard Book 6",
+   "editor_index": "M. Hale (Concordia)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "613 chapters (0A..E45N) — largest single text in the MP section."
+  },
+  "dk7": {
+   "title": "Denkard Book 7",
+   "editor_index": "I. Shafiee (Tehran)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "12 chapters (Intr...11)."
+  },
+  "kap": {
+   "title": "Karnamag-i Ardasir-i Pabagan",
+   "editor_index": "D.N. MacKenzie",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "Data entry by D.N. MacKenzie, Gottingen 1993; additions by Elio Provasi, Pisa 2010. 19 chapters (0..xviii)."
+  },
+  "mx": {
+   "title": "Menog-i xrad",
+   "editor_index": "D.N. MacKenzie",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "Data entry by D.N. MacKenzie, Gottingen 1993; corrections by Thomas Juel, Frankfurt 2007-2008. 63 chapters (i..lxiii). Ch. lxiii lines 5-7 missing in Pahlavi version (NB in header)."
+  },
+  "mhd": {
+   "title": "Madigan-i hazar Dadastan",
+   "editor_index": "M. Macuch, C. Naumann (Berlin)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "Frameset title marks '(trl.)' = transliteration. 42 chapters."
+  },
+  "psalter": {
+   "title": "Middle Persian Psalter",
+   "editor_index": "Th. Juel (Frankfurt)",
+   "language": "Middle Persian (translation of the Psalms)",
+   "language_flag": "mp-translation",
+   "version_notes": "MP translation of the Psalms; 27 manuscript pages (1r..Notes). Index page notes images available."
+  },
+  "pahlriv": {
+   "title": "Pahlavi Rivayat",
+   "editor_index": "I. Safi'i, M. Taghi Asl (Tehran)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "65 chapters."
+  },
+  "yvrpt": {
+   "title": "Pahlavi version of Yasna and Vispered",
+   "editor_index": "P.O. Skjaervo (Harvard)",
+   "language": "Middle Persian (translation of Avestan)",
+   "language_flag": "mp-translation-avestan",
+   "version_notes": "Pahlavi Zand of Yasna + Visperad. 96 parts in two books: Yasna ch.0-71 (parts 1-72) + Visperad ch.1-24 (parts 73-96); the x1 form lists only the 72 Yasna chapters. Avestan original NOT included; MP translation only. Embedded Avestan: trace lemmata only (probe: 13x 'ą', 25x 'ə' across 96 chunks)."
+  },
+  "oavpt": {
+   "title": "Pahlavi version of Old Avestan Texts",
+   "editor_index": "R. Musavi (Tehran)",
+   "language": "Middle Persian (translation of Avestan)",
+   "language_flag": "mp-translation-avestan",
+   "version_notes": "Pahlavi Zand of Old Avestan texts. 23 chapters (Yasna 28..54). Embedded Avestan: trace lemmata only (probe: 5x 'ą', 6x 'ə' across 23 chunks)."
+  },
+  "yavpt": {
+   "title": "Pahlavi version of Young Avestan Texts (Yasna, Niyayish, Hadokht Nask, Vaetha Nask)",
+   "editor_index": "M. A. Andres-Toledo (Salamanca)",
+   "language": "Middle Persian (translation of Avestan)",
+   "language_flag": "mp-translation-avestan",
+   "version_notes": "11 parts in several books: Yasna (parts 1-4: ch.9..57) + Niyayish (Ny, from part 5) + Hadokht Nask + Vaetha Nask (Vn, part 11); the x1 form lists only 4 Yasna chapters. Embedded Avestan: none detected by 'ą' probe (0x; 'ə' 2x) across 11 chunks."
+  },
+  "purs": {
+   "title": "Pahlavi version of the Pursisniha",
+   "editor_index": "M. A. Andres Toledo (Salamanca)",
+   "language": "Middle Persian (translation of Avestan)",
+   "language_flag": "mp-translation-avestan",
+   "version_notes": "59 paragraphs (1..59_(58)). Embedded Avestan: some quoted lemmata (probe: 36x 'ą', 200x 'ə' across 59 chunks)."
+  },
+  "vdp": {
+   "title": "Pahlavi version of the Videvdad (Chapters 1-3 and 10-15)",
+   "editor_index": "A. Cantera Glera, M. A. Andres Toledo (Salamanca)",
+   "language": "Middle Persian (translation of Avestan)",
+   "language_flag": "mp-translation-avestan",
+   "version_notes": "9 chapters (1..15, partial coverage). Embedded Avestan: heavy — Avestan lemmata interlinear throughout (probe: 1007x 'ą', 2101x 'ə' across 9 chunks). The Pahlavi Zand quotes its Avestan lemma per clause; Avestan is integral, not a separable text."
+  },
+  "vd19": {
+   "title": "Pahlavi version of the Videvdad (Chapter 19)",
+   "editor_index": "Celine Redard (London)",
+   "language": "Middle Persian (translation of Avestan)",
+   "language_flag": "mp-translation-avestan",
+   "version_notes": "50 paragraphs (1..Not.). Embedded Avestan: none detected by 'ą'/'ə' probe (0x/0x) across 50 chunks."
+  },
+  "snstrl": {
+   "title": "Sayast-ne-sayast (transliteration)",
+   "editor_index": "D. Durkin-Meisterernst (Berlin)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "Transliteration version. 23 chapters in two books: MT ch.1-10 (parts 1-10) + ST ch.11-23 (parts 11-23); the x1 lookup form lists only the 10 MT chapters. Stored separately from the transcription version (snstrs); never merge. SOURCE ENCODING NOTE: chunk snstr002.htm contains 2 invalid UTF-8 bytes (lone 0xCC combining-mark bytes); re-fetch is byte-identical, so this is a glitch in the TITUS source data, not a download error. File preserved unmodified."
+  },
+  "snstrs": {
+   "title": "Sayast-ne-sayast (transcription)",
+   "editor_index": "D. Durkin-Meisterernst (Berlin)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "Transcription version. 23 chapters in two books: MT ch.1-10 (parts 1-10) + ST ch.11-23 (parts 11-23); the x1 lookup form lists only the 10 MT chapters. Stored separately from the transliteration version (snstrl); never merge."
+  },
+  "zadspram": {
+   "title": "Vizidagiha-i Zadspram",
+   "editor_index": "L. Paul (Gottingen)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "36 chapters (0..35)."
+  },
+  "zwy": {
+   "title": "Zand-i vohuman yasn",
+   "editor_index": "D. Durkin-Meisterernst (Berlin)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "11 chapters (pro..col). SOURCE ENCODING NOTE: chunk zwy005.htm contains 2 invalid UTF-8 bytes (lone 0xCA combining-mark bytes); re-fetch is byte-identical, so this is a glitch in the TITUS source data, not a download error. File preserved unmodified."
+  },
+  "jamas": {
+   "title": "Corpus of minor Middle Persian (Pahlavi) texts (Jamasp-Asana)",
+   "editor_index": "J. Gippert (Frankfurt), C.G. Cereti (Vienna)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "37 minor texts, one chunk each, in fixed order: Ay.Zar., Sahr.Er., Abd.Sah.Sist., Husr.Kaw.Red., Hand.Pes.A-D, Cid.Hand.Por., Hand.Dan.Mazd., Hand.Husr.Kaw., Hand.Adurb.Marasp., Frgm., Hand.Wehz.Farr.Per., Pass.A-B, Saxw.Ad.Farr., Waz.Baxt-Afr., Nih.Get., Col.A-B, Ner.Zahr, Ay.Wuz.Mihr, Fraw.Hord., Dr.Asur., Wiz.Catr., Hand.Dastw., Mad.Sih-roz.Fragm., Panj-Xem, Nam.nibes., Paym.Kad.Xwad., Waz.Adurb.Marasp., Dar.Hunsand., Stayen.Afr., Wahr.Warz., Xem-Xr.Farr.Mard, Frazam.Nib. Basis: Jamasp-Asana, Pahlavi Texts, reedited with transcription/translation by Said Orian, Tehran 1992."
+  },
+  "mpt": {
+   "title": "Other minor Middle Persian (Pahlavi) texts",
+   "editor_index": "B. Ataei (Berlin)",
+   "language": "Middle Persian",
+   "language_flag": "mp-original",
+   "version_notes": "7 parts, chunk headers confirm the mapping: parts 1-5 = Madayan i Yost i Friyan (ch. I-V), part 6 = Farrox Namag (Farr.Nam.), part 7 = Abar Cim i dron (CiD). The x1 form lists only the 5 MYF chapters."
+  }
  },
  "unavailable": [
-  {"title": "Middle Persian Inscriptions", "editor_index": "E. Morano (Torino)", "status": "under preparation — no link on index; not available"},
-  {"title": "Sikand-gumanig-vicar", "editor_index": "D. Durkin-Meisterernst (Berlin)", "status": "under preparation — no link on index; not available"},
-  {"title": "Pahlavi-Khorde-Avesta", "status": "Desiderata — not available"},
-  {"title": "Pahlavi-Nirangistan", "status": "Desiderata — not available"},
-  {"title": "Denkard (books 3 and 8 sqq.)", "status": "Desiderata — not available"},
-  {"title": "Jamaspa namag", "status": "Desiderata — not available"},
-  {"title": "Pandnamag-i Zardust", "status": "Desiderata — not available"}
+  {
+   "title": "Middle Persian Inscriptions",
+   "editor_index": "E. Morano (Torino)",
+   "status": "under preparation — no link on index; not available"
+  },
+  {
+   "title": "Sikand-gumanig-vicar",
+   "editor_index": "D. Durkin-Meisterernst (Berlin)",
+   "status": "under preparation — no link on index; not available"
+  },
+  {
+   "title": "Pahlavi-Khorde-Avesta",
+   "status": "Desiderata — not available"
+  },
+  {
+   "title": "Pahlavi-Nirangistan",
+   "status": "Desiderata — not available"
+  },
+  {
+   "title": "Denkard (books 3 and 8 sqq.)",
+   "status": "Desiderata — not available"
+  },
+  {
+   "title": "Jamaspa namag",
+   "status": "Desiderata — not available"
+  },
+  {
+   "title": "Pandnamag-i Zardust",
+   "status": "Desiderata — not available"
+  }
  ]
 }

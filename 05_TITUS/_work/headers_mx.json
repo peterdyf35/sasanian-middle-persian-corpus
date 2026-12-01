@@ -1,0 +1,1273 @@
+[
+ {
+  "file": "mx_mx001.htm",
+  "title": "Mēnōg ī xrad",
+  "labels": {
+   "Chapter": "lxiii",
+   "Book": "MX"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": "Data entry by D .N .MacKenzie , Göttingen 1993; corrections by Thomas Jügel , Frankfurt 2007-2008",
+  "version": "Jost Gippert , Frankfurt a/M , 28.2.1998 / 22.6.1998 / 26.9.1999 / 1.6.2000 / 23.11.2002 / 24.11.2007 / 17.8.2008 / 9.1.2021 [N .B . Chapter lxiii , lines 5-7 are missing in the Pahlavi version of the text and have accordingly been omitted in the present edition .] Chapter: i",
+  "version_dates": [
+   "28.2.1998",
+   "22.6.1998",
+   "26.9.1999",
+   "1.6.2000",
+   "23.11.2002",
+   "24.11.2007",
+   "17.8.2008",
+   "9.1.2021"
+  ],
+  "last_change": "9.1.2021",
+  "sentences": 60,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 934,
+  "first_words": "pad nām ud šnāyišn ī wispān-sūd dādār ohrmazd",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Book: MX   Mēnōg ī xrad Data entry by D .N .MacKenzie , Göttingen 1993; corrections by Thomas Jügel , Frankfurt 2007-2008; TITUS version by Jost Gippert , Frankfurt a/M , 28.2.1998 / 22.6.1998 / 26.9.1999 / 1.6.2000 / 23.11.2002 / 24.11.2007 / 17.8.2008 / 9.1.2021 [N .B . Chapter lxiii , lines 5-7 are missing in the Pahlavi version of the text and have accordingly been omitted in the present edition .] Chapter: i"
+ },
+ {
+  "file": "mx_mx002.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "ii",
+   "Part No": "2"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 198,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 2759,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 2 Chapter: ii"
+ },
+ {
+  "file": "mx_mx003.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "iii",
+   "Part No": "3"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 8,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 133,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 3 Chapter: iii"
+ },
+ {
+  "file": "mx_mx004.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "iv",
+   "Part No": "4"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 8,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 122,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 4 Chapter: iv"
+ },
+ {
+  "file": "mx_mx005.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "v",
+   "Part No": "5"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 13,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 201,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 5 Chapter: v"
+ },
+ {
+  "file": "mx_mx006.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "vi",
+   "Part No": "6"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 13,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 180,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 6 Chapter: vi"
+ },
+ {
+  "file": "mx_mx007.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "vii",
+   "Part No": "7"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 31,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 463,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 7 Chapter: vii"
+ },
+ {
+  "file": "mx_mx008.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "viii",
+   "Part No": "8"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 30,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 531,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 8 Chapter: viii"
+ },
+ {
+  "file": "mx_mx009.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "ix",
+   "Part No": "9"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 8,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 151,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 9 Chapter: ix"
+ },
+ {
+  "file": "mx_mx010.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "x",
+   "Part No": "10"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 11,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 205,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 10 Chapter: x"
+ },
+ {
+  "file": "mx_mx011.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xi",
+   "Part No": "11"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 97,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 11 Chapter: xi"
+ },
+ {
+  "file": "mx_mx012.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xii",
+   "Part No": "12"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 15,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 295,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 12 Chapter: xii"
+ },
+ {
+  "file": "mx_mx013.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xiii",
+   "Part No": "13"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 18,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 377,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 13 Chapter: xiii"
+ },
+ {
+  "file": "mx_mx014.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xiv",
+   "Part No": "14"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 14,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 177,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 14 Chapter: xiv"
+ },
+ {
+  "file": "mx_mx015.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xv",
+   "Part No": "15"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 39,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 527,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 15 Chapter: xv"
+ },
+ {
+  "file": "mx_mx016.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xvi",
+   "Part No": "16"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 66,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 854,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 16 Chapter: xvi"
+ },
+ {
+  "file": "mx_mx017.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xvii",
+   "Part No": "17"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 95,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 17 Chapter: xvii"
+ },
+ {
+  "file": "mx_mx018.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xviii",
+   "Part No": "18"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 114,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 18 Chapter: xviii"
+ },
+ {
+  "file": "mx_mx019.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xix",
+   "Part No": "19"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 121,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 19 Chapter: xix"
+ },
+ {
+  "file": "mx_mx020.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xx",
+   "Part No": "20"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 102,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 20 Chapter: xx"
+ },
+ {
+  "file": "mx_mx021.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxi",
+   "Part No": "21"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 44,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 602,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 21 Chapter: xxi"
+ },
+ {
+  "file": "mx_mx022.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxii",
+   "Part No": "22"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 133,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 22 Chapter: xxii"
+ },
+ {
+  "file": "mx_mx023.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxiii",
+   "Part No": "23"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 9,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 159,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 23 Chapter: xxiii"
+ },
+ {
+  "file": "mx_mx024.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxiv",
+   "Part No": "24"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 8,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 163,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 24 Chapter: xxiv"
+ },
+ {
+  "file": "mx_mx025.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxv",
+   "Part No": "25"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 7,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 127,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 25 Chapter: xxv"
+ },
+ {
+  "file": "mx_mx026.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxvi",
+   "Part No": "26"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 10,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 174,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 26 Chapter: xxvi"
+ },
+ {
+  "file": "mx_mx027.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxvii",
+   "Part No": "27"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 76,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1077,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 27 Chapter: xxvii"
+ },
+ {
+  "file": "mx_mx028.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxviii",
+   "Part No": "28"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 13,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 153,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 28 Chapter: xxviii"
+ },
+ {
+  "file": "mx_mx029.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxix",
+   "Part No": "29"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 92,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 29 Chapter: xxix"
+ },
+ {
+  "file": "mx_mx030.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxx",
+   "Part No": "30"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 107,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 30 Chapter: xxx"
+ },
+ {
+  "file": "mx_mx031.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxxi",
+   "Part No": "31"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 12,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 181,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 31 Chapter: xxxi"
+ },
+ {
+  "file": "mx_mx032.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxxii",
+   "Part No": "32"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 8,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 148,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 32 Chapter: xxxii"
+ },
+ {
+  "file": "mx_mx033.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxxiii",
+   "Part No": "33"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 15,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 197,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 33 Chapter: xxxiii"
+ },
+ {
+  "file": "mx_mx034.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxxiv",
+   "Part No": "34"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 97,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 34 Chapter: xxxiv"
+ },
+ {
+  "file": "mx_mx035.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxxv",
+   "Part No": "35"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 19,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 249,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 35 Chapter: xxxv"
+ },
+ {
+  "file": "mx_mx036.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxxvi",
+   "Part No": "36"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 33,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 350,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 36 Chapter: xxxvi"
+ },
+ {
+  "file": "mx_mx037.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxxvii",
+   "Part No": "37"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 36,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 471,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 37 Chapter: xxxvii"
+ },
+ {
+  "file": "mx_mx038.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxxviii",
+   "Part No": "38"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 152,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 38 Chapter: xxxviii"
+ },
+ {
+  "file": "mx_mx039.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xxxix",
+   "Part No": "39"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 46,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 638,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 39 Chapter: xxxix"
+ },
+ {
+  "file": "mx_mx040.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xl",
+   "Part No": "40"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 32,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 502,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 40 Chapter: xl"
+ },
+ {
+  "file": "mx_mx041.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xli",
+   "Part No": "41"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 16,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 196,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 41 Chapter: xli"
+ },
+ {
+  "file": "mx_mx042.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xlii",
+   "Part No": "42"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 16,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 268,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 42 Chapter: xlii"
+ },
+ {
+  "file": "mx_mx043.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xliii",
+   "Part No": "43"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 14,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 242,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 43 Chapter: xliii"
+ },
+ {
+  "file": "mx_mx044.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xliv",
+   "Part No": "44"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 35,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 421,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 44 Chapter: xliv"
+ },
+ {
+  "file": "mx_mx045.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xlv",
+   "Part No": "45"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 12,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 170,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 45 Chapter: xlv"
+ },
+ {
+  "file": "mx_mx046.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xlvi",
+   "Part No": "46"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 147,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 46 Chapter: xlvi"
+ },
+ {
+  "file": "mx_mx047.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xlvii",
+   "Part No": "47"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 8,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 139,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 47 Chapter: xlvii"
+ },
+ {
+  "file": "mx_mx048.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xlviii",
+   "Part No": "48"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 10,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 195,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 48 Chapter: xlviii"
+ },
+ {
+  "file": "mx_mx049.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "xlix",
+   "Part No": "49"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 27,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 480,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 49 Chapter: xlix"
+ },
+ {
+  "file": "mx_mx050.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "l",
+   "Part No": "50"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 104,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 50 Chapter: l"
+ },
+ {
+  "file": "mx_mx051.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "li",
+   "Part No": "51"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 7,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 186,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 51 Chapter: li"
+ },
+ {
+  "file": "mx_mx052.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lii",
+   "Part No": "52"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 19,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 365,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 52 Chapter: lii"
+ },
+ {
+  "file": "mx_mx053.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "liii",
+   "Part No": "53"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 9,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 193,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 53 Chapter: liii"
+ },
+ {
+  "file": "mx_mx054.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "liv",
+   "Part No": "54"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 4,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 116,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 54 Chapter: liv"
+ },
+ {
+  "file": "mx_mx055.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lv",
+   "Part No": "55"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 142,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 55 Chapter: lv"
+ },
+ {
+  "file": "mx_mx056.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lvi",
+   "Part No": "56"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 7,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 158,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 56 Chapter: lvi"
+ },
+ {
+  "file": "mx_mx057.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lvii",
+   "Part No": "57"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 32,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1004,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 57 Chapter: lvii"
+ },
+ {
+  "file": "mx_mx058.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lviii",
+   "Part No": "58"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 7,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 163,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 58 Chapter: lviii"
+ },
+ {
+  "file": "mx_mx059.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lix",
+   "Part No": "59"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 10,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 167,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 59 Chapter: lix"
+ },
+ {
+  "file": "mx_mx060.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lx",
+   "Part No": "60"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 14,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 204,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 60 Chapter: lx"
+ },
+ {
+  "file": "mx_mx061.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lxi",
+   "Part No": "61"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 11,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 201,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 61 Chapter: lxi"
+ },
+ {
+  "file": "mx_mx062.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lxii",
+   "Part No": "62"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 42,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 651,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 62 Chapter: lxii"
+ },
+ {
+  "file": "mx_mx063.htm",
+  "title": "Menog-i xrad",
+  "labels": {
+   "Chapter": "lxiii",
+   "Part No": "63"
+  },
+  "reader_code": null,
+  "lang_hints": [],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 5,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 113,
+  "first_words": "pursīd dānāg ō mēnōg ī xrad",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Menog-i xrad Part No. 63 Chapter: lxiii"
+ }
+]

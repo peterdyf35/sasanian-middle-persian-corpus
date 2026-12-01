@@ -1,0 +1,98 @@
+START bulk download; already-done files: 1048
+DONE mirma: 430 chunks (last n=432, terminal misses=2)
+DONE manre: 134 chunks (last n=136, terminal misses=2)
+DONE serms: 23 chunks (last n=25, terminal misses=2)
+DONE arda: 101 chunks (last n=103, terminal misses=2)
+DONE andoshn: 16 chunks (last n=18, terminal misses=2)
+DONE bundahis: 29 chunks (last n=31, terminal misses=2)
+DONE dadden: 93 chunks (last n=95, terminal misses=2)
+DONE dk4: 111 chunks (last n=113, terminal misses=2)
+DONE dk5: 24 chunks (last n=26, terminal misses=2)
+dk6 chunks: 50 so far (n=50)
+dk6 chunks: 100 so far (n=100)
+dk6 chunks: 150 so far (n=150)
+dk6 chunks: 200 so far (n=200)
+dk6 chunks: 250 so far (n=250)
+dk6 chunks: 300 so far (n=300)
+dk6 chunks: 350 so far (n=350)
+dk6 chunks: 400 so far (n=400)
+dk6 chunks: 450 so far (n=450)
+dk6 chunks: 500 so far (n=500)
+dk6 chunks: 550 so far (n=550)
+dk6 chunks: 600 so far (n=600)
+DONE dk6: 613 chunks (last n=615, terminal misses=2)
+dk7 frameset dk7.htm -> 200 1264
+dk7 index dk7x.htm -> 200 1670
+dk7 lookup-x1 dk7x1.htm -> 200 2669
+dk7 rightframe-xx dk7xx.htm -> 200 1193
+dk7 word-index dk7lex.htm -> 200 1266
+DONE dk7: 12 chunks (last n=14, terminal misses=2)
+kap frameset kap.htm -> 200 1324
+kap index kapx.htm -> 200 1635
+kap lookup-x1 kapx1.htm -> 200 2956
+kap rightframe-xx kapxx.htm -> 200 1253
+kap word-index kaplex.htm -> 200 1326
+DONE kap: 19 chunks (last n=21, terminal misses=2)
+mx frameset mx.htm -> 200 1252
+mx index mxx.htm -> 200 1562
+mx lookup-x1 mxx1.htm -> 200 4031
+mx rightframe-xx mxxx.htm -> 200 1179
+mx word-index mxlex.htm -> 200 1254
+mx chunks: 50 so far (n=50)
+DONE mx: 63 chunks (last n=65, terminal misses=2)
+mhd frameset mhd.htm -> 200 1331
+mhd index mhdx.htm -> 200 1643
+mhd lookup-x1 mhdx1.htm -> 200 3398
+mhd rightframe-xx mhdxx.htm -> 200 1260
+mhd word-index mhdlex.htm -> 200 1333
+DONE mhd: 42 chunks (last n=44, terminal misses=2)
+psalter frameset psalt.htm -> 200 1303
+psalter index psaltx.htm -> 200 1617
+psalter lookup-x1 psaltx1.htm -> 200 3189
+psalter rightframe-xx psaltxx.htm -> 200 1236
+psalter word-index psaltlex.htm -> 200 1305
+DONE psalter: 27 chunks (last n=29, terminal misses=2)
+pahlriv frameset pahlr.htm -> 200 1274
+pahlriv index pahlrx.htm -> 200 1588
+pahlriv lookup-x1 pahlrx1.htm -> 200 3962
+pahlriv rightframe-xx pahlrxx.htm -> 200 1207
+pahlriv word-index pahlrlex.htm -> 200 1276
+pahlriv chunks: 50 so far (n=50)
+DONE pahlriv: 65 chunks (last n=67, terminal misses=2)
+yvrpt frameset yvrpt.htm -> 200 1425
+yvrpt index yvrptx.htm -> 200 1868
+yvrpt lookup-x1 yvrptx1.htm -> 200 4462
+yvrpt rightframe-xx yvrptxx.htm -> 200 1358
+yvrpt word-index yvrptlex.htm -> 200 1427
+yvrpt chunks: 50 so far (n=50)
+DONE yvrpt: 96 chunks (last n=98, terminal misses=2)
+oavpt frameset oavpt.htm -> 200 1429
+oavpt index oavptx.htm -> 200 1855
+oavpt lookup-x1 oavptx1.htm -> 200 3358
+oavpt rightframe-xx oavptxx.htm -> 200 1362
+oavpt word-index oavptlex.htm -> 200 1431
+DONE oavpt: 23 chunks (last n=25, terminal misses=2)
+yavpt frameset yavpt.htm -> 200 1405
+yavpt index yavptx.htm -> 200 1892
+yavpt lookup-x1 yavptx1.htm -> 200 2901
+yavpt rightframe-xx yavptxx.htm -> 200 1338
+yavpt word-index yavptlex.htm -> 200 1407
+DONE yavpt: 11 chunks (last n=13, terminal misses=2)
+purs frameset purs.htm -> 200 1254
+purs index pursx.htm -> 200 1679
+purs lookup-x1 pursx1.htm -> 200 4156
+purs rightframe-xx pursxx.htm -> 200 1185
+purs word-index purslex.htm -> 200 1256
+purs chunks: 50 so far (n=50)
+DONE purs: 59 chunks (last n=61, terminal misses=2)
+vdp frameset vdp.htm -> 200 1379
+vdp index vdpx.htm -> 200 1804
+vdp lookup-x1 vdpx1.htm -> 200 2916
+vdp rightframe-xx vdpxx.htm -> 200 1308
+vdp word-index vdplex.htm -> 200 1381
+vdp chunk vdp004.htm FAILED status=ERR:URLError:<urlopen error timed out> (not counted toward termination)
+vdp chunk vdp005.htm FAILED status=ERR:URLError:<urlopen error timed out> (not counted toward termination)
+vdp chunk vdp006.htm FAILED status=ERR:URLError:<urlopen error timed out> (not counted toward termination)
+vdp chunk vdp007.htm FAILED status=ERR:URLError:<urlopen error timed out> (not counted toward termination)
+vdp chunk vdp008.htm FAILED status=ERR:URLError:<urlopen error timed out> (not counted toward termination)
+vdp 5 consecutive errors — server breather 120s

@@ -1,0 +1,132 @@
+<HTML>
+<HEAD>
+<TITLE>TITUS Texts: Middle Persian Corpus Jamasp-Asana: Index</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">
+<META NAME="Author" CONTENT="Jost Gippert">
+<META NAME="Description" CONTENT="TITUS: Texts: Middle Persian Corpus Jamasp-Asana: Index>
+<META NAME="KeyWords" CONTENT="TITUS Texte Texts Middle Persian Corpus Jamasp-Asana">
+</HEAD>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+function frcheck() {
+  bIsframe = top.location.href.indexOf ('jamas.htm');
+  if (bIsframe == -1)
+	{
+		top.location= 'jamas.htm';
+	}
+}
+function mm(mx) {
+mx = "titus"
+mx = mx + "@";
+mx = "lto:" + mx;
+mx = "mai" + mx;
+mx = mx + "em.uni-frankfurt.de";
+location.href = mx;
+}
+// -->
+</script>
+<SCRIPT language="JavaScript">
+<!--
+function TTref() {
+var reference="jamas";
+var selInd=0;
+var xxx=0;
+var txtnr=1;
+
+txtnr = document.TTForm.TT2.selectedIndex + 1 + xxx;
+if (txtnr > 999) reference="jama";
+if (txtnr > 9999) reference="jam";
+if (txtnr < 100) reference=reference+"0";
+if (txtnr < 10) reference=reference+"0";
+reference=reference+txtnr+".htm#PT";
+for (xxx=1; xxx <5; xxx++) {
+if (xxx==2) {
+selInd = document.TTForm.TT2.selectedIndex;
+if (document.TTForm.TT2.options[selInd].value != "") {
+reference=reference+"_";
+reference = reference+document.TTForm.TT2.options[selInd].value;
+}
+}
+if (xxx==3) {
+if (document.TTForm.TT3.value != "") {
+reference=reference+"_";
+reference = reference+document.TTForm.TT3.value;
+}
+}
+}
+TTaufruf(reference);
+return;
+}
+
+function TTaufruf(reference) {
+tframe=window.open(reference,target="etatext");
+return;
+}
+
+function TTrefx() {
+var reference="jamas";
+xframe=window.open(reference+".htm", target="_top");
+return;
+}
+
+// -->
+</SCRIPT>
+<BODY onload="JavaScript:frcheck()" background="/pergtxt.jpg">
+<DIV ALIGN=CENTER>
+<FORM NAME="TTForm" onSubmit="return TTref()">
+<br>Text level no. 2:<BR>
+Text: 
+<SELECT NAME="TT2">
+<OPTION VALUE="Ay.Zar.">Ay.Zar.
+<OPTION VALUE="Sahr.Er.">Sahr.Er.
+<OPTION VALUE="Abd.Sah.Sist.">Abd.Sah.Sist.
+<OPTION VALUE="Husr.Kaw.Red.">Husr.Kaw.Red.
+<OPTION VALUE="Hand.Pes.A">Hand.Pes.A
+<OPTION VALUE="Hand.Pes.B">Hand.Pes.B
+<OPTION VALUE="Hand.Pes.C">Hand.Pes.C
+<OPTION VALUE="Hand.Pes.D">Hand.Pes.D
+<OPTION VALUE="Cid.Hand.Por.">Cid.Hand.Por.
+<OPTION VALUE="Hand.Dan.Mazd.">Hand.Dan.Mazd.
+<OPTION VALUE="Hand.Husr.Kaw.">Hand.Husr.Kaw.
+<OPTION VALUE="Hand.Adurb.Marasp.">Hand.Adurb.Marasp.
+<OPTION VALUE="Frgm.">Frgm.
+<OPTION VALUE="Hand.Wehz.Farr.Per.">Hand.Wehz.Farr.Per.
+<OPTION VALUE="Pass.A">Pass.A
+<OPTION VALUE="Pass.B">Pass.B
+<OPTION VALUE="Saxw.Ad.Farr.">Saxw.Ad.Farr.
+<OPTION VALUE="Waz.Baxt-Afr.">Waz.Baxt-Afr.
+<OPTION VALUE="Nih.Get.">Nih.Get.
+<OPTION VALUE="Col.A">Col.A
+<OPTION VALUE="Col.B">Col.B
+<OPTION VALUE="Ner.Zahr">Ner.Zahr
+<OPTION VALUE="Ay.Wuz.Mihr">Ay.Wuz.Mihr
+<OPTION VALUE="Fraw.Hord.">Fraw.Hord.
+<OPTION VALUE="Dr.Asur.">Dr.Asur.
+<OPTION VALUE="Wiz.Catr.">Wiz.Catr.
+<OPTION VALUE="Hand.Dastw.">Hand.Dastw.
+<OPTION VALUE="Mad.Sih-roz.Fragm.">Mad.Sih-roz.Fragm.
+<OPTION VALUE="Panj-Xem">Panj-Xem
+<OPTION VALUE="Nam.nibes.">Nam.nibes.
+<OPTION VALUE="Paym.Kad.Xwad.">Paym.Kad.Xwad.
+<OPTION VALUE="Waz.Adurb.Marasp.">Waz.Adurb.Marasp.
+<OPTION VALUE="Dar.Hunsand.">Dar.Hunsand.
+<OPTION VALUE="Stayen.Afr.">Stayen.Afr.
+<OPTION VALUE="Wahr.Warz.">Wahr.Warz.
+<OPTION VALUE="Xem-Xr.Farr.Mard">Xem-Xr.Farr.Mard
+<OPTION VALUE="Frazam.Nib.">Frazam.Nib.
+</SELECT><BR>
+<br>Text level no. 3:<BR>
+Sentence: 
+<INPUT NAME="TT3" TYPE="text" size=5></INPUT>
+<br><INPUT TYPE="submit" VALUE="lookup">
+<br><INPUT TYPE="button" VALUE="reset" onclick="return TTrefx()">
+</FORM>
+<div align=center>OR<br>
+<a href="jamaslex.htm" target="_top">Switch to Word Index</A><br>
+<br>
+<b>Attention!</b> This document is encoded in Unicode (UTF-8) format.
+To display the scripts contained in it, you may have to install the
+<A HREF="/unicode/unitest2.htm#TITUUT" target="_blank">TITUS Unicode font</A>.
+Please note that this is available for usage with MS-Win95, MS-Win98, and MS-WinNT only.
+</DIV>
+</BODY></HTML>

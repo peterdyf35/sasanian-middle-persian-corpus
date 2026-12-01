@@ -1,0 +1,126 @@
+{
+  "project": "Sasanian Middle Persian — Comprehensive Digital Corpus",
+  "phase": 2,
+  "generated_at": "2026-12-02T00:00:00Z",
+  "access_date": "2026-12-01",
+  "totals": {
+    "downloaded_files": 3025,
+    "unique_sha256": 3023,
+    "total_size_bytes": 268728302,
+    "sources_with_downloads": 4,
+    "extraction_result_records": 628,
+    "failed_download_attempts": 51,
+    "unique_files_on_disk": 3024
+  },
+  "per_source": {
+    "OpenAMPD": {
+      "available_records": 152,
+      "records_tested": 152,
+      "records_downloaded": 152,
+      "records_parsed": 152,
+      "files": 457,
+      "total_size_bytes": 9709190,
+      "formats": [
+        "TEI XML",
+        "HTML",
+        "JSON",
+        "XAR"
+      ],
+      "success_rate_documents": "100%",
+      "notes": "152 XML + 152 HTML + 152 meta JSON + 1 .xar. ePUB/PDF/TeX exports 0/15 (server 500). Images 0 collected (unproven)."
+    },
+    "TITUS": {
+      "available_records": 28,
+      "records_tested": 28,
+      "records_downloaded": 28,
+      "records_parsed": 28,
+      "files": 2355,
+      "total_size_bytes": 54388649,
+      "formats": [
+        "HTML"
+      ],
+      "success_rate_texts": "100%",
+      "notes": "2187 content chunks + 140 nav/word-index files. ~976,816 words (approx, worker count). 7 further items unavailable (in preparation/desiderata)."
+    },
+    "MPCD": {
+      "available_records": 54,
+      "records_tested": 25,
+      "records_downloaded": 0,
+      "records_parsed": 0,
+      "files": 2,
+      "total_size_bytes": 2992084,
+      "formats": [
+        "PDF (documentation only)"
+      ],
+      "success_rate_corpus_texts": "0%",
+      "notes": "0 corpus texts collected. 2 documentation PDFs only. Corpus size ~705,000 tokens (project pages also say 54 texts / ~687,000 words)."
+    },
+    "Sasanika": {
+      "available_records": 96,
+      "records_tested": 95,
+      "records_downloaded": 96,
+      "records_parsed": 96,
+      "files": 211,
+      "total_size_bytes": 201638379,
+      "formats": [
+        "HTML",
+        "PDF",
+        "JPG",
+        "PNG"
+      ],
+      "success_rate_pages": "inscriptions 100% (65/65); Texts 97% (30/31)",
+      "notes": "65 inscriptions + 31 Texts entries; 210 files on disk (201,638,379 bytes). Manifest has 211 rows: the 17,483,901-byte Denkard PDF is listed twice (same path, two hosts). Two JPGs share identical bytes under different filenames (two distinct files). Periods: Sasanian 27, Early Islamic 10, Later MP 2, undated 26. Full-text 15, partial 13, stub 37 (inscriptions)."
+    },
+    "ParsiPy": {
+      "available_records": null,
+      "records_tested": null,
+      "records_downloaded": null,
+      "records_parsed": null,
+      "files": 0,
+      "total_size_bytes": 0,
+      "formats": [
+        "Python package (tool, not a dataset)"
+      ],
+      "success_rate": "static evaluation complete; live install/run blocked (unverified)",
+      "notes": "MIT. Shipped v0.1 ~half of paper claims; embeddings not shipped; P2T rule-based WER ~30% per paper."
+    }
+  },
+  "inventory_counts": {
+    "titus_texts_downloaded": 28,
+    "titus_texts_unavailable": 7,
+    "sasanika_inscriptions": 65,
+    "sasanika_periods": {
+      "Sasanian": 27,
+      "undated": 26,
+      "Early Islamic": 10,
+      "Later Middle Persian": 2
+    },
+    "sasanika_completeness": {
+      "full": 15,
+      "stub": 37,
+      "partial": 13
+    }
+  },
+  "licensing_summary": {
+    "open_licence_cc_by_nc_sa": [
+      "OpenAMPD"
+    ],
+    "mit_tool": [
+      "ParsiPy"
+    ],
+    "no_open_licence": [
+      "TITUS",
+      "Sasanika"
+    ],
+    "unknown": [
+      "MPCD"
+    ]
+  },
+  "caveats": [
+    "TITUS word count (~976,816) is the worker's approximate count from HTML text, not independently re-measured.",
+    "MPCD available_records uses 54 (CCEH/CERES) while the homepage says ~50 texts; tokens ~705,000 vs ~687,000 words is an inconsistency in the project's own materials.",
+    "Sasanika manifest has 211 rows for 210 files on disk: the 17,483,901-byte Denkard PDF is listed twice (same path, two source hosts). A second duplicate-content pair (two JPGs, 331,024 bytes each) are two distinct files. Totals use on-disk bytes (268,728,302), not row sums.",
+    "TITUS failed_downloads.csv rows are transient timeouts, all recovered and SHA-verified; Sasanika rows include 11 recovered downloader-bug failures.",
+    "No model training was begun in Phase 2."
+  ]
+}

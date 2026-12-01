@@ -74,3 +74,8 @@ dk6 lookup-x1 dk6x1.htm -> 200 17709
 dk6 rightframe-xx dk6xx.htm -> 200 1192
 dk6 word-index dk6lex.htm -> 200 1265
 dk6 chunk dk6038.htm FAILED status=ERR:URLError:<urlopen error timed out>
+dk6 chunk dk6039.htm FAILED status=ERR:URLError:<urlopen error timed out>
+DONE dk6: 37 chunks (last n=39, terminal misses=2)
+dk7 frameset dk7.htm -> ERR:URLError:<urlopen error timed out> 0
+dk7 index dk7x.htm -> ERR:URLError:<urlopen error timed out> 0
+dk7 lookup-x1 dk7x1.htm -> ERR:URLError:<urlopen error timed out> 0

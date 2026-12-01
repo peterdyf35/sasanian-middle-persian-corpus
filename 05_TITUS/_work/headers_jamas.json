@@ -1,0 +1,824 @@
+[
+ {
+  "file": "jamas_jamas001.htm",
+  "title": "Corpus of Pahlavi Texts",
+  "labels": {
+   "Text": "Ay.Zar.",
+   "Book": "PT"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Pahlavi"
+  ],
+  "entry": "On the basis of the edition by Jamaspji Dastur Minocherji Jamasp-Asana , Pahlavi Texts , [reedited with] Transcription [and] Translation [by] Said Orian , Tehran 1992 entered by J . Gippert , Frankfurt , 1997; corrections and improvements by Carlo Cereti , Vienna , 1997, and Thomas Jügel , Frankfurt , 2007-2008",
+  "version": "Jost Gippert , Frankfurt a/M , 28.2.1998 / 22.6.1998 / 26.9.1999 / 1.6.2000 / 23.11.2002 / 18.8.2008 Page: 200   Text: Ay.Zar.     [<ayādgār ī zarērān>] [pad nām ī dādār ohrmazd]",
+  "version_dates": [
+   "28.2.1998",
+   "22.6.1998",
+   "26.9.1999",
+   "1.6.2000",
+   "23.11.2002",
+   "18.8.2008"
+  ],
+  "last_change": "18.8.2008",
+  "sentences": 119,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 3995,
+  "first_words": "pad nām ī dādār ohrmazd ud murwāg jahišn ī nēk , tan drustīh ud dagr-zīwišnīh har wehān ud frārōn kunišnān , nām čišt ōy kē rāy nibēsīhēd .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Book: PT   Corpus of Pahlavi Texts On the basis of the edition by Jamaspji Dastur Minocherji Jamasp-Asana , Pahlavi Texts , [reedited with] Transcription [and] Translation [by] Said Orian , Tehran 1992 entered by J . Gippert , Frankfurt , 1997; corrections and improvements by Carlo Cereti , Vienna , 1997, and Thomas Jügel , Frankfurt , 2007-2008; TITUS version by Jost Gippert , Frankfurt a/M , 28.2.1998 / 22.6.1998 / 26.9.1999 / 1.6.2000 / 23.11.2002 / 18.8.2008 Page: 200   Text: Ay.Zar.     [<ayādgār ī zarērān>] [pad nām ī dādār ohrmazd]"
+ },
+ {
+  "file": "jamas_jamas002.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Sahr.Er.",
+   "Part No": "2"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 61,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1390,
+  "first_words": "pad nām ud nērōg ud ayārīh ī dādār ohrmazd , jadag ī nēk .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 2 Text: Sahr.Er.     [šahr<estān>īhā ī ērān] pad nām ī dādār ī weh , abzōnīg"
+ },
+ {
+  "file": "jamas_jamas003.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Abd.Sah.Sist.",
+   "Part No": "3"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 16,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 470,
+  "first_words": "abdīh ud sahīgīh ī zamīg ī sīstān az abārīg šahrīhā ēd rāy abērtar ud weh .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 3 Text: Abd.Sah.Sist.     [abdīh ud sahīgīh ī sīstān] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas004.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Husr.Kaw.Red.",
+   "Part No": "4"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 125,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 2579,
+  "first_words": "ērān-winnārd-kawādīg rēdag-ē wāspuhr nām dast ēr-kaš pēš ī šāhān-šāh ēstād .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 4 Text: Husr.Kaw.Red.     [husraw ī kawādān ud rēdag-ē] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas005.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Hand.Pes.A",
+   "Part No": "5"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 9,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 142,
+  "first_words": "xwāstag ī tan drustīh weh .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 5 Text: Hand.Pes.A     [handarzīhā ī pēšēnīgān] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas006.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Hand.Pes.B",
+   "Part No": "6"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 9,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 228,
+  "first_words": "pad dād ud dēn raftan .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 6 Text: Hand.Pes.B     pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas007.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Hand.Pes.C",
+   "Part No": "7"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 118,
+  "first_words": "pad dard ast kē xrad nē dārēd .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 7 Text: Hand.Pes.C     pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas008.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Hand.Pes.D",
+   "Part No": "8"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 12,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 174,
+  "first_words": "dānāgīh rāy tāg nēst .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 8 Text: Hand.Pes.D     pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas009.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Cid.Hand.Por.",
+   "Part No": "9"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 59,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 2105,
+  "first_words": "pōryōtkēšān ī frodom-dānišnān pad paydāgīh ī az dēn , bē guft ēstēd kū har mardōm ka ō dād ī pānzdah sālag rasēd ēg-iš ēn and čiš bē dānistan abāyēd kū : kē hēm",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 9 Text: Cid.Hand.Por.     [čīdag handarz ī pōryōtkēšān] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas010.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Hand.Dan.Mazd.",
+   "Part No": "10"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 20,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 847,
+  "first_words": "gōš andar dārēd pahlomīhā , mardōmān kē hēd māzdēsn ī kišwar , ašnawēd ān ī dānāg gōwišn , ī frārōn handarz ī ohrmazd ud amahraspandān .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 10 Text: Hand.Dan.Mazd.     [handarz ī dānāgān ō māzdēsnān] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas011.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Hand.Husr.Kaw.",
+   "Part No": "11"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 13,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 591,
+  "first_words": "ēdōn gōwēnd kū anōšag ruwān husraw ī kawādān andar ēd ka purr-gāh būd pēš az ān ka gyān az tan judāg bawēd pad handarz ō gēhānīgān guft kū čiyōn ka ēn gyān az t",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 11 Text: Hand.Husr.Kaw.     [handarz ī husraw ī kawādān] pad nām ī yazdān <ud> jadag <ī> nēk"
+ },
+ {
+  "file": "jamas_jamas012.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Hand.Adurb.Marasp.",
+   "Part No": "12"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 154,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 2615,
+  "first_words": "ēn paydāg {!} kū ādurbād rāy frazand tanīg-zād nē būd ud az ān pas abestān ō yazdān kard , dagr nē mad kū ādurbād rāy frazand-ē būd ēg drust xēmīh ī zardušt ī s",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 12 Text: Hand.Adurb.Marasp.     handarz ī anōšag ruwan ādurbād māraspandān . pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas013.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Frgm.",
+   "Part No": "13"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 262,
+  "first_words": "... menišn awiš , akōman , andar {indar ?}, sāwul , nāghēd {*nānghīs ?}, tariz .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 13 Text: Frgm.     A fragment"
+ },
+ {
+  "file": "jamas_jamas014.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Hand.Wehz.Farr.Per.",
+   "Part No": "14"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 30,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 705,
+  "first_words": "wehzād farrox pērōz ī rāst guftār ī frazānag saxwan <guft> kū-m uzmūd hēd : xrad weh . mēnōg <ud> kunišn ī gētīg har čiš-ē pad xrad baxt ēstēd . ōy purr xrad ha",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 14 Text: Hand.Wehz.Farr.Per.     [handarz ī wehzād farrox pērōz] [pad nām ī dādār ahrmazd]"
+ },
+ {
+  "file": "jamas_jamas015.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Pass.A",
+   "Part No": "15"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 11,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 264,
+  "first_words": "kirbag kardan rāy ranj abar xwēštan padīriftan .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 15 Text: Pass.A     [Passage] pad nām ī ohrmazd"
+ },
+ {
+  "file": "jamas_jamas016.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Pass.B",
+   "Part No": "16"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 1,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 111,
+  "first_words": "rādīh kardan , rāst guftan , zan kardan ud paywand ī gētīg rāyēnīdan ud yašt kardan ud pad dēn āstawān būdan ud xwēdōdah kardan ud ātaxš wahrām nišāstan ud gāhā",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 16 Text: Pass.B     [Passage] pad nām ī yazd<ān>"
+ },
+ {
+  "file": "jamas_jamas017.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Saxw.Ad.Farr.",
+   "Part No": "17"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 10,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 213,
+  "first_words": "pursīd kū xrad čē ud dāštār ī xrad čē .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 17 Text: Saxw.Ad.Farr.     saxwan ēw-čand ādur-farrōbag farrox-zādān guft pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas018.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Waz.Baxt-Afr.",
+   "Part No": "18"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 11,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 283,
+  "first_words": "gōwēnd kū baxt-āfrīd guft kū ēč mardōm {!} nēst az man tuwāngar-tar jud az ōy kē az man hunsand-tar .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 18 Text: Waz.Baxt-Afr.     [wāzagīhā ī baxt-āfrīd ud ādurbād ī zarduštān] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas019.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Nih.Get.",
+   "Part No": "19"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 6,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 167,
+  "first_words": "ēn-iz gōwēnd kū čiš gētīg pad wīst-panj bahr nihād ēstēd . panj pad baxt , panj pad kunišn , panj pad xōg ud panj pad gōhr ud panj pad abarmānd .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 19 Text: Nih.Get.     [nihišn ī čiš ī gētīg] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas020.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Col.A",
+   "Part No": "20"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 1,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 124,
+  "first_words": "ēn ayādgārīhā nibištag būd ēstād pad māh wahman ī andar sāl sē-sad wīst ud {!} čahār , rōz dēn pad ādur , dagr zīwād , dēn-panāh ī ēdar-pāy az bahr ī dagr zīwād",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 20 Text: Col.A     pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas021.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Col.B",
+   "Part No": "21"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 1,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 132,
+  "first_words": "ēn ayādgār andar rōz xwaršēd māh šahrewar kadēm {kadīm} wihēzagīg sāl ī šaš-sad nawad ēk andar šahr tānag pad gazīrag zrēh man dēn bandag mihr-ābān kay-husraw m",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 21 Text: Col.B     pad nām ī yazdan"
+ },
+ {
+  "file": "jamas_jamas022.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Ner.Zahr",
+   "Part No": "22"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 1,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 118,
+  "first_words": "māh spandarmad ud rōz spandarmad ud rōz spandarmad ud māh spandarmad ud spandarmad māh , spandarmad rōz , bast hēm zahr , wiš ud zafar ī hamāg xrafstarān pad nā",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 22 Text: Ner.Zahr     [nērang ī zahr bastan] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas023.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Ay.Wuz.Mihr",
+   "Part No": "23"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 265,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 3142,
+  "first_words": "jadag ī nēk bawād ān ī weh pad tan ruwān ud xwāstag . ēdōn bawād .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 23 Text: Ay.Wuz.Mihr     [ayādgār ī wuzurg-mihr] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas024.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Fraw.Hord.",
+   "Part No": "24"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 48,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1124,
+  "first_words": "pursīd ahlaw zarduxšt az ohrmazd kū čē rāy mardōmān māh frawardīn rōz ī hordād az abārīg rōzīhā pad meh ud weh ud grāmīg-tar dārēnd .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 24 Text: Fraw.Hord.     [māh ī frawardīn rōz ī hordād] pad nām ī dādār ohrmazd"
+ },
+ {
+  "file": "jamas_jamas025.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Dr.Asur.",
+   "Part No": "25"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 118,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1209,
+  "first_words": "draxt-ē rust ēst tar ō šahr āsūrīg",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 25 Text: Dr.Asur.     [draxt ī āsūrīg] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas026.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Wiz.Catr.",
+   "Part No": "26"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 38,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1171,
+  "first_words": "ēdōn gōwēnd kū andar xwadāyīh ī husrawag {husraw} anōšag ruwān az sačidarm ī wuzurg , šahryār ī hindūgān-šā , abar uzmūdan ī xrad ud dānāgīh ī ērānšahrīgān ud s",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 26 Text: Wiz.Catr.     [wizārišn ī čatrang ud nihišn ī nēw-ardaxšīr] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas027.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Hand.Dastw.",
+   "Part No": "27"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 35,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1117,
+  "first_words": "weh-dēn mardōm rāy paydāg kū dastwarān guft ēstēd kū mardōmān har rōz pad ōšbām sē druz pēš āyēd čiyōn nasrušt ud ajahānīh <ud> an-āstawānīh .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 27 Text: Hand.Dastw.     [handarz ī dastwarān ō weh-dēnān] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas028.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Mad.Sih-roz.Fragm.",
+   "Part No": "28",
+   "Fragment": "from"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 1,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 151,
+  "first_words": "(wahman rōz pad nām) ī meh frēstag imrōz hanjaman uskār-ē pad xrad kardan , ō dar ī šāhīgan šudan ud šāhīgān-iz dānāgān ud framān-burdārān ō handēmānīh hištan u",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 28 Text: Mad.Sih-roz.Fragm.     [A Fragment from mādayān sīh rōzag]"
+ },
+ {
+  "file": "jamas_jamas029.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Panj-Xem",
+   "Part No": "29"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 16,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 400,
+  "first_words": "abar panj xēm ī āsrōnān ud dah handarz kē hamāg handarz ī dēn abar paywastag .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 29 Text: Panj-Xem     [abar panj xēm ī āsrōnān] pad nām ī dādār ohrmazd"
+ },
+ {
+  "file": "jamas_jamas030.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Nam.nibes.",
+   "Part No": "30"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 44,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1503,
+  "first_words": "nūn nibēsīhēd , pad sazīd nibišt , nāmag-ē ō kas kas xwadāyān , ō pādixšāyān ud mehān ud abarmānīgān hamē pērōzgar , ō kardārān hamāg farroxtar , ō awēšān kē pa",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 30 Text: Nam.nibes.     [abar ēwēnag nāmag nibēsišnīh] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas031.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Paym.Kad.Xwad.",
+   "Part No": "31"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 11,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 606,
+  "first_words": "andar māh wahman ī sāl šaš-sad <ud> wīst haft pas az sāl ī wīst ī ōy ī yazdgird šāhān šāh šahryārān , nāf ī ōy ī abarwēz husraw šāhān šāh ī ohrmazdān , frāz naz",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 31 Text: Paym.Kad.Xwad.     [abar paymānag ī kadag-xwadāyīh] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas032.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Waz.Adurb.Marasp.",
+   "Part No": "32"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 78,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1775,
+  "first_words": "ēn wāzag ē-čand anōšag-ruwān ādurbād ī māraspandān andar bē widerišnīh ō gētīgān guft ud čāšt kū ayād pad daxšag dārēd ud kār u-š gīrēd : hanbār ma kunēd kū-tān",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 32 Text: Waz.Adurb.Marasp.     [wāzag ē-čand ī ādurbād ī māraspandān] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas033.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Dar.Hunsand.",
+   "Part No": "33"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 8,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 229,
+  "first_words": "dārūg ī hunsandīh pad čiš-ē čārag nē baxt ēstēd ud ān-iz ī čārag <ud> darmān āsānīh ēn jahēd .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 33 Text: Dar.Hunsand.     [dārūg ī hunsandīh] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas034.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Stayen.Afr.",
+   "Part No": "34"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 21,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 833,
+  "first_words": "āzādīh az yazdān ud wehān andar har gāh <ud> zamān guftan ud hangārdan sazāgwār , pad nāmčišt andar rōzgār-ē pad ēn ēwēnag .",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 34 Text: Stayen.Afr.     [abar stāyēnīdārīh ī sūr āfrīn] pad nām ī dādār"
+ },
+ {
+  "file": "jamas_jamas035.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Wahr.Warz.",
+   "Part No": "35"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 2,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 299,
+  "first_words": "kay bawād ka payk-ē āyēd az hindūgān , ka mad ān ī šā-wahrām az dūd<-ag> kayān , ka pil ast hazār , abar sarān sar ast pīlbān , ka ārāstag drafš dārēd pad ēwēn ",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 35 Text: Wahr.Warz.     [abar madan ī šā-wahrām {!} ī warzāwand] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas036.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Xem-Xr.Farr.Mard",
+   "Part No": "36"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 22,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 1075,
+  "first_words": "farrox mard az ēn paydāy kē ranj wehīh ud hunar nigerēd , abzār kardan rāy tuxšāg , pad frārōnīh rawēd kirbag pad ārzōg xwāhēd , waran a-kār az menišn abēzār ku",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 36 Text: Xem-Xr.Farr.Mard     [abar xēm ud xrad ī farrox mard] pad nām ī yazdān"
+ },
+ {
+  "file": "jamas_jamas037.htm",
+  "title": "Middle Persian Corpus Jamasp-Asana",
+  "labels": {
+   "Text": "Frazam.Nib.",
+   "Part No": "37"
+  },
+  "reader_code": null,
+  "lang_hints": [
+   "Middle Persian"
+  ],
+  "entry": null,
+  "version": null,
+  "version_dates": [],
+  "last_change": null,
+  "sentences": 12,
+  "lines_ms": 0,
+  "lines_ed": 0,
+  "words": 392,
+  "first_words": "(1) frazāmēnīd ēn nibēg pad hindūgān pad šahr tānag {tāna/thāna} pad ātaxš-xānag andar rōz frawardīn ud māh ādur wihēzag abar sāl šaš-sad nawad ēk . man dēn ban",
+  "header_text": "onload=\"JavaScript:frcheck()\" background=\"/pergtxt.jpg\"> TITUS Middle Persian Corpus Jamasp-Asana Part No. 37 Text: Frazam.Nib.     [frazamēnišn ī nībēg] [Numbering of paragraphs added . J .G .]"
+ }
+]

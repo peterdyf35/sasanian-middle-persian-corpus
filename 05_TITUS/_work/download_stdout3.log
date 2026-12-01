@@ -1,0 +1,66 @@
+START bulk download; already-done files: 2099
+DONE mirma: 430 chunks (last n=432, terminal misses=2)
+DONE manre: 134 chunks (last n=136, terminal misses=2)
+DONE serms: 23 chunks (last n=25, terminal misses=2)
+DONE arda: 101 chunks (last n=103, terminal misses=2)
+DONE andoshn: 16 chunks (last n=18, terminal misses=2)
+DONE bundahis: 29 chunks (last n=31, terminal misses=2)
+DONE dadden: 93 chunks (last n=95, terminal misses=2)
+DONE dk4: 111 chunks (last n=113, terminal misses=2)
+DONE dk5: 24 chunks (last n=26, terminal misses=2)
+DONE dk6: 613 chunks (last n=615, terminal misses=2)
+DONE dk7: 12 chunks (last n=14, terminal misses=2)
+DONE kap: 19 chunks (last n=21, terminal misses=2)
+DONE mx: 63 chunks (last n=65, terminal misses=2)
+DONE mhd: 42 chunks (last n=44, terminal misses=2)
+DONE psalter: 27 chunks (last n=29, terminal misses=2)
+DONE pahlriv: 65 chunks (last n=67, terminal misses=2)
+DONE yvrpt: 96 chunks (last n=98, terminal misses=2)
+DONE oavpt: 23 chunks (last n=25, terminal misses=2)
+DONE yavpt: 11 chunks (last n=13, terminal misses=2)
+DONE purs: 59 chunks (last n=61, terminal misses=2)
+DONE vdp: 9 chunks (last n=11, terminal misses=2)
+vd19 frameset vd-19.htm -> 200 1398
+vd19 index vd-19x.htm -> 200 1916
+vd19 lookup-x1 vd-19x1.htm -> 200 3735
+vd19 rightframe-xx vd-19xx.htm -> 200 1331
+vd19 word-index vd-19lex.htm -> 200 1400
+vd19 chunks: 50 so far (n=50)
+DONE vd19: 50 chunks (last n=52, terminal misses=2)
+snstrl frameset snstr.htm -> 200 1313
+snstrl index snstrx.htm -> 200 1735
+snstrl lookup-x1 snstrx1.htm -> 200 2729
+snstrl rightframe-xx snstrxx.htm -> 200 1246
+snstrl word-index snstrlex.htm -> 200 1315
+DONE snstrl: 23 chunks (last n=25, terminal misses=2)
+snstrs frameset snstr.htm -> 200 1313
+snstrs index snstrx.htm -> 200 1735
+snstrs lookup-x1 snstrx1.htm -> 200 2729
+snstrs rightframe-xx snstrxx.htm -> 200 1246
+snstrs word-index snstrlex.htm -> 200 1315
+DONE snstrs: 23 chunks (last n=25, terminal misses=2)
+zadspram frameset zadsp.htm -> 200 1297
+zadspram index zadspx.htm -> 200 1610
+zadspram lookup-x1 zadspx1.htm -> 200 3308
+zadspram rightframe-xx zadspxx.htm -> 200 1230
+zadspram word-index zadsplex.htm -> 200 1299
+DONE zadspram: 36 chunks (last n=38, terminal misses=2)
+zwy frameset zwy.htm -> 200 1285
+zwy index zwyx.htm -> 200 1595
+zwy lookup-x1 zwyx1.htm -> 200 2708
+zwy rightframe-xx zwyxx.htm -> 200 1214
+zwy word-index zwylex.htm -> 200 1287
+DONE zwy: 11 chunks (last n=13, terminal misses=2)
+jamas frameset jamas.htm -> 200 1351
+jamas index jamasx.htm -> 200 1662
+jamas lookup-x1 jamasx1.htm -> 200 4103
+jamas rightframe-xx jamasxx.htm -> 200 1284
+jamas word-index jamaslex.htm -> 200 1353
+DONE jamas: 37 chunks (last n=39, terminal misses=2)
+mpt frameset mpt.htm -> 200 1285
+mpt index mptx.htm -> 200 1750
+mpt lookup-x1 mptx1.htm -> 200 2531
+mpt rightframe-xx mptxx.htm -> 200 1214
+mpt word-index mptlex.htm -> 200 1287
+DONE mpt: 7 chunks (last n=9, terminal misses=2)
+ALL DONE

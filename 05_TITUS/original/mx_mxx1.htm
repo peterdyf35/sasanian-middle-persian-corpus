@@ -1,0 +1,155 @@
+<HTML>
+<HEAD>
+<TITLE>TITUS Texts: Menog-i xrad: Index</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">
+<META NAME="Author" CONTENT="Jost Gippert">
+<META NAME="Description" CONTENT="TITUS: Texts: Menog-i xrad: Index>
+<META NAME="KeyWords" CONTENT="TITUS Texte Texts Menog-i xrad">
+</HEAD>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+function frcheck() {
+  bIsframe = top.location.href.indexOf ('mx.htm');
+  if (bIsframe == -1)
+	{
+		top.location= 'mx.htm';
+	}
+}
+function mm(mx) {
+mx = "titus"
+mx = mx + "@";
+mx = "lto:" + mx;
+mx = "mai" + mx;
+mx = mx + "em.uni-frankfurt.de";
+location.href = mx;
+}
+// -->
+</script>
+<SCRIPT language="JavaScript">
+<!--
+function TTref() {
+var reference="mx";
+var selInd=0;
+var xxx=0;
+var txtnr=1;
+
+txtnr = document.TTForm.TT2.selectedIndex + 1 + xxx;
+if (txtnr < 100) reference=reference+"0";
+if (txtnr < 10) reference=reference+"0";
+reference=reference+txtnr+".htm#MX";
+for (xxx=1; xxx <4; xxx++) {
+if (xxx==2) {
+selInd = document.TTForm.TT2.selectedIndex;
+if (document.TTForm.TT2.options[selInd].value != "") {
+reference=reference+"_";
+reference = reference+document.TTForm.TT2.options[selInd].value;
+}
+}
+if (xxx==3) {
+if (document.TTForm.TT3.value != "") {
+reference=reference+"_";
+reference = reference+document.TTForm.TT3.value;
+}
+}
+}
+TTaufruf(reference);
+return;
+}
+
+function TTaufruf(reference) {
+tframe=window.open(reference,target="etatext");
+return;
+}
+
+function TTrefx() {
+var reference="mx";
+xframe=window.open(reference+".htm", target="_top");
+return;
+}
+
+// -->
+</SCRIPT>
+<BODY onload="JavaScript:frcheck()" background="/pergtxt.jpg">
+<DIV ALIGN=CENTER>
+<FORM NAME="TTForm" onSubmit="return TTref()">
+<br>Text level no. 2:<BR>
+Chapter: 
+<SELECT NAME="TT2">
+<OPTION VALUE="i">i
+<OPTION VALUE="ii">ii
+<OPTION VALUE="iii">iii
+<OPTION VALUE="iv">iv
+<OPTION VALUE="v">v
+<OPTION VALUE="vi">vi
+<OPTION VALUE="vii">vii
+<OPTION VALUE="viii">viii
+<OPTION VALUE="ix">ix
+<OPTION VALUE="x">x
+<OPTION VALUE="xi">xi
+<OPTION VALUE="xii">xii
+<OPTION VALUE="xiii">xiii
+<OPTION VALUE="xiv">xiv
+<OPTION VALUE="xv">xv
+<OPTION VALUE="xvi">xvi
+<OPTION VALUE="xvii">xvii
+<OPTION VALUE="xviii">xviii
+<OPTION VALUE="xix">xix
+<OPTION VALUE="xx">xx
+<OPTION VALUE="xxi">xxi
+<OPTION VALUE="xxii">xxii
+<OPTION VALUE="xxiii">xxiii
+<OPTION VALUE="xxiv">xxiv
+<OPTION VALUE="xxv">xxv
+<OPTION VALUE="xxvi">xxvi
+<OPTION VALUE="xxvii">xxvii
+<OPTION VALUE="xxviii">xxviii
+<OPTION VALUE="xxix">xxix
+<OPTION VALUE="xxx">xxx
+<OPTION VALUE="xxxi">xxxi
+<OPTION VALUE="xxxii">xxxii
+<OPTION VALUE="xxxiii">xxxiii
+<OPTION VALUE="xxxiv">xxxiv
+<OPTION VALUE="xxxv">xxxv
+<OPTION VALUE="xxxvi">xxxvi
+<OPTION VALUE="xxxvii">xxxvii
+<OPTION VALUE="xxxviii">xxxviii
+<OPTION VALUE="xxxix">xxxix
+<OPTION VALUE="xl">xl
+<OPTION VALUE="xli">xli
+<OPTION VALUE="xlii">xlii
+<OPTION VALUE="xliii">xliii
+<OPTION VALUE="xliv">xliv
+<OPTION VALUE="xlv">xlv
+<OPTION VALUE="xlvi">xlvi
+<OPTION VALUE="xlvii">xlvii
+<OPTION VALUE="xlviii">xlviii
+<OPTION VALUE="xlix">xlix
+<OPTION VALUE="l">l
+<OPTION VALUE="li">li
+<OPTION VALUE="lii">lii
+<OPTION VALUE="liii">liii
+<OPTION VALUE="liv">liv
+<OPTION VALUE="lv">lv
+<OPTION VALUE="lvi">lvi
+<OPTION VALUE="lvii">lvii
+<OPTION VALUE="lviii">lviii
+<OPTION VALUE="lix">lix
+<OPTION VALUE="lx">lx
+<OPTION VALUE="lxi">lxi
+<OPTION VALUE="lxii">lxii
+<OPTION VALUE="lxiii">lxiii
+</SELECT><BR>
+<br>Text level no. 3:<BR>
+Sentence: 
+<INPUT NAME="TT3" TYPE="text" size=5></INPUT>
+<br><INPUT TYPE="submit" VALUE="lookup">
+<br><INPUT TYPE="button" VALUE="reset" onclick="return TTrefx()">
+</FORM>
+<div align=center>OR<br>
+<a href="mxlex.htm" target="_top">Switch to Word Index</A><br>
+<br>
+<b>Attention!</b> This document is encoded in Unicode (UTF-8) format.
+To display the scripts contained in it, you may have to install a Unicode-compatible font such as the
+<A HREF="/unicode/unitest2.htm#TITUUT" target="_blank">TITUS Unicode font</A>.
+</DIV>
+</BODY></HTML>
