@@ -1,0 +1,118 @@
+<HTML>
+<HEAD>
+<TITLE>TITUS Texts: Sermon of the Soul: Index</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">
+<META NAME="Author" CONTENT="Jost Gippert">
+<META NAME="Description" CONTENT="TITUS: Texts: Sermon of the Soul: Index>
+<META NAME="KeyWords" CONTENT="TITUS Texte Texts Sermon of the Soul">
+</HEAD>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+function frcheck() {
+  bIsframe = top.location.href.indexOf ('serms.htm');
+  if (bIsframe == -1)
+	{
+		top.location= 'serms.htm';
+	}
+}
+function mm(mx) {
+mx = "titus"
+mx = mx + "@";
+mx = "lto:" + mx;
+mx = "mai" + mx;
+mx = mx + "em.uni-frankfurt.de";
+location.href = mx;
+}
+// -->
+</script>
+<SCRIPT language="JavaScript">
+<!--
+function TTref() {
+var reference="serms";
+var selInd=0;
+var xxx=0;
+var txtnr=1;
+
+txtnr = document.TTForm.TT2.selectedIndex + 1 + xxx;
+if (txtnr > 999) reference="serm";
+if (txtnr > 9999) reference="ser";
+if (txtnr < 100) reference=reference+"0";
+if (txtnr < 10) reference=reference+"0";
+reference=reference+txtnr+".htm#SS";
+for (xxx=1; xxx <8; xxx++) {
+if (xxx==2) {
+selInd = document.TTForm.TT2.selectedIndex;
+if (document.TTForm.TT2.options[selInd].value != "") {
+reference=reference+"_";
+reference = reference+document.TTForm.TT2.options[selInd].value;
+}
+}
+if (xxx==3) {
+if (document.TTForm.TT3.value != "") {
+reference=reference+"_";
+reference = reference+document.TTForm.TT3.value;
+}
+}
+}
+TTaufruf(reference);
+return;
+}
+
+function TTaufruf(reference) {
+tframe=window.open(reference,target="etatext");
+return;
+}
+
+function TTrefx() {
+var reference="serms";
+xframe=window.open(reference+".htm", target="_top");
+return;
+}
+
+// -->
+</SCRIPT>
+<BODY onload="JavaScript:frcheck()" background="/pergtxt.jpg">
+<DIV ALIGN=CENTER>
+<FORM NAME="TTForm" onSubmit="return TTref()">
+<br>Text level no. 2:<BR>
+Fragment: 
+<SELECT NAME="TT2">
+<OPTION VALUE="H">H
+<OPTION VALUE="P1">P1
+<OPTION VALUE="P2">P2
+<OPTION VALUE="P3">P3
+<OPTION VALUE="P4">P4
+<OPTION VALUE="P5">P5
+<OPTION VALUE="P6">P6
+<OPTION VALUE="P7">P7
+<OPTION VALUE="P8">P8
+<OPTION VALUE="P9">P9
+<OPTION VALUE="P10">P10
+<OPTION VALUE="S1">S1
+<OPTION VALUE="2">2
+<OPTION VALUE="3">3
+<OPTION VALUE="4">4
+<OPTION VALUE="5">5
+<OPTION VALUE="6">6
+<OPTION VALUE="O1">O1
+<OPTION VALUE="O2">O2
+<OPTION VALUE="O3">O3
+<OPTION VALUE="O4">O4
+<OPTION VALUE="O5">O5
+<OPTION VALUE="OT">OT
+</SELECT><BR>
+<br>Text level no. 3:<BR>
+Part: 
+<INPUT NAME="TT3" TYPE="text" size=5></INPUT>
+<br><INPUT TYPE="submit" VALUE="lookup">
+<br><INPUT TYPE="button" VALUE="reset" onclick="return TTrefx()">
+</FORM>
+<div align=center>OR<br>
+<a href="sermslex.htm" target="_top">Switch to Word Index</A><br>
+<br>
+<b>Attention!</b> This document is encoded in Unicode (UTF-8) format.
+To display the scripts contained in it, you may have to install the
+<A HREF="/unicode/unitest2.htm#TITUUT" target="_blank">TITUS Unicode font</A>.
+Please note that this is available for usage with MS-Win95, MS-Win98, and MS-WinNT only.
+</DIV>
+</BODY></HTML>

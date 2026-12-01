@@ -1,0 +1,154 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MP3004" type="document">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MP3004 / P.118</title>
+            <funder>Adam Benkato / UC Berkeley</funder>
+            <respStmt xml:id="DW">
+               <persName>Dieter Weber</persName>
+               <resp>Text edition</resp>
+            </respStmt>
+            <respStmt xml:id="AB">
+               <persName>Adam Benkato</persName>
+               <resp>TEI encoding and review</resp>
+            </respStmt>
+            <respStmt xml:id="AZ">
+               <persName>Arash Zeini</persName>
+               <resp>TEI design and review</resp>
+            </respStmt>
+            <respStmt xml:id="OC">
+               <persName>Owen Cooksy</persName>
+               <resp>TEI encoding</resp>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>First online OpenAMPD edition of MP3004 / P.118.</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>This document is published and distributed online by OpenAMPD, UC Berkeley.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <head>Previous edition(s):</head>
+               <bibl corresp="#Weber_1992a">
+                  <biblScope unit="page">205</biblScope>
+                  <note>The first edition of P.118.</note>
+               </bibl>
+            </listBibl>
+            <msDesc>
+               <msIdentifier>
+                  <country>Austria</country>
+                  <institution>Österreichische Nationalbibliothek</institution>
+                  <idno type="shelfmark">Wien Pehl. 588</idno>
+                  <idno type="siglum">P.118</idno>
+                  <idno type="OpenAMPD">MP3004</idno>
+               </msIdentifier>
+               <physDesc>
+                  <objectDesc form="document">
+                     <supportDesc material="Papyrus">
+                        <support>
+                           <material>Papyrus</material>
+                           <dimensions>
+                              <height unit="cm">7.5</height>
+                              <width unit="cm">8</width>
+                           </dimensions>
+                        </support>
+                        <extent>
+                           <measure unit="lines" type="recto" quantity="6">4 lines</measure>
+                           <measure unit="lines" type="verso" quantity="5">5 lines</measure>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <p/>
+                     </layoutDesc>
+                  </objectDesc>
+                  <additions>
+                     Bulla(e): N/A
+                  </additions>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <listPrefixDef>
+            <prefixDef ident="bibl" matchPattern="(.+)" replacementPattern="../registers/bibliography.xml#$1">
+               <p>Bibliographical information is stored in the bibliography.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="people" matchPattern="(.+)" replacementPattern="../registers/people.xml#$1">
+               <p>Information about person in the documents is stored in the people.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="local" matchPattern="(.+)" replacementPattern="/exist/rest/db/apps/openampd-data/data/images/$1">
+               <p>This is the base URL which expands the <code>@facs</code> attribute to form URIs for retrieving the relevant images of the document.</p>
+            </prefixDef>
+         </listPrefixDef>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term type="DocType"/>
+               <term type="location">Egypt</term>
+               <term type="tag"/>
+            </keywords>
+         </textClass>
+         <calendarDesc>
+            <calendar xml:id="Pahlavi">
+               <p>Post-Yazdgird era (PY)</p>
+            </calendar>
+            <calendar xml:id="Julian">
+               <p>Julian calendar (CE)</p>
+            </calendar>
+         </calendarDesc>
+         <particDesc>
+            <p/>
+         </particDesc>
+         <settingDesc>
+            <p/>
+         </settingDesc>
+         <creation>
+            <date when-custom="undated" calendar="#Pahlavi">Undated</date>
+            <date when-custom="undated" calendar="#Julian">Undated</date>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="transliteration" xml:lang="pal">
+            <pb n="1" xml:id="pb-1r-trl"/><!--facs="local:"-->
+            <ab xml:id="MP3004_trl-p1">
+               <lb n="1" xml:id="trl-p1-l1"/>]...[
+               <lb n="2" xml:id="trl-p1-l2"/>]YKʿYMWNyt'?
+               <lb n="3" xml:id="trl-p1-l3"/>]... dʾnʾk' ʾYḴ
+               <lb n="4" xml:id="trl-p1-l4"/>]... MH? ○[     ]h
+            </ab>
+            <pb n="2" xml:id="pb-1v-trl"/><!--facs="local:"-->
+            <ab xml:id="MP3004_trl-p2">
+               <lb n="1" xml:id="trl-p2-l1"/>pṭ' ...[
+               <lb n="2" xml:id="trl-p2-l2"/>... l[
+               <lb n="3" xml:id="trl-p2-l3"/>MRʿḤ [
+               <lb n="3bis" xml:id="trl-p2-l3bis"/>L YDʿYṬN'
+               <lb n="4" xml:id="trl-p2-l4"/>....(yt?)[]. st? lʾm[šn?
+            </ab>
+         </div>
+         <div type="transcription" xml:lang="pal">
+            <ab xml:id="MP3004_trc-p1">
+               <lb n="1" xml:id="trc-p1-l1"/>... ...
+               <lb n="2" xml:id="trc-p1-l2"/>ēstād?
+               <lb n="3" xml:id="trc-p1-l3"/>... danāg ku
+               <lb n="4" xml:id="trc-p1-l4"/>... čē? ...
+            </ab>
+            <ab xml:id="MP3004_trc-p2">
+               <lb n="1" xml:id="trc-p2-l1"/>pad ...
+               <lb n="2" xml:id="trc-p2-l2"/>... ...
+               <lb n="3" xml:id="trc-p2-l3"/>xwadāy ...
+               <lb n="3bis" xml:id="trc-p2-l3bis"/>man dānist
+               <lb n="4" xml:id="trc-p2-l4"/>... ... rāmišn?
+            </ab>
+         </div>
+<!--         <div type="translation" xml:lang="de">
+            <ab xml:id="MP3004_trans-p1">
+               <lb n="1" xml:id="trans-p1-l1"/>Translation not published
+            </ab>
+         </div>-->
+      </body>
+   </text>
+</TEI>

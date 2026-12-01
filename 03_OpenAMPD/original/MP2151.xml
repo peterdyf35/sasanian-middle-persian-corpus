@@ -1,0 +1,148 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MP2151" type="document">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MP2151 / P.46</title>
+            <funder>Adam Benkato / UC Berkeley</funder>
+            <respStmt xml:id="DW">
+               <persName>Dieter Weber</persName>
+               <resp>Text edition</resp>
+            </respStmt>
+            <respStmt xml:id="AB">
+               <persName>Adam Benkato</persName>
+               <resp>TEI encoding and review</resp>
+            </respStmt>
+            <respStmt xml:id="AZ">
+               <persName>Arash Zeini</persName>
+               <resp>TEI design and review</resp>
+            </respStmt>
+            <respStmt xml:id="OC">
+               <persName>Owen Cooksy</persName>
+               <resp>TEI encoding</resp>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>First online OpenAMPD edition of MP2151 / P.46.</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>This document is published and distributed online by OpenAMPD, UC Berkeley.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <head>Previous edition(s):</head>
+               <bibl corresp="#Weber_1992a">
+                  <biblScope unit="page">151</biblScope>
+                  <note>The first edition of P.46.</note>
+               </bibl>
+            </listBibl>
+            <msDesc>
+               <msIdentifier>
+                  <country>France</country>
+                  <institution>Strasbourg, Bibliothèque Nationale et Universitaire</institution>
+                  <idno type="shelfmark">Straßburg Pehl. 2</idno>
+                  <idno type="siglum">P.46</idno>
+                  <idno type="OpenAMPD">MP2151</idno>
+               </msIdentifier>
+               <physDesc>
+                  <objectDesc form="document">
+                     <supportDesc material="Papyrus">
+                        <support>
+                           <material>Papyrus</material>
+                           <dimensions>
+                              <height unit="cm">13.5</height>
+                              <width unit="cm">15.0</width>
+                           </dimensions>
+                        </support>
+                        <extent>
+                           <measure unit="lines" type="recto" quantity="6">6 lines</measure>
+                           <measure unit="lines" type="verso" quantity="1">Impressions</measure>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <p/>
+                     </layoutDesc>
+                  </objectDesc>
+                  <additions>
+                     Bulla(e): N/A
+                  </additions>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <listPrefixDef>
+            <prefixDef ident="bibl" matchPattern="(.+)" replacementPattern="../registers/bibliography.xml#$1">
+               <p>Bibliographical information is stored in the bibliography.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="people" matchPattern="(.+)" replacementPattern="../registers/people.xml#$1">
+               <p>Information about person in the documents is stored in the people.xml file.</p>
+            </prefixDef>
+             <prefixDef ident="local" matchPattern="(.+)" replacementPattern="/exist/rest/db/apps/openampd-data/data/images/$1">
+               <p>This is the base URL which expands the <code>@facs</code> attribute to form URIs for retrieving the relevant images of the document.</p>
+            </prefixDef>
+         </listPrefixDef>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term type="DocType">Letter</term>
+               <term type="location">Egypt</term>
+               <term type="tag"/>
+            </keywords>
+         </textClass>
+         <calendarDesc>
+            <calendar xml:id="Pahlavi">
+               <p>Post-Yazdgird era (PY)</p>
+            </calendar>
+            <calendar xml:id="Julian">
+               <p>Julian calendar (CE)</p>
+            </calendar>
+         </calendarDesc>
+         <particDesc>
+            <p/>
+         </particDesc>
+         <settingDesc>
+            <p/>
+         </settingDesc>
+         <creation>
+            <date when-custom="undated" calendar="#Pahlavi">Undated</date>
+            <date when-custom="undated" calendar="#Julian">Undated</date>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="transliteration" xml:lang="pal">
+             <pb xml:id="pb-1r-trl"/><!--facs="local:"-->
+            <ab xml:id="MP2151_trl-p1">
+               <lb n="1" xml:id="trl-p1-l1"/>.... [n]ʾmk['?
+               <lb n="2" xml:id="trl-p1-l2"/>wsy ... ylyh W pṭ' ʾp̄ʾyšn' kl?
+               <lb n="3" xml:id="trl-p1-l3"/>W ʾytwn' dʾšt' YḤWWNʾt
+               <lb n="4" xml:id="trl-p1-l4"/>W ZK ʾwbš YḤMṬWNʾṭ Y
+               <lb n="5" xml:id="trl-p1-l5"/>dʾšn'? LKWM W L pṭ' KRʾ
+               <lb n="6" xml:id="trl-p1-l6"/>]l.l.[]...l l
+            </ab>
+         </div>
+         <div type="transcription" xml:lang="pal">
+            <ab xml:id="MP2151_trc-p1">
+               <lb n="1" xml:id="trc-p1-l1"/>n]āmag[?
+               <lb n="2" xml:id="trc-p1-l2"/>wisē ... ... ud pad abāyišngar?
+               <lb n="3" xml:id="trc-p1-l3"/>ud ēdōn dāšt bawād
+               <lb n="4" xml:id="trc-p1-l4"/>ud ān awiš āyād ī?
+               <lb n="5" xml:id="trc-p1-l5"/>dāšn? ašmā ud man pad harw
+               <lb n="6" xml:id="trc-p1-l6"/>... ... ... ...
+            </ab>
+         </div>
+         <div type="translation" xml:lang="de">
+            <ab xml:id="MP2151_trans-p1">
+               <lb n="1" xml:id="trans-p1-l1"/>B]rief?
+               <lb n="2" xml:id="trans-p1-l2"/>Versand-... ... und mit ... ...
+               <lb n="3" xml:id="trans-p1-l3"/>und soll empfangen werden,
+               <lb n="4" xml:id="trans-p1-l4"/>und dazu/zu ihm soll kommen, was?
+               <lb n="5" xml:id="trans-p1-l5"/>(an) Gabe/Geschenk Ihr und ich für alle(s)?
+               <lb n="6" xml:id="trans-p1-l6"/>... ... ... …
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>

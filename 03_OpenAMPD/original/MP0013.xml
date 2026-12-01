@@ -1,0 +1,162 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MP0013" type="document">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MP0013 / Berk. 13</title>
+            <funder>Adam Benkato / UC Berkeley</funder>
+            <respStmt xml:id="PG">
+               <persName>Philippe Gignoux</persName>
+               <resp>Edition used for OpenAMPD</resp>
+            </respStmt>
+            <respStmt xml:id="AB">
+               <persName>Adam Benkato</persName>
+               <resp>Document preparation for TEI encoding</resp>
+            </respStmt>
+            <respStmt xml:id="AZ">
+               <persName>Arash Zeini</persName>
+               <resp>TEI design and review</resp>
+            </respStmt>
+            <respStmt xml:id="JW">
+               <persName>Joey Wang</persName>
+               <resp>TEI encoding</resp>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>First online OpenAMPD edition of MP0013 / Berk. 13.</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>This document is published and distributed online by OpenAMPD at UC Berkeley.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <head>Published edition(s):</head>
+               <bibl corresp="#Gignoux_Gyselen_2006">
+                  <biblScope unit="page">liv</biblScope>
+                  <note>The first edition of Berk. 13.</note>
+               </bibl>
+               <bibl corresp="#Gignoux_2013">
+                  <biblScope unit="page">160–161</biblScope>
+                  <note>The edition used for OpenAMPD.</note>
+               </bibl>
+            </listBibl>
+            <msDesc>
+               <msIdentifier>
+                  <country>USA</country>
+                  <institution>University of California, Berkeley, Bancroft Library</institution>
+                  <idno type="shelfmark">Pahlavi Archive 13</idno>
+                  <idno type="siglum">Berk. 13</idno>
+                  <idno type="OpenAMPD">MP0013</idno>
+               </msIdentifier>
+               <physDesc>
+                  <objectDesc form="document">
+                     <supportDesc material="textile">
+                        <support>
+                           <material>Textile</material>
+                           <dimensions>
+                              <height unit="cm">14.5</height>
+                              <width unit="cm">6.5</width>
+                           </dimensions>
+                        </support>
+                        <extent>
+                           <measure unit="lines" type="recto" quantity="11">11 lines</measure>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <p/>
+                     </layoutDesc>
+                  </objectDesc>
+                  <additions>Bulla(e): Top center.</additions>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <listPrefixDef>
+            <prefixDef ident="bibl" matchPattern="(.+)" replacementPattern="bibliography.xml#$1">
+               <p>Bibliographical information is stored in the bibliography.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="people" matchPattern="(.+)" replacementPattern="../registers/people.xml#$1">
+               <p>Information about person in the documents is stored in the people.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="berkeley" matchPattern="(.+)" replacementPattern="https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/$1">
+               <p>This is the base URL which expands the <code>@facs</code> attribute to form URIs
+                  for retrieving the relevant images of the document.</p>
+            </prefixDef>
+         </listPrefixDef>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term type="DocType">ayādgār</term>
+               <term type="corpus">Central Iran</term>
+               <term type="tag"/>
+            </keywords>
+         </textClass>
+         <calendarDesc>
+            <calendar xml:id="Pahlavi">
+               <p>Post-Yazdgird era (PY)</p>
+            </calendar>
+            <calendar xml:id="Julian">
+               <p>Julian calendar (CE)</p>
+            </calendar>
+         </calendarDesc>
+         <particDesc>
+            <p/>
+         </particDesc>
+         <settingDesc>
+            <p/>
+         </settingDesc>
+         <creation>
+            <date when-custom="undated" calendar="#Pahlavi">Undated</date>
+            <date when-custom="undated" calendar="#Julian">Undated</date>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="transliteration" xml:lang="pal">
+            <pb xml:id="pb-1r-trl" facs="berkeley:recid:85227-13.recto_ii.jpg/full/full/0/default.jpg"/>
+            <ab xml:id="MP0013_trl-p1">
+               <lb n="1" xml:id="trl-p1-l1"/>dʾṭynˈ gwpṭˈ ʾYK 
+               <lb n="2" xml:id="trl-p1-l2"/>L NKSY ̓ S-2 Y 
+               <lb n="3" xml:id="trl-p1-l3"/>QDM n ̓mkˈ MNW ZNH ʾbydʾṭkʾl 
+               <lb n="4" xml:id="trl-p1-l4"/>ʾwbš wylʾsṭ W npšṭˈ 
+               <lb n="5" xml:id="trl-p1-l5"/>YKʿYMWNyṭ MN mʾhpylwčˈ 
+               <lb n="6" xml:id="trl-p1-l6"/>MKBLWNym W bnd Y 
+               <lb n="7" xml:id="trl-p1-l7"/>ZNH ʾbydʾṭ[k]ʾl 
+               <lb n="8" xml:id="trl-p1-l8"/>(dʾṭynˈ) suivi de lʾd (?) 
+               <lb n="9" xml:id="trl-p1-l9"/>pṭˈ gwkʾdymwdlyhʾ Y 
+               <lb n="10" xml:id="trl-p1-l10"/>ʾrṭhšṭl Y plhwhwslw ̓n 
+               <lb n="11" xml:id="trl-p1-l11"/>ḤṬYMWNṭ </ab>
+         </div>
+         <div type="transcription" xml:lang="pal">
+            <ab xml:id="MP0013_trc-p1">
+               <lb n="1" xml:id="trc-p1-l1"/>Dādēn guft kū 
+               <lb n="2" xml:id="trc-p1-l2"/>man xwāstag satēr 2 ī 
+               <lb n="3" xml:id="trc-p1-l3"/>abar nāmag kē ēn ayādgār 
+               <lb n="4" xml:id="trc-p1-l4"/>awiš wirāst ud nibišt 
+               <lb n="5" xml:id="trc-p1-l5"/>ēstēd az Māh-Pērōz 
+               <lb n="6" xml:id="trc-p1-l6"/>padīrēm ud band ī 
+               <lb n="7" xml:id="trc-p1-l7"/>ēn ayādgār 
+               <lb n="8" xml:id="trc-p1-l8"/>Dādēn (?) &lt;rāy&gt;
+               <lb n="9" xml:id="trc-p1-l9"/>pad gugāy-muhrīhā ī 
+               <lb n="10" xml:id="trc-p1-l10"/>Ardaxšīr ī Farrox-Husravān 
+               <lb n="11" xml:id="trc-p1-l11"/>āwišt </ab>
+         </div>
+         <div type="translation" xml:lang="fr">
+            <ab xml:id="MP0013_trans-p1">
+               <lb n="1" xml:id="trans-p1-l1"/>Dādēn a dit: 
+               <lb n="2" xml:id="trans-p1-l2"/>Moi, l’argent de 2 satēr [= 8 drachmes] 
+               <lb n="3" xml:id="trans-p1-l3"/>sur la lettre dans laquelle ce mémorandum 
+               <lb n="4" xml:id="trans-p1-l4"/>a été préparé et écrit 
+               <lb n="5" xml:id="trans-p1-l5"/>par Māh-Pērōz, 
+               <lb n="6" xml:id="trans-p1-l6"/>je (les) reçois, et l’attache de 
+               <lb n="7" xml:id="trans-p1-l7"/>ce mémorandum, 
+               <lb n="8" xml:id="trans-p1-l8"/>Dādēn ...l’a scellé 
+               <lb n="9" xml:id="trans-p1-l9"/>avec les sceaux qui en témoignent de 
+               <lb n="10" xml:id="trans-p1-l10"/>Ardaxšīr fils de Farrox-Husravān.
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>

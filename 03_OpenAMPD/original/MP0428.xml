@@ -1,0 +1,156 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MP0428" type="document">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MP0428 / Berlin 28</title>
+            <funder>Adam Benkato / UC Berkeley</funder>
+            <respStmt xml:id="DW">
+               <persName>Dieter Weber</persName>
+               <resp>Edition used for OpenAMPD</resp>
+            </respStmt>
+            <respStmt xml:id="AB">
+               <persName>Adam Benkato</persName>
+               <resp>Document preparation and TEI encoding</resp>
+            </respStmt>
+            <respStmt xml:id="AZ">
+               <persName>Arash Zeini</persName>
+               <resp>TEI design and review</resp>
+            </respStmt>
+            <respStmt xml:id="WL">
+               <persName>Wanying Luo</persName>
+               <resp>TEI encoding</resp>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>First online OpenAMPD edition of MP0428 / Berlin 28.</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>This document is published and distributed online by OpenAMPD at UC Berkeley.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <head>Published edition(s):</head>
+               <bibl corresp="#Weber_2008a">
+                  <biblScope unit="page">118–121</biblScope>
+                  <note>The first edition of Berlin 28 and edition used for OpenAMPD.</note>
+               </bibl>
+               <bibl corresp="#Gignoux_2010a">
+                  <biblScope unit="page">124–125</biblScope>
+               </bibl>
+            </listBibl>
+            <msDesc>
+               <msIdentifier>
+                  <country>Germany</country>
+                  <institution>Freie Universität Berlin, Institut für Iranistik</institution>
+                  <idno type="shelfmark">None known</idno>
+                  <idno type="siglum">Berlin 28</idno>
+                  <idno type="OpenAMPD">MP0428</idno>
+               </msIdentifier>
+               <physDesc>
+                  <objectDesc form="document">
+                     <supportDesc material="Leather">
+                        <support>
+                           <material>Leather</material>
+                           <dimensions>
+                              <height unit="cm">9.5</height>
+                              <width unit="cm">8.7</width>
+                           </dimensions>
+                        </support>
+                        <extent>
+                           <measure unit="lines" type="recto" quantity="8">8 lines</measure>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <p/>
+                     </layoutDesc>
+                  </objectDesc>
+                  <additions>
+                     Bulla(e): Bottom center, 2 impressions.
+                  </additions>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <listPrefixDef>
+            <prefixDef ident="bibl" matchPattern="(.+)" replacementPattern="bibliography.xml#$1">
+               <p>Bibliographical information is stored in the bibliography.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="people" matchPattern="(.+)" replacementPattern="../registers/people.xml#$1">
+               <p>Information about person in the documents is stored in the people.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="berkeley" matchPattern="(.+)" replacementPattern="https://digicoll.lib.berkeley.edu/record/$1">
+               <p>This is the base URL which expands the <code>@facs</code> attribute to form URIs for retrieving the relevant images of the document.</p>
+            </prefixDef>
+         </listPrefixDef>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term type="DocType">padīrāy</term>
+               <term type="corpus">Central Iran</term>
+               <term type="tag"/>
+            </keywords>
+         </textClass>
+         <calendarDesc>
+            <calendar xml:id="Pahlavi">
+               <p>Post-Yazdgird era (PY)</p>
+            </calendar>
+            <calendar xml:id="Julian">
+               <p>Julian calendar</p>
+            </calendar>
+         </calendarDesc>
+         <particDesc>
+            <p/>
+         </particDesc>
+         <settingDesc>
+            <p/>
+         </settingDesc>
+         <creation>
+            <date when="0039-09" calendar="#Pahlavi">Month Ādur, 39 PY</date>
+            <date when="0691-02" calendar="#Julian">February-March, 691 CE</date>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="transliteration" xml:lang="pal">
+            <pb xml:id="pb-1r-trl"/><!--facs="berlin"-->
+            <ab xml:id="MP0428_trl-p1">
+               <lb n="1" xml:id="trl-p1-l1"/>ẔNH BYRḤ ʾṭwrˈ Y ŠNṬ
+               <lb n="2" xml:id="trl-p1-l2"/>$X-III-III-III MKḆLWNm
+               <lb n="3" xml:id="trl-p1-l3"/>dʾṭynwndʾṭ Y pṭˈ sṭpsṭʾn Y
+               <lb n="4" xml:id="trl-p1-l4"/>bwnkṭk ʾwcynšn Y pṭˈ sṭpsṭʾn
+               <lb n="5" xml:id="trl-p1-l5"/>lʾd MN ẔK ʾhmṭˈ(?) Y hšykbʾn(?)
+               <lb n="6" xml:id="trl-p1-l6"/>...... W p(ʾ)ṭglʾḇ
+               <lb n="7" xml:id="trl-p1-l7"/>dʾṭynwndʾṭ pṭˈ gwkʾdy-mwdlyhʾ
+               <lb n="8" xml:id="trl-p1-l8"/>Y wyh-//// ḤṬYMWNṭ
+            </ab>
+         </div>
+         <div type="transcription" xml:lang="pal">
+            <ab xml:id="MP0428_trc-p1">
+               <lb n="1" xml:id="trc-p1-l1"/>ēn māh Ādur ī sāl
+               <lb n="2" xml:id="trc-p1-l2"/>39 padīrēm
+               <lb n="3" xml:id="trc-p1-l3"/>Dādēn-Windād ī pad Stabestān ī
+               <lb n="4" xml:id="trc-p1-l4"/>bunkadag uzēnišn ī pad Stabestān
+               <lb n="5" xml:id="trc-p1-l5"/>rāy az ān Ahmat(?) ī Hašyakbān(?)
+               <lb n="6" xml:id="trc-p1-l6"/>...... ud pā̂dīrāy
+               <lb n="7" xml:id="trc-p1-l7"/>Dādēn-Windād pad gugāy-muhrīhā
+               <lb n="8" xml:id="trc-p1-l8"/>ī Weh-... āwišt
+            </ab>
+         </div>
+         <div type="translation" xml:lang="de">
+            <ab xml:id="MP0428_trans-p1">
+               <lb n="1" xml:id="trans-p1-l1"/>Diesen Monat Ādur (9.Monat) des Jahres
+               <lb n="2" xml:id="trans-p1-l2"/>39 (670/671 n.Chr.) erhalte ich,
+               <lb n="3" xml:id="trans-p1-l3"/>Dādēn-Windād, dem aus Stabestān, dem
+               <lb n="4" xml:id="trans-p1-l4"/>Heimatort(?), der *Auslagen der für Stabestān
+               <lb n="5" xml:id="trans-p1-l5"/>wegen von jenem Ahmat(?), Sohn des Hašyakbān(?),
+               <lb n="6" xml:id="trans-p1-l6"/>...... Und die Empfangsbestätigung
+               <lb n="7" xml:id="trans-p1-l7"/>(hat) Dādēn-Windād mit Zeugen-Siegeln
+               <lb n="8" xml:id="trans-p1-l8"/>des Weh-... gesiegelt.
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>

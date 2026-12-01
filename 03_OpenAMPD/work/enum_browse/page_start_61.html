@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<div data-template="browse:is-writeable" class="collection" data-root="">
+    
+    <div>
+        
+        <ul class="documents" data-template="browse:browse" data-template-per-page="10" data-pagination-start="61" data-pagination-total="152"><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0427" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0427 / Berlin 27</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0427 / Berlin 27.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0427" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0428" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0428 / Berlin 28</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0428 / Berlin 28.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0428" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0429" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0429 / Berlin 29</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0429 / Berlin 29.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0429" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0430" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0430 / Berlin 30a</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0430 / Berlin 30a.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0430" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0431" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0431 / Berlin 30b</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0431 / Berlin 30b.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0431" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0432" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0432 / Berlin 31</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0432 / Berlin 31.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0432" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0434" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0434 / Berlin 33</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0434 / Berlin 33.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0434" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0435" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0435 / Berlin 34</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0435 / Berlin 34.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0435" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0436" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0436 / Berlin 35</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0436 / Berlin 35.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0436" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li><li class="document">
+                <div class="document-info">
+                    <header data-template="browse:short-header"><div class="tei-teiHeader3">
+      <div class="tei-fileDesc2 header-short"><a href="MP0437" class="tei-titleStmt4" target=""><h5 class="tei-title1">MP0437 / Berlin 36</h5></a><div class="tei-titleStmt5"></div><div class="tei-titleStmt6"></div><div class="tei-titleStmt7 incipit"></div></div><div class="tei-fileDesc3 header-short">
+            <div class="tei-edition">First online OpenAMPD edition of MP0437 / Berlin 36.</div>
+         </div><div class="tei-fileDesc4 header-short"><div class="tei-publicationStmt1"></div></div>
+      
+      
+   </div></header>
+                    
+                    <!-- TODO this toolbar should only appear once per Documents papercard -->
+                    <app-toolbar>
+                        <pb-restricted group="tei">
+                            <pb-ajax url="api/document/MP0437" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="">
+                                <paper-icon-button icon="icons:delete"></paper-icon-button>
+                                <h3 slot="title"><pb-i18n key="browse.delete"></pb-i18n></h3>
+                            </pb-ajax>
+                        </pb-restricted>
+                        <!-- Arash removed the Download link under each document -->
+                        <!--<paper-menu-button>
+                            <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
+                                <iron-icon icon="file-download"/>
+                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                            </paper-button>
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
+                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                                    <a href="${app}/print/${ident}" target="_new">Print CSS</a>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-latex">Download</pb-i18n>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="latex">
+                                    <pb-download type="tex" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-latex" title="i18n(pdf-latex)" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.latex-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.pdf-fo" title="i18n(pdf-fo)" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.pdf-fo"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="fo">
+                                    <pb-download type="pdf" dialog="downloadDialog" data-i18n="[title]menu.download.fo-source" title="pdf-fo" source="source" data-template="browse:download-link">
+                                        <pb-i18n key="menu.download.fo-source"/>
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item data-template="pages:if-supported" data-template-media="epub">
+                                    <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
+                                        ePUB
+                                    </pb-download>
+                                </paper-item>
+                                <paper-item>
+                                    <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
+                                        XML
+                                    </pb-edit-xml>
+                                </paper-item>
+                            </paper-listbox>
+                        </paper-menu-button>-->
+                    </app-toolbar>
+                </div>
+            </li></ul>
+    </div>
+</div>

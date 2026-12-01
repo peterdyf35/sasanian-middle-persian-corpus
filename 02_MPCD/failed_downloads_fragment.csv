@@ -1,0 +1,13 @@
+url,http_status,error,attempted_at
+https://www.mpcorpus.org/,418,Bot Detection (curl, default UA; 6414-byte bot page),2026-12-01T21:22:00Z
+https://mpcorpus.org/,418,Bot Detection (curl, default UA),2026-12-01T21:22:00Z
+https://www.mpcorpus.org/corpus/,418,Bot Detection (curl); 403 access denied (browser.open text fetch),2026-12-01T21:22:00Z
+https://www.mpcorpus.org/robots.txt,418,Bot Detection (curl); 403 access denied (browser.open text fetch),2026-12-01T21:22:00Z
+https://www.mpcorpus.org/sitemap.xml,418,Bot Detection (curl); 403 access denied (browser.open text fetch),2026-12-01T21:22:00Z
+https://www.mpcorpus.org/dictionary/,418,Bot Detection (curl, default UA),2026-12-01T21:22:00Z
+https://www.mpcorpus.org/manuscripts/,418,Bot Detection (curl, default UA),2026-12-01T21:22:00Z
+https://www.mpcorpus.org/about/,418,Bot Detection (curl, default UA),2026-12-01T21:22:00Z
+https://www.mpcorpus.org/api/,418,Bot Detection (curl, default UA),2026-12-01T21:22:00Z
+https://www.mpcorpus.org/graphql,403,Access denied (curl; 93-byte body, not the bot page),2026-12-01T21:22:00Z
+https://gitlab.cceh.uni-koeln.de/mpcd/handbooks/-/wikis/Handbook%20Morphology,,browser.open fetch timed out (no HTTP status returned); reachability unverified not proven blocked,2026-12-01T21:24:00Z
+https://api.github.com/repos/UniversalDependencies/UD_Middle_Persian-MPCD/contents/,,GitHub API rate limit exceeded for shared egress IP (unauthenticated); repo contents via API unavailable at that moment,2026-12-01T21:23:00Z

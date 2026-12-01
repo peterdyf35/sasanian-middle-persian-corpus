@@ -1,0 +1,173 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MP0044" type="document">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MP0044 / Berk. 43A</title>
+            <funder>Adam Benkato / UC Berkeley</funder>
+            <respStmt xml:id="DW">
+               <persName>Dieter Weber</persName>
+               <resp>Text edition</resp>
+            </respStmt>
+            <respStmt xml:id="AB">
+               <persName>Adam Benkato</persName>
+               <resp>TEI encoding and review</resp>
+            </respStmt>
+            <respStmt xml:id="AZ">
+               <persName>Arash Zeini</persName>
+               <resp>TEI design and review</resp>
+            </respStmt>
+            <respStmt xml:id="OC">
+               <persName>Owen Cooksy</persName>
+               <resp>TEI encoding</resp>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>First online OpenAMPD edition of MP0044 / Berk. 43A.</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>This document is published and distributed online by OpenAMPD, UC Berkeley.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <head>Previous edition(s):</head>
+               <bibl corresp="#Weber_2014b">
+                  <biblScope unit="page">129</biblScope>
+                  <note>The first edition of Berk. 43A.</note>
+                  <note>The edition used for OpenAMPD.</note>
+               </bibl>
+               <bibl corresp="#Gignoux_2019">
+                  <biblScope unit="page">129–131</biblScope>
+               </bibl>
+            </listBibl>
+            <msDesc>
+               <msIdentifier>
+                  <country>USA</country>
+                  <institution>University of California, Berkeley, Bancroft Library</institution>
+                  <idno type="shelfmark">Pahlavi Archive 43A</idno>
+                  <idno type="siglum">Berk. 43A</idno>
+                  <idno type="OpenAMPD">MP0044</idno>
+               </msIdentifier>
+               <physDesc>
+                  <objectDesc form="document">
+                     <supportDesc material="Parchment">
+                        <support>
+                           <material>Parchment</material>
+                           <dimensions>
+                              <height unit="cm">13 cm</height>
+                              <width unit="cm">9 cm</width>
+                           </dimensions>
+                        </support>
+                        <extent>
+                           <measure unit="lines" type="recto" quantity="12">12 lines</measure>
+                           <measure unit="lines" type="verso" quantity="1">Marked</measure>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <p/>
+                     </layoutDesc>
+                  </objectDesc>
+                  <additions>
+                     Bulla(e): Bulla is at top center.
+                  </additions>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <listPrefixDef>
+            <prefixDef ident="bibl" matchPattern="(.+)" replacementPattern="../registers/bibliography.xml#$1">
+               <p>Bibliographical information is stored in the bibliography.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="people" matchPattern="(.+)" replacementPattern="../registers/people.xml#$1">
+               <p>Information about person in the documents is stored in the people.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="berkeley" matchPattern="(.+)" replacementPattern="https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/$1">
+               <p>This is the base URL which expands the <code>@facs</code> attribute to form URIs for retrieving the relevant images of the document.</p>
+            </prefixDef>
+         </listPrefixDef>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term type="DocType">ayādgār</term>
+               <term type="corpus">Central Iran</term>
+               <term type="tag"/>
+            </keywords>
+         </textClass>
+         <calendarDesc>
+            <calendar xml:id="Pahlavi">
+               <p>Post-Yazdgird era (PY)</p>
+            </calendar>
+            <calendar xml:id="Julian">
+               <p>Julian calendar (CE)</p>
+            </calendar>
+         </calendarDesc>
+         <particDesc>
+            <p/>
+         </particDesc>
+         <settingDesc>
+            <p/>
+         </settingDesc>
+         <creation>
+            <date when="0048" calendar="#Pahlavi">[48 PY]</date>
+            <date when="0699" calendar="#Julian">699 CE</date>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="transliteration" xml:lang="pal">
+            <pb xml:id="pb-1r-trl" facs="berkeley:recid:85256-43A.recto.1_ii.jpg/full/full/0/default.jpg"/>
+            <ab xml:id="MP0044_trl-p1">
+               <lb n="1" xml:id="trl-p1-l1"/>Y̱LYDWNṭ hlṭ-wndʾṭ ʾwsṭndʾl
+               <lb n="2" xml:id="trl-p1-l2"/>pṭyhwyh Y QDM
+               <lb n="3" xml:id="trl-p1-l3"/>ckyhʾ W p(ʾ)ṭglʾḇyhʾ [Y]
+               <lb n="4" xml:id="trl-p1-l4"/>MNW ẔNH ʾdybʾṭkʾl ʾwb-(š)
+               <lb n="5" xml:id="trl-p1-l5"/>wylʾsṭ' W npšṭ' YKʿYMWNyṭ
+               <lb n="6" xml:id="trl-p1-l6"/>PWN bhṭbʾl Y PWN
+               <lb n="7" xml:id="trl-p1-l7"/><supplied resp="#DW">dst</supplied>krṭ' Y wndʾṭbwlcmṭrʾp̄ṭ
+               <lb n="8" xml:id="trl-p1-l8"/><supplied resp="#DW">dʾlyk</supplied> <gap extent="several words" reason="tear"/> <supplied resp="#DW">gw</supplied>(m)ʾlṭk' lʾd ẔN(H)
+               <lb n="9" xml:id="trl-p1-l9"/><supplied resp="#DW">BYRḤ</supplied>
+               <gap extent="several words" reason="tear"/> Y ŠNṬ
+               <lb n="10" xml:id="trl-p1-l10"/><supplied resp="#DW">$$-IIII-IIII</supplied> <gap extent="several words" reason="tear"/> mʾhp̄ylwc'
+               <lb n="11" xml:id="trl-p1-l11"/><gap extent="several words" reason="tear"/> ẔNH
+               <lb n="12" xml:id="trl-p1-l12"/><gap extent="several words" reason="tear"/>
+            </ab>
+         </div>
+         <div type="transcription" xml:lang="pal">
+            <ab xml:id="MP0044_trc-p1">
+               <lb n="1" xml:id="trc-p1-l1"/>zād xrad-windād ōstāndār
+               <lb n="2" xml:id="trc-p1-l2"/>padēxīh ī abar
+               <lb n="3" xml:id="trc-p1-l3"/>čakīhā ud pādīrāyīhā (ī)
+               <lb n="4" xml:id="trc-p1-l4"/>kē ēn ayādgār awi-(š)
+               <lb n="5" xml:id="trc-p1-l5"/>wirāst ud nibišt estēd
+               <lb n="6" xml:id="trc-p1-l6"/>pad Baxtiyār ī pad
+               <lb n="7" xml:id="trc-p1-l7"/><supplied resp="#DW">dast</supplied>gird ī Windādburzmihr-ābād
+               <lb n="8" xml:id="trc-p1-l8"/><supplied resp="#DW">dārīg</supplied> <gap extent="several words" reason="tear"/> <supplied resp="#DW">gu</supplied>mārdag rāy ēn
+               <lb n="9" xml:id="trc-p1-l9"/><supplied resp="#DW">māh </supplied> 
+               <gap extent="several words" reason="tear"/> ī sāl
+               <lb n="10" xml:id="trc-p1-l10"/><supplied resp="#DW">48</supplied> <gap extent="several words" reason="tear"/> Māhpērōz
+               <lb n="11" xml:id="trc-p1-l11"/><gap extent="several words" reason="tear"/> ēn
+               <lb n="12" xml:id="trc-p1-l12"/><gap extent="several words" reason="tear"/>
+            </ab>
+         </div>
+         <div type="translation" xml:lang="en">
+            <ab xml:id="MP0044_trans-p1">
+               <lb n="1" xml:id="trans-p1-l1"/>Ōstāndār with inherited wisdom
+               <lb n="2" xml:id="trans-p1-l2"/>(the result of) the prosperity over which
+               <lb n="3" xml:id="trans-p1-l3"/>cheques and receipts
+               <lb n="4" xml:id="trans-p1-l4"/>on which this memorandum
+               <lb n="5" xml:id="trans-p1-l5"/>has been established and written
+               <lb n="6" xml:id="trans-p1-l6"/>for Baxtiyār
+               <lb n="7" xml:id="trans-p1-l7"/><supplied resp="#DW">the manager</supplied> (line 8) on the estate of Windādburzmihr-ābād
+               <lb n="8" xml:id="trans-p1-l8"/><gap extent="several words" reason="tear"/> for the appointee's sake this
+               <lb n="9" xml:id="trans-p1-l9"/><supplied resp="#DW">month</supplied>
+                 <gap extent="several words" reason="tear"/> of the year
+               <lb n="10" xml:id="trans-p1-l10"/><supplied resp="#DW">48</supplied> <gap extent="several words" reason="tear"/> Māhperōz
+               <lb n="11" xml:id="trans-p1-l11"/><gap extent="several words" reason="tear"/> this
+               <lb n="12" xml:id="trans-p1-l12"/><gap extent="several words" reason="tear"/>
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>

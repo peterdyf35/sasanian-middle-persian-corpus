@@ -1,0 +1,115 @@
+<HTML>
+<HEAD>
+  <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+  <META NAME="Author" CONTENT="Jost Gippert">
+  <TITLE>TITUS Text Retrieval Engine </TITLE>
+  <META NAME="Description" CONTENT="TITUS Text Retrieval Engine ">
+  <META NAME="KeyWords" CONTENT="TITUS Indoeuropean Indogermanistik Text Retrieval Engine ">
+<Style type="text/css">
+<!--
+A	{text-decoration: none; font-weight: 900}
+#titus	{font-size: 22pt; font-weight: bold; color: #008080; background: transparent; text-decoration: none}
+#title	{font-size: 22pt; font-weight: bold; color: #000080; background: transparent; text-decoration: none}
+#subtitle	{font-size: 16pt; font-weight: bold; color: #008080; background: transparent; text-decoration: none}
+#wec12	{font-size: 12pt; color: #005050; background: transparent; text-decoration: none; text-align: justify}}
+#wec16	{font-size: 14pt; color: #005050; background: transparent; text-decoration: none; text-align: justify}
+#wec22	{font-size: 18pt; color: #005050; background: transparent; text-decoration: none; text-align: justify}}
+-->
+</Style>
+</HEAD>
+<script LANGUAGE="JavaScript">
+	function mm(mx) {
+	mx = mx + '@';
+	mx = 'lto:' + mx;
+	mx = 'mai' + mx;
+	mx = mx + 'em.uni-frankfurt.de';
+	location.href = mx;
+	}
+</script>
+<BODY TEXT="#005050" BGCOLOR="#FFFFFF" LINK="#008080" VLINK="#007070" ALINK="#009090" background="/pergtxt.jpg">
+
+
+<A NAME="start"></A>
+<DIV ALIGN=CENTER>
+<TABLE width=87.5%>
+<TR>
+<TD valign=top colspan=2 align=center><span id=subtitle>
+<B>Thesaurus Indogermanischer Text- und Sprachmaterialien</B></span>
+</TD>
+</TR> 
+<TR>
+<TD ALIGN=LEFT><span id=titus><B>TITUS</B></span></TD>
+<TD ALIGN=RIGHT><span id=title><B>TEXTUS</B></span></TD>
+</TR>
+</TABLE>
+</DIV>
+
+<div align=left>
+<A NAME="Estart"></A>
+<p id=subtitle align=center> The TITUS Text Retrieval Engine</p>
+<p id=wec16> The linguistic content of the texts that are stored in the <a href="/texte/texte2.htm"><img src="/bola-amarilla.gif">&nbsp;TITUS Text Database</a> is accessible in two ways:<br>
+<ul>
+<li><span id=wec16> By reference to a given text passage. </span>
+	<span id=wec12> All texts are subdivided into several levels such as, e.g., chapters, paragraphs, verses, pages (of editions), lines and the like, mostly in agreement with underlying printed editions. A given passage can be accessed by using an <a href="/database/titusinx/location.htm" target="_blank"><img src="/bola-amarilla.gif">&nbsp; entry form that covers the complete text data base</a>; additionally, text-specific entry forms are displayed in the right frame of the text window when the start page of a given text is opened.</span>
+<li><span id=wec16> By using the word search engine.</span><span id=wec12>This can be accessed in four ways: </span>
+	<ul>
+	<li><span id=wec12> In a given text, every <b>word</b> is linked to the search engine in the way that double-clicking on it will cause the search engine to look for <b>all</b> occurrences of the given word (including minor orthographic variants, e.g. consisting in the use of diacritics) in the given text. The results will be displayed in a "KWIC" ("keyword-in-context") style in the <a href="#queryres"><img src="/bola-amarilla.gif">&nbsp;Query Result Table</a> which can be used as the starting point for further enquiries. </span>
+	<li><a name="queryres"></a><span id=wec12> Within the <b>Query Result Table</b>, all words displayed as part of the output are linked to the search engine again, but with the difference that double-clicking on them will cause the search engine to look for <b>all</b> occurrences of these words (including minor orthographic variants, e.g. consisting in the use of diacritics) in <b>all TITUS texts</b> and in <b>all language varieties</b> matching. The results will be displayed in a "KWIC" ("keyword-in-context") style in another <b>Query Result Table</b> which can be used as the starting point for further enquiries etc. Note that the output will be ordered according to a) word forms and b) text age. </span>
+	<li><span id=wec12> Every text is provided with a <b>search entry form</b> which can be selected via a link in the right frame of the text window. The entry form which will be displayed in the same frame when activated contains several radio buttons to determine the scope of the search (e.g., language varieties, scope of texts to be included, <a href="#fuzzy"><img src="/bola-amarilla.gif">&nbsp;search conditions</a>) and a box where the word(s) to be searched can be entered with the keyboard. Please note that for the entry of non-Latin and special characters the <a href="/database/encode.htm"><img src="/bola-amarilla.gif">&nbsp;TITUS encoding conventions</a> must be observed. The results will be displayed in the <a href="#queryres"><img src="/bola-amarilla.gif">&nbsp;Query Result Table</a> which can be used as the starting point for further enquiries. Note that <a href="#wildcds"><img src="/bola-amarilla.gif">&nbsp;"wildcard" symbols</a> representing single characters or sequences of characters can be used in the entry form. </span>
+	<li><span id=wec12> In quite a similar way, access to the retrieval engine is also available from a special <a href="/database/titusinx/titusinx.htm" target="_blank"><img src="/bola-amarilla.gif">&nbsp;query form page</a>. Here too, you will first have to select the language (variatie(s)) the search applies to, then enter the word form to be searched. Please note that for the entry of non-Latin and special characters the <a href="/database/encode.htm"><img src="/bola-amarilla.gif">&nbsp;TITUS encoding conventions</a> must be observed. The results will be displayed in the <a href="#queryres"><img src="/bola-amarilla.gif">&nbsp;Query Result Table</a> which can be used as the starting point for further enquiries. Note that <a href="#wildcds"><img src="/bola-amarilla.gif">&nbsp;"wildcard" symbols</a> representing single characters or sequences of characters can be used in the entry form. </span>
+	</ul>
+</ul></p>
+<a name="fuzzy"></a>
+<p id=wec16> Within the TITUS retrieval engine, searching can be done in three levels of exactness: 
+<ul>
+<li><span id=wec16> Exact match: </span><span id=wec12> All graphical elements of the given word(form) are considered as obligatory, including the differentiation of upper case / lower case letters and all diacritics. </span>
+<li><span id=wec16> Inexact match: </span><span id=wec12> The word(form)s are reduced to a minimal distinction of graphical elements by neglecting, e.g., the difference between upper and lower case letters, diacritics etc. </span>
+<li><span id=wec16> Fuzzy match: </span><span id=wec12> The elements of the word(form) entered in the query form are considered as forming a skeleton only, with any (sequence of) character(s) admissible between them. </span>
+</ul></p>
+<a name="wildcds"></a>
+<p id=wec16> In the query entry forms, two <a href="#wildcds"><img src="/bola-amarilla.gif">&nbsp;"wildcard" symbols</a> can be used to represent single characters or a sequence of characters, resp. The wildcards to be used are the question mark, "?", for single characters, and the asterisk, "*", for sequences of characters. E.g., "h?t" will represent "hat", "hit", "hot", and "hut" while "h*t" will also represent "hunt", "host", "haircut" etc. Please note that the search type will automatically be set to "inexact match" when you use "*" as a wildcard in the query.</p>
+<p id=wec16> Further search types, including language-specific wildcard searches to match "all vowels", "all stops" etc. will be provided in the future, we hope.</p>
+<br>
+<hr>
+<br>
+<p id=wec16><b>Attention:</b> All texts stored in the TITUS text database are encoded using <b>Unicode / UTF8.</b>
+The special characters as contained in them can only be displayed and printed using a font that covers Unicode such as the TITUS font <a href="http://titus.uni-frankfurt.de/unicode/unitest2.htm#TITUUT"><img src="/bola-amarilla.gif">&nbsp;<I>Titus Cyberbit Unicode</i></A>.</p>
+
+<br>
+<hr>
+<br>
+
+<TABLE>
+<TR>
+<TD valign=top width="50%" align=center> 
+<b>Notice on copyright and etiquette</b>
+<P>
+All texts that can be downloaded via http from the TITUS server can be used freely for 
+scholarly purposes, <B>provided that</B> they are quoted as
+sources and the name(s) of the editor(s) and the date of last changes are 
+indicated in publications.<br>
+The texts <B>must not</B> be used for any kind of 
+commercial usage. Downloading of some of the texts is restricted to members 
+of the <B><A HREF="/texte/titus.htm#titus" target="_blank">TITUS project</A></B>.<br>
+Most of the texts mentioned below are accessible on the <A HREF="/texte/tituswc.htm" target="_blank">
+TITUS WordCruncher Server</A> for investigations of many kinds.<br>
+For details concerning the concept of the TITUS server cf. the <a href="http://www.uni-tuebingen.de/zdv/tustep/prot/prot831-titus.html" target="_blank">
+project description of November 2001</a>.
+</TR></TABLE>
+<br> 
+<hr>
+<br> 
+
+<P><HR>
+<div align=center><P>
+<A HREF="/index.html" target="_top">Back to the TITUS homepage</A><BR></P>
+
+<P>This page written by <A HREF="/personal/gippert.htm"> JG </A>, 
+<A HREF="javascript:mm('titus')"><IMG SRC="/correo.gif" ALT="buzón" BORDER=0 HEIGHT=34 WIDTH=29 ></A> 
+<p>
+
+21.4.2002
+<p>
+<p><center> <img src="/florigru.gif" alt="floritura" border=0 HEIGHT=69 WIDTH=75 ></a> </center> <p></p>
+</BODY>
+</HTML>

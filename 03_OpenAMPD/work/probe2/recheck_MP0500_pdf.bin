@@ -1,0 +1,1 @@
+{"column":26,"code":"err:FORX0003","value":null,"module":"/db/system/repo/tei-publisher-lib-4.0.2/content/css.xql","line":41,"description":"Regular expression matches zero-length string. regular expression could match empty string [at line 41 column 26 in module /db/system/repo/tei-publisher-lib-4.0.2/content/css.xql]"}

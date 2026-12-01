@@ -1,0 +1,156 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MP0402" type="document">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MP0402 / Berlin 2</title>
+            <funder>Adam Benkato / UC Berkeley</funder>
+            <respStmt xml:id="DE">
+               <persName>Dieter Weber</persName>
+               <resp>Edition used for OpenAMPD</resp>
+            </respStmt>
+            <respStmt xml:id="AB">
+               <persName>Adam Benkato</persName>
+               <resp>Document preparation for TEI encoding</resp>
+            </respStmt>
+            <respStmt xml:id="AZ">
+               <persName>Arash Zeini</persName>
+               <resp>TEI design and review</resp>
+            </respStmt>
+            <respStmt xml:id="WL">
+               <persName>Wanying Luo</persName>
+               <resp>TEI encoding</resp>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>First online OpenAMPD edition of MP0402 / Berlin 2.</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>This document is published and distributed online by OpenAMPD at UC Berkeley.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <head>Published edition(s):</head>
+               <bibl corresp="#Weber_2008a">
+                  <biblScope unit="page">10–13</biblScope>
+                  <note>The first edition of Berlin 2.</note>
+               </bibl>
+            </listBibl>
+            <msDesc>
+               <msIdentifier>
+                  <country>Germany</country>
+                  <institution>Freie Universität Berlin, Institut für Iranistik</institution>
+                  <idno type="shelfmark">None known</idno>
+                  <idno type="siglum">Berlin 2</idno>
+                  <idno type="OpenAMPD">MP0402</idno>
+               </msIdentifier>
+               <physDesc>
+                  <objectDesc form="document">
+                     <supportDesc material="Leather">
+                        <support>
+                           <material>Leather</material>
+                           <dimensions>
+                              <height unit="cm">11.3</height>
+                              <width unit="cm">6</width>
+                           </dimensions>
+                        </support>
+                        <extent>
+                           <measure unit="lines" type="recto" quantity="9">9 lines</measure>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <p/>
+                     </layoutDesc>
+                  </objectDesc>
+                  <additions>
+                     Bulla(e): Absent.
+                  </additions>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <listPrefixDef>
+            <prefixDef ident="bibl" matchPattern="(.+)" replacementPattern="bibliography.xml#$1">
+               <p>Bibliographical information is stored in the bibliography.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="people" matchPattern="(.+)" replacementPattern="../registers/people.xml#$1">
+               <p>Information about person in the documents is stored in the people.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="berkeley" matchPattern="(.+)" replacementPattern="https://digicoll.lib.berkeley.edu/record/$1">
+               <p>This is the base URL which expands the <code>@facs</code> attribute to form URIs for retrieving the relevant images of the document.</p>
+            </prefixDef>
+         </listPrefixDef>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term type="DocType">Letter</term>
+               <term type="corpus">Central Iran</term>
+               <term type="tag">az ān ī ō bun</term>
+            </keywords>
+         </textClass>
+         <calendarDesc>
+            <calendar xml:id="Pahlavi">
+               <p>Post-Yazdgird era (PY)</p>
+            </calendar>
+            <calendar xml:id="Julian">
+               <p>Julian calendar</p>
+            </calendar>
+         </calendarDesc>
+         <particDesc>
+            <p/>
+         </particDesc>
+         <settingDesc>
+            <p/>
+         </settingDesc>
+         <creation>
+            <date when="0030-10-06" calendar="#Pahlavi">Day Hordād, Month Day, 30 PY</date>
+            <date when="0682-03-11" calendar="#Julian">March 11, 682 CE</date>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="transliteration" xml:lang="pal">
+            <pb xml:id="pb-1r-trl"/><!--facs="berlin"-->
+            <ab xml:id="MP0402_trl-p1">
+               <lb n="1" xml:id="trl-p1-l1"/>ʿL ʾnwšʾḇyȳʾṭ dynʾlgwšnap̄ˈ(?) nc
+               <lb n="2" xml:id="trl-p1-l2"/>Y̱LYDWNṭ hlṭ-wndʾṭ ʾwsṭʾndʾl ŠRM KBD
+               <lb n="3" xml:id="trl-p1-l3"/>MRʿḤ MN ẔK Y ʿL bwnˈ ẔNH BYRḤ
+               <lb n="4" xml:id="trl-p1-l4"/>ddwˈ QDM ŠNṬ $X W YWM
+               <lb n="5" xml:id="trl-p1-l5"/>hwrdṭˈ ʾywk Y mlṭˈ Y
+               <lb n="6" xml:id="trl-p1-l6"/>pṭˈ kʾl Y lwcˈ L ʾp̄ʾyṭˈ
+               <lb n="7" xml:id="trl-p1-l7"/>lʾd NKSYʾ S-II ʿL
+               <lb n="8" xml:id="trl-p1-l8"/>mʾhp̄ylwcˈ Y mṭrʾn
+               <lb n="9" xml:id="trl-p1-l9"/>ʾy YḤBWNyṭ 
+            </ab>
+         </div>
+         <div type="transcription" xml:lang="pal">
+            <ab xml:id="MP0402_trc-p1">
+               <lb n="1" xml:id="trc-p1-l1"/>ō anōšayād Dēnār-Gušnasp(?) namāz
+               <lb n="2" xml:id="trc-p1-l2"/>zād xrad-windād ōstāndār drōd was
+               <lb n="3" xml:id="trc-p1-l3"/>xwadāy az ān ī ō bun ēn māh
+               <lb n="4" xml:id="trc-p1-l4"/>Day abar sāl 30 ud rōz
+               <lb n="5" xml:id="trc-p1-l5"/>Hōrdād ēk ī mard ī
+               <lb n="6" xml:id="trc-p1-l6"/>pad kār ī rōz man abāyēd
+               <lb n="7" xml:id="trc-p1-l7"/>rāy xwāstag satēr-2 ō
+               <lb n="8" xml:id="trc-p1-l8"/>Māh-Pērōz ī Mihrān
+               <lb n="9" xml:id="trc-p1-l9"/>ē dahēd
+            </ab>
+         </div>
+         <div type="translation" xml:lang="de">
+            <ab xml:id="MP0402_trans-p1">
+               <lb n="1" xml:id="trans-p1-l1"/>An den mit unsterblicher Erinnerung versehenen Dēnār-Gušnasp(?) Verehrung!
+               <lb n="2" xml:id="trans-p1-l2"/>Geboren mit erlangter Weisheit, ōstāndār, viel Gesundheit.
+               <lb n="3" xml:id="trans-p1-l3"/>Herr! Von ihm zur  ,,Zentrale“. Diesen Monat
+               <lb n="4" xml:id="trans-p1-l4"/>Day (10. Monat), im Jahre 30, Tag
+               <lb n="5" xml:id="trans-p1-l5"/>Hōrdād (6. Tag): für einen Mann, den
+               <lb n="6" xml:id="trans-p1-l6"/>ich für die Tagesarbeit benötige,
+               <lb n="7" xml:id="trans-p1-l7"/>eine Vergütung (im Werte von) 2 Satēr dem
+               <lb n="8" xml:id="trans-p1-l8"/>Māh-Pērōz, Sohn des Mihr,
+               <lb n="9" xml:id="trans-p1-l9"/>sollt Ihr (Herr, Z. 3) geben. 
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>

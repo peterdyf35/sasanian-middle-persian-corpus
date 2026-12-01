@@ -1,0 +1,76 @@
+START bulk download; already-done files: 0
+mirma frameset mirma.htm -> 200 1379
+mirma index mirmax.htm -> 200 2255
+mirma lookup-x1 mirmax1.htm -> 200 2699
+mirma rightframe-xx mirmaxx.htm -> 200 1312
+mirma word-index mirmalex.htm -> 200 1381
+mirma chunks: 50 so far (n=50)
+mirma chunks: 100 so far (n=100)
+mirma chunks: 150 so far (n=150)
+mirma chunks: 200 so far (n=200)
+mirma chunks: 250 so far (n=250)
+mirma chunks: 300 so far (n=300)
+mirma chunks: 350 so far (n=350)
+mirma chunks: 400 so far (n=400)
+DONE mirma: 430 chunks (last n=432, terminal misses=2)
+manre frameset manre.htm -> 200 1346
+manre index manrex.htm -> 200 1673
+manre lookup-x1 manrex1.htm -> 200 5871
+manre rightframe-xx manrexx.htm -> 200 1279
+manre word-index manrelex.htm -> 200 1348
+manre chunks: 50 so far (n=50)
+manre chunks: 100 so far (n=100)
+DONE manre: 134 chunks (last n=136, terminal misses=2)
+serms frameset serms.htm -> 200 1287
+serms index sermsx.htm -> 200 1598
+serms lookup-x1 sermsx1.htm -> 200 3063
+serms rightframe-xx sermsxx.htm -> 200 1220
+serms word-index sermslex.htm -> 200 1289
+DONE serms: 23 chunks (last n=25, terminal misses=2)
+arda frameset arda.htm -> 200 1292
+arda index ardax.htm -> 200 1602
+arda lookup-x1 ardax1.htm -> 200 4821
+arda rightframe-xx ardaxx.htm -> 200 1223
+arda word-index ardalex.htm -> 200 1294
+arda chunks: 50 so far (n=50)
+arda chunks: 100 so far (n=100)
+DONE arda: 101 chunks (last n=103, terminal misses=2)
+andoshn frameset andos.htm -> 200 1309
+andoshn index andosx.htm -> 200 1634
+andoshn lookup-x1 andosx1.htm -> 200 2993
+andoshn rightframe-xx andosxx.htm -> 200 1242
+andoshn word-index andoslex.htm -> 200 1311
+DONE andoshn: 16 chunks (last n=18, terminal misses=2)
+bundahis frameset bunda.htm -> 200 1279
+bundahis index bundax.htm -> 200 1591
+bundahis lookup-x1 bundax1.htm -> 200 3274
+bundahis rightframe-xx bundaxx.htm -> 200 1212
+bundahis word-index bundalex.htm -> 200 1281
+DONE bundahis: 29 chunks (last n=31, terminal misses=2)
+dadden frameset dadde.htm -> 200 1278
+dadden index daddex.htm -> 200 1707
+dadden lookup-x1 daddex1.htm -> 200 3422
+dadden rightframe-xx daddexx.htm -> 200 1211
+dadden word-index daddelex.htm -> 200 1280
+dadden chunks: 50 so far (n=50)
+DONE dadden: 93 chunks (last n=95, terminal misses=2)
+dk4 frameset dk4.htm -> 200 1264
+dk4 index dk4x.htm -> 200 1669
+dk4 lookup-x1 dk4x1.htm -> 200 5019
+dk4 rightframe-xx dk4xx.htm -> 200 1193
+dk4 word-index dk4lex.htm -> 200 1266
+dk4 chunks: 50 so far (n=50)
+dk4 chunks: 100 so far (n=100)
+DONE dk4: 111 chunks (last n=113, terminal misses=2)
+dk5 frameset dk5.htm -> 200 1263
+dk5 index dk5x.htm -> 200 1668
+dk5 lookup-x1 dk5x1.htm -> 200 2937
+dk5 rightframe-xx dk5xx.htm -> 200 1192
+dk5 word-index dk5lex.htm -> 200 1265
+DONE dk5: 24 chunks (last n=26, terminal misses=2)
+dk6 frameset dk6.htm -> 200 1263
+dk6 index dk6x.htm -> 200 1669
+dk6 lookup-x1 dk6x1.htm -> 200 17709
+dk6 rightframe-xx dk6xx.htm -> 200 1192
+dk6 word-index dk6lex.htm -> 200 1265
+dk6 chunk dk6038.htm FAILED status=ERR:URLError:<urlopen error timed out>

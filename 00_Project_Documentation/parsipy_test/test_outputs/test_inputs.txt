@@ -1,0 +1,24 @@
+# ParsiPy — prepared test inputs (NOT yet run)
+# Prepared 2026-12-02, Phase 2 Priority 5. Live runs were BLOCKED by an
+# execution-risk check on the cloned code; these inputs + run_parsipy_tests.py
+# are ready for the follow-up run once a go-ahead is given.
+# All inputs are phonetic transcription (Latin + macrons) — the only input
+# form ParsiPy accepts. ParsiPy cannot read Pahlavi script.
+
+## Sentence 1 — paper's own example (Andarz i Adurpad i Maraspandan)
+## Source: Farsi et al. 2025 (ACL 2025.alp-1.17), Fig. 1 / §4.2; also README.
+## English: "Forget what is gone and do not worry about what has not yet come."
+ān uzīd frāmōš kun ud ān nē mad ēstēd rāy tēmār bēš ma bar
+
+## Sentence 2 — paper's Fig. 2 example (Corpus of Pahlavi Texts, Jamasp-Asana)
+## Source: Farsi et al. 2025, Fig. 2. English: "It ended with greetings (= happiness)."
+## Paper documents: POS = V PREP N N ; P2T: frazaft -> plcpt(?), pad -> PWN, drōd -> ŠRM, šādīh -> šʾtyh
+frazaft pad drōd šādīh
+
+## Sentence 3 — opening of Ayadgar i Zareran (TITUS)
+## Source: TITUS chunk jamas001.htm, verified in Phase 1 (243,892 bytes,
+## 119 sentences; opening "pad nām ī dādār ohrmazd").
+## NOTE: only the first four words are reproduced here from the Phase 1
+## verification note. At run time, pull the full opening passage from the
+## TITUS chunk and append it below before running.
+pad nām ī dādār ohrmazd

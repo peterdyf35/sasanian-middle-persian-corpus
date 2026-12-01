@@ -1,0 +1,170 @@
+[
+ {
+  "slug": "mirma",
+  "rel": "etcs/iran/miran/manich/mirmankb/mirma.htm",
+  "title": "Middle Persian Manichaean texts - complete edition (transliteration, by editions)",
+  "editor": "J. Gippert, D.N. MacKenzie and others"
+ },
+ {
+  "slug": "manre",
+  "rel": "etcs/iran/miran/manich/manreadc/manre.htm",
+  "title": "Middle Persian Manichaean texts - reader edition (transliteration + transcription, by reader texts)",
+  "editor": "J. Gippert, D.N. MacKenzie and others"
+ },
+ {
+  "slug": "serms",
+  "rel": "etcs/iran/miran/manich/sermseel/serms.htm",
+  "title": "Sermon of the Soul",
+  "editor": "W. Sundermann"
+ },
+ {
+  "slug": "arda",
+  "rel": "etcs/iran/miran/mpers/arda/arda.htm",
+  "title": "Arda-viraf-namag",
+  "editor": "P. Vavrousek"
+ },
+ {
+  "slug": "andoshn",
+  "rel": "etcs/iran/miran/mpers/andoshn/andos.htm",
+  "title": "Andarz-i Oshnar-i Danag",
+  "editor": "Th. Juel"
+ },
+ {
+  "slug": "bundahis",
+  "rel": "etcs/iran/miran/mpers/bundahis/bunda.htm",
+  "title": "Bundahisn",
+  "editor": "P. Olivier, J. Gippert, C.G. Cereti"
+ },
+ {
+  "slug": "dadden",
+  "rel": "etcs/iran/miran/mpers/dadden/dadde.htm",
+  "title": "Dadistan-i Denig",
+  "editor": "B. Ataei"
+ },
+ {
+  "slug": "dk4",
+  "rel": "etcs/iran/miran/mpers/dk4/dk4.htm",
+  "title": "Denkard Book 4",
+  "editor": "M. Hale"
+ },
+ {
+  "slug": "dk5",
+  "rel": "etcs/iran/miran/mpers/dk5/dk5.htm",
+  "title": "Denkard Book 5",
+  "editor": "M. Hale"
+ },
+ {
+  "slug": "dk6",
+  "rel": "etcs/iran/miran/mpers/dk6/dk6.htm",
+  "title": "Denkard Book 6",
+  "editor": "M. Hale"
+ },
+ {
+  "slug": "dk7",
+  "rel": "etcs/iran/miran/mpers/dk7/dk7.htm",
+  "title": "Denkard Book 7",
+  "editor": "I. Shafiee"
+ },
+ {
+  "slug": "kap",
+  "rel": "etcs/iran/miran/mpers/kap/kap.htm",
+  "title": "Karnamag-i Ardasir-i Pabagan",
+  "editor": "D.N. MacKenzie"
+ },
+ {
+  "slug": "mx",
+  "rel": "etcs/iran/miran/mpers/mx/mx.htm",
+  "title": "Menog-i xrad",
+  "editor": "D.N. MacKenzie"
+ },
+ {
+  "slug": "mhd",
+  "rel": "etcs/iran/miran/mpers/mhd/mhd.htm",
+  "title": "Madigan-i hazar Dadastan",
+  "editor": "M. Macuch, C. Naumann"
+ },
+ {
+  "slug": "psalter",
+  "rel": "etcs/iran/miran/mpers/psalter/psalt.htm",
+  "title": "Middle Persian Psalter",
+  "editor": "Th. Juel"
+ },
+ {
+  "slug": "pahlriv",
+  "rel": "etcs/iran/miran/mpers/pahlriv/pahlr.htm",
+  "title": "Pahlavi Rivayat",
+  "editor": "I. Safi'i, M. Taghi Asl"
+ },
+ {
+  "slug": "yvrpt",
+  "rel": "etcs/iran/miran/mpers/avpt/yvrpt/yvrpt.htm",
+  "title": "Pahlavi version of Yasna and Vispered",
+  "editor": "P.O. Skjaervo"
+ },
+ {
+  "slug": "oavpt",
+  "rel": "etcs/iran/miran/mpers/avpt/oavpt/oavpt.htm",
+  "title": "Pahlavi version of Old Avestan Texts",
+  "editor": "R. Musavi"
+ },
+ {
+  "slug": "yavpt",
+  "rel": "etcs/iran/miran/mpers/avpt/yavpt/yavpt.htm",
+  "title": "Pahlavi version of Young Avestan Texts (Yasna, Niyayish, Hadokht Nask, Vaetha Nask)",
+  "editor": "M. A. Andres-Toledo"
+ },
+ {
+  "slug": "purs",
+  "rel": "etcs/iran/miran/mpers/avpt/purs/purs.htm",
+  "title": "Pahlavi version of the Pursisniha",
+  "editor": "M. A. Andres Toledo"
+ },
+ {
+  "slug": "vdp",
+  "rel": "etcs/iran/miran/mpers/avpt/vdp/vdp.htm",
+  "title": "Pahlavi version of the Videvdad (Chapters 1-3 and 10-15)",
+  "editor": "A. Cantera Glera, M. A. Andres Toledo"
+ },
+ {
+  "slug": "vd19",
+  "rel": "etcs/iran/miran/mpers/avpt/vd-19p/vd-19.htm",
+  "title": "Pahlavi version of the Videvdad (Chapter 19)",
+  "editor": "Celine Redard"
+ },
+ {
+  "slug": "snstrl",
+  "rel": "etcs/iran/miran/mpers/snstrl/snstr.htm",
+  "title": "Sayast-ne-sayast (transliteration)",
+  "editor": "D. Durkin-Meisterernst"
+ },
+ {
+  "slug": "snstrs",
+  "rel": "etcs/iran/miran/mpers/snstrs/snstr.htm",
+  "title": "Sayast-ne-sayast (transcription)",
+  "editor": "D. Durkin-Meisterernst"
+ },
+ {
+  "slug": "zadspram",
+  "rel": "etcs/iran/miran/mpers/zadspram/zadsp.htm",
+  "title": "Vizidagiha-i Zadspram",
+  "editor": "L. Paul"
+ },
+ {
+  "slug": "zwy",
+  "rel": "etcs/iran/miran/mpers/zwy/zwy.htm",
+  "title": "Zand-i vohuman yasn",
+  "editor": "D. Durkin-Meisterernst"
+ },
+ {
+  "slug": "jamas",
+  "rel": "etcs/iran/miran/mpers/jamasp/jamas.htm",
+  "title": "Corpus of minor Middle Persian (Pahlavi) texts",
+  "editor": "J. Gippert, C.G. Cereti"
+ },
+ {
+  "slug": "mpt",
+  "rel": "etcs/iran/miran/mpers/mpt/mpt.htm",
+  "title": "Other minor Middle Persian (Pahlavi) texts",
+  "editor": "B. Ataei"
+ }
+]

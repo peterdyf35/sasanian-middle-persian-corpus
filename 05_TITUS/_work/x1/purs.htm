@@ -1,0 +1,152 @@
+<HTML>
+<HEAD>
+<TITLE>TITUS Texts: Pursishniha: Index</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">
+<META NAME="Author" CONTENT="Jost Gippert">
+<META NAME="Description" CONTENT="TITUS: Texts: Pursishniha: Index>
+<META NAME="KeyWords" CONTENT="TITUS Texte Texts Pursishniha">
+</HEAD>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+function frcheck() {
+  bIsframe = top.location.href.indexOf ('purs.htm');
+  if (bIsframe == -1)
+	{
+		top.location= 'purs.htm';
+	}
+}
+function mm(mx) {
+mx = "titus"
+mx = mx + "@";
+mx = "lto:" + mx;
+mx = "mai" + mx;
+mx = mx + "em.uni-frankfurt.de";
+location.href = mx;
+}
+// -->
+</script>
+<SCRIPT language="JavaScript">
+<!--
+function TTref() {
+var reference="purs";
+var selInd=0;
+var xxx=0;
+var txtnr=1;
+
+txtnr = document.TTForm.TT3.selectedIndex + 1 + xxx;
+if (txtnr > 9999) reference="pur";
+if (txtnr < 100) reference=reference+"0";
+if (txtnr < 10) reference=reference+"0";
+reference=reference+txtnr+".htm#Avesta-PT_P";
+for (xxx=1; xxx <5; xxx++) {
+if (xxx==3) {
+selInd = document.TTForm.TT3.selectedIndex;
+if (document.TTForm.TT3.options[selInd].value != "") {
+reference=reference+"_";
+reference = reference+document.TTForm.TT3.options[selInd].value;
+}
+}
+if (xxx==4) {
+if (document.TTForm.TT4.value != "") {
+reference=reference+"_";
+reference = reference+document.TTForm.TT4.value;
+}
+}
+}
+TTaufruf(reference);
+return;
+}
+
+function TTaufruf(reference) {
+tframe=window.open(reference,target="etatext");
+return;
+}
+
+function TTrefx() {
+var reference="purs";
+xframe=window.open(reference+".htm", target="_top");
+return;
+}
+
+// -->
+</SCRIPT>
+<BODY onload="JavaScript:frcheck()" background="/pergtxt.jpg">
+<DIV ALIGN=CENTER>
+<FORM NAME="TTForm" onSubmit="return TTref()">
+<br>Text level no. 3:<BR>
+Paragraph: 
+<SELECT NAME="TT3">
+<OPTION VALUE="1">1
+<OPTION VALUE="2">2
+<OPTION VALUE="3">3
+<OPTION VALUE="4">4
+<OPTION VALUE="5_(6)">5_(6)
+<OPTION VALUE="6_(7)">6_(7)
+<OPTION VALUE="7_(8)">7_(8)
+<OPTION VALUE="8_(9)">8_(9)
+<OPTION VALUE="9_(10)">9_(10)
+<OPTION VALUE="10_(11)">10_(11)
+<OPTION VALUE="11_(12)">11_(12)
+<OPTION VALUE="12_(13)">12_(13)
+<OPTION VALUE="13_(14)">13_(14)
+<OPTION VALUE="14_(15)">14_(15)
+<OPTION VALUE="15_(16)">15_(16)
+<OPTION VALUE="16_(17)">16_(17)
+<OPTION VALUE="17_(18)">17_(18)
+<OPTION VALUE="18_(19)">18_(19)
+<OPTION VALUE="19_(20)">19_(20)
+<OPTION VALUE="20_(21)">20_(21)
+<OPTION VALUE="21_(22)">21_(22)
+<OPTION VALUE="22_(23)">22_(23)
+<OPTION VALUE="23_(24)">23_(24)
+<OPTION VALUE="24_(25)">24_(25)
+<OPTION VALUE="25_(26)">25_(26)
+<OPTION VALUE="26_(27)">26_(27)
+<OPTION VALUE="27_(28)">27_(28)
+<OPTION VALUE="28_(29)">28_(29)
+<OPTION VALUE="29_(30)">29_(30)
+<OPTION VALUE="30_(31)">30_(31)
+<OPTION VALUE="31_(32)">31_(32)
+<OPTION VALUE="32_(33)">32_(33)
+<OPTION VALUE="33_(34)">33_(34)
+<OPTION VALUE="34_(35)">34_(35)
+<OPTION VALUE="35_(36)">35_(36)
+<OPTION VALUE="36_(37)">36_(37)
+<OPTION VALUE="37_(38)">37_(38)
+<OPTION VALUE="38">38
+<OPTION VALUE="39">39
+<OPTION VALUE="40_(40a)">40_(40a)
+<OPTION VALUE="41_(40b)">41_(40b)
+<OPTION VALUE="42">42
+<OPTION VALUE="43">43
+<OPTION VALUE="44">44
+<OPTION VALUE="45">45
+<OPTION VALUE="46">46
+<OPTION VALUE="47">47
+<OPTION VALUE="48">48
+<OPTION VALUE="49">49
+<OPTION VALUE="50">50
+<OPTION VALUE="51">51
+<OPTION VALUE="52">52
+<OPTION VALUE="53">53
+<OPTION VALUE="54">54
+<OPTION VALUE="55">55
+<OPTION VALUE="56">56
+<OPTION VALUE="57_(57a)">57_(57a)
+<OPTION VALUE="58_(57b)">58_(57b)
+<OPTION VALUE="59_(58)">59_(58)
+</SELECT><BR>
+<br>Text level no. 4:<BR>
+Verse: 
+<INPUT NAME="TT4" TYPE="text" size=5></INPUT>
+<br><INPUT TYPE="submit" VALUE="lookup">
+<br><INPUT TYPE="button" VALUE="reset" onclick="return TTrefx()">
+</FORM>
+<div align=center>OR<br>
+<a href="purslex.htm" target="_top">Switch to Word Index</A><br>
+<br>
+<b>Attention!</b> This document is encoded in Unicode (UTF-8) format.
+To display the scripts contained in it, you may have to install a Unicode-compatible font such as the
+<A HREF="/unicode/unitest2.htm#TITUUT" target="_blank">TITUS Unicode font</A>.
+</DIV>
+</BODY></HTML>

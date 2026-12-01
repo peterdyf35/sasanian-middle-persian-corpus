@@ -1,0 +1,85 @@
+<HTML>
+<HEAD>
+<TITLE>TITUS Texts: Corpus of Manichaean Texts (arr. by eds.): Index</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">
+<META NAME="Author" CONTENT="Jost Gippert">
+<META NAME="Description" CONTENT="TITUS: Texts: Corpus of Manichaean Texts (arr. by eds.): Index>
+<META NAME="KeyWords" CONTENT="TITUS Texte Texts Corpus of Manichaean Texts (arr. by eds.)">
+</HEAD>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+function frcheck() {
+  bIsframe = top.location.href.indexOf ('mirma.htm');
+  if (bIsframe == -1)
+	{
+		top.location= 'mirma.htm';
+	}
+}
+function mm(mx) {
+mx = "titus"
+mx = mx + "@";
+mx = "lto:" + mx;
+mx = "mai" + mx;
+mx = mx + "em.uni-frankfurt.de";
+location.href = mx;
+}
+// -->
+</script>
+<SCRIPT language="JavaScript">
+<!--
+function TTref() {
+var reference="mirma";
+var selInd=0;
+var xxx=0;
+var indexnr=1;
+
+indexnr = document.TTForm.TT1.selectedIndex + 1;
+if (indexnr>99) reference="mirm";
+reference=reference+"x"+indexnr+".htm";
+TTaufruf(reference);
+return;
+}
+
+function TTaufruf(reference) {
+tframe=window.open(reference, target="etaindexb");
+return;
+}
+
+// -->
+</SCRIPT>
+<BODY onload="JavaScript:frcheck()" background="/pergtxt.jpg"><DIV ALIGN=CENTER>
+<font size=+2 color="007777"><b>TITUS</b></font><br>
+<font size=+1 color="000077"><b>Corpus of Manichaean Texts (arr. by eds.)</b></font><br>
+<b>Index</b><br>
+<i>First select here:</i>
+<FORM NAME="TTForm" onSubmit="return TTref()">
+Text level no. 1:<BR>
+Edition: 
+<SELECT NAME="TT1" onchange="TTref()">
+<OPTION VALUE="Mir.Man.">Mir.Man.
+<OPTION VALUE="HR">HR
+<OPTION VALUE="CS">CS
+<OPTION VALUE="WL">WL
+<OPTION VALUE="BBB">BBB
+<OPTION VALUE="Kaw">Kaw
+<OPTION VALUE="KPT">KPT
+<OPTION VALUE="MKG">MKG
+<OPTION VALUE="SLN">SLN
+<OPTION VALUE="Shab.">Shab.
+<OPTION VALUE="FWKM">FWKM
+<OPTION VALUE="MHC">MHC
+<OPTION VALUE="Abeced.">Abeced.
+<OPTION VALUE="MB">MB
+<OPTION VALUE="Mond.H.">Mond.H.
+<OPTION VALUE="Sogdica">Sogdica
+<OPTION VALUE="Sogd.Tales">Sogd.Tales
+<OPTION VALUE="WBH">WBH
+<OPTION VALUE="WS">WS
+<OPTION VALUE="YS.">YS.
+<OPTION VALUE="IC">IC
+<OPTION VALUE="GL">GL
+</SELECT><br>
+<i>Then select next level from list below and press "lookup"</i>
+</FORM>
+</DIV>
+</BODY></HTML>

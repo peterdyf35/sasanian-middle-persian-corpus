@@ -1,0 +1,198 @@
+{
+ "mirma": {
+  "prefix": "mirma",
+  "index": "mirmax.htm",
+  "frame_date": "15.10.2021",
+  "frame_title": "TITUS Texts: Corpus of Manichaean Texts (arr. by eds.): Frame",
+  "dir": "etcs/iran/miran/manich/mirmankb"
+ },
+ "manre": {
+  "prefix": "manre",
+  "index": "manrex.htm",
+  "frame_date": "7.11.2009",
+  "frame_title": "TITUS Texts: Manichaean Reader (arr. by texts): Frame",
+  "dir": "etcs/iran/miran/manich/manreadc"
+ },
+ "serms": {
+  "prefix": "serms",
+  "index": "sermsx.htm",
+  "frame_date": "10.12.2008",
+  "frame_title": "TITUS Texts: Sermon of the Soul: Frame",
+  "dir": "etcs/iran/miran/manich/sermseel"
+ },
+ "arda": {
+  "prefix": "arda",
+  "index": "ardax.htm",
+  "frame_date": "10.12.2008",
+  "frame_title": "TITUS Texts: Arda Viraz (Pahlavi): Frame",
+  "dir": "etcs/iran/miran/mpers/arda"
+ },
+ "andoshn": {
+  "prefix": "andos",
+  "index": "andosx.htm",
+  "frame_date": "7.8.2010",
+  "frame_title": "TITUS Texts: Handarz-i Oshnar-i Danag: Frame",
+  "dir": "etcs/iran/miran/mpers/andoshn"
+ },
+ "bundahis": {
+  "prefix": "bunda",
+  "index": "bundax.htm",
+  "frame_date": "12.12.2008",
+  "frame_title": "TITUS Texts: Indian Bundahisn: Frame",
+  "dir": "etcs/iran/miran/mpers/bundahis"
+ },
+ "dadden": {
+  "prefix": "dadde",
+  "index": "daddex.htm",
+  "frame_date": "10.9.2023",
+  "frame_title": "TITUS Texts: Dadestan-i denig: Frame",
+  "dir": "etcs/iran/miran/mpers/dadden"
+ },
+ "dk4": {
+  "prefix": "dk4",
+  "index": "dk4x.htm",
+  "frame_date": "10.9.2023",
+  "frame_title": "TITUS Texts: Denkard Book 4: Frame",
+  "dir": "etcs/iran/miran/mpers/dk4"
+ },
+ "dk5": {
+  "prefix": "dk5",
+  "index": "dk5x.htm",
+  "frame_date": "9.1.2021",
+  "frame_title": "TITUS Texts: Denkard Book 5: Frame",
+  "dir": "etcs/iran/miran/mpers/dk5"
+ },
+ "dk6": {
+  "prefix": "dk6",
+  "index": "dk6x.htm",
+  "frame_date": "4.1.2021",
+  "frame_title": "TITUS Texts: Denkard Book 6: Frame",
+  "dir": "etcs/iran/miran/mpers/dk6"
+ },
+ "dk7": {
+  "prefix": "dk7",
+  "index": "dk7x.htm",
+  "frame_date": "10.9.2023",
+  "frame_title": "TITUS Texts: Denkard Book 7: Frame",
+  "dir": "etcs/iran/miran/mpers/dk7"
+ },
+ "kap": {
+  "prefix": "kap",
+  "index": "kapx.htm",
+  "frame_date": "1.11.2010",
+  "frame_title": "TITUS Texts: Karnamag-i Ardashir-i Pabagan: Frame",
+  "dir": "etcs/iran/miran/mpers/kap"
+ },
+ "mx": {
+  "prefix": "mx",
+  "index": "mxx.htm",
+  "frame_date": "9.1.2021",
+  "frame_title": "TITUS Texts: Menog-i xrad: Frame",
+  "dir": "etcs/iran/miran/mpers/mx"
+ },
+ "mhd": {
+  "prefix": "mhd",
+  "index": "mhdx.htm",
+  "frame_date": "9.1.2021",
+  "frame_title": "TITUS Texts: Madigan-i hazar dadestan (trl.): Frame",
+  "dir": "etcs/iran/miran/mpers/mhd"
+ },
+ "psalter": {
+  "prefix": "psalt",
+  "index": "psaltx.htm",
+  "frame_date": "16.11.2021",
+  "frame_title": "TITUS Texts: Middle Persian Psalter: Frame",
+  "dir": "etcs/iran/miran/mpers/psalter"
+ },
+ "pahlriv": {
+  "prefix": "pahlr",
+  "index": "pahlrx.htm",
+  "frame_date": "10.9.2023",
+  "frame_title": "TITUS Texts: Pahlavi Rivayat: Frame",
+  "dir": "etcs/iran/miran/mpers/pahlriv"
+ },
+ "yvrpt": {
+  "prefix": "yvrpt",
+  "index": "yvrptx.htm",
+  "frame_date": "9.1.2021",
+  "frame_title": "TITUS Texts: Pahlavi Translation of the Avesta: Yasna and Vispered: Frame",
+  "dir": "etcs/iran/miran/mpers/avpt/yvrpt"
+ },
+ "oavpt": {
+  "prefix": "oavpt",
+  "index": "oavptx.htm",
+  "frame_date": "9.1.2021",
+  "frame_title": "TITUS Texts: Pahlavi Translation of the Avesta: Yasna (Old Avestan): Frame",
+  "dir": "etcs/iran/miran/mpers/avpt/oavpt"
+ },
+ "yavpt": {
+  "prefix": "yavpt",
+  "index": "yavptx.htm",
+  "frame_date": "9.1.2021",
+  "frame_title": "TITUS Texts: Pahlavi Translation of the Avesta: Young Avestan: Frame",
+  "dir": "etcs/iran/miran/mpers/avpt/yavpt"
+ },
+ "purs": {
+  "prefix": "purs",
+  "index": "pursx.htm",
+  "frame_date": "9.1.2021",
+  "frame_title": "TITUS Texts: Pursishniha: Frame",
+  "dir": "etcs/iran/miran/mpers/avpt/purs"
+ },
+ "vdp": {
+  "prefix": "vdp",
+  "index": "vdpx.htm",
+  "frame_date": "9.1.2021",
+  "frame_title": "TITUS Texts: Pahlavi Translation of the Avesta: Videvdad: Frame",
+  "dir": "etcs/iran/miran/mpers/avpt/vdp"
+ },
+ "vd19": {
+  "prefix": "vd-19",
+  "index": "vd-19x.htm",
+  "frame_date": "24.3.2021",
+  "frame_title": "TITUS Texts: Pahlavi Translation of the Avesta: Videvdad 19: Frame",
+  "dir": "etcs/iran/miran/mpers/avpt/vd-19p"
+ },
+ "snstrl": {
+  "prefix": "snstr",
+  "index": "snstrx.htm",
+  "frame_date": "2.8.2023",
+  "frame_title": "TITUS Texts: Shayast-ne-shayast (trl.): Frame",
+  "dir": "etcs/iran/miran/mpers/snstrl"
+ },
+ "snstrs": {
+  "prefix": "snstr",
+  "index": "snstrx.htm",
+  "frame_date": "2.8.2023",
+  "frame_title": "TITUS Texts: Shayast-ne-shayast (trs.): Frame",
+  "dir": "etcs/iran/miran/mpers/snstrs"
+ },
+ "zadspram": {
+  "prefix": "zadsp",
+  "index": "zadspx.htm",
+  "frame_date": "9.1.2021",
+  "frame_title": "TITUS Texts: Wizidagiha-i Zadspram: Frame",
+  "dir": "etcs/iran/miran/mpers/zadspram"
+ },
+ "zwy": {
+  "prefix": "zwy",
+  "index": "zwyx.htm",
+  "frame_date": "10.12.2008",
+  "frame_title": "TITUS Texts: Zand-i Vohuman Yasn: Frame",
+  "dir": "etcs/iran/miran/mpers/zwy"
+ },
+ "jamas": {
+  "prefix": "jamas",
+  "index": "jamasx.htm",
+  "frame_date": "10.12.2008",
+  "frame_title": "TITUS Texts: Middle Persian Corpus Jamasp-Asana: Frame",
+  "dir": "etcs/iran/miran/mpers/jamasp"
+ },
+ "mpt": {
+  "prefix": "mpt",
+  "index": "mptx.htm",
+  "frame_date": "29.11.2024",
+  "frame_title": "TITUS Texts: Minor Pahlavi Texts: Frame",
+  "dir": "etcs/iran/miran/mpers/mpt"
+ }
+}

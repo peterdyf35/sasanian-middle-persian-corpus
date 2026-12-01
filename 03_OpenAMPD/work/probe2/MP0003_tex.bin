@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1, user-scalable=yes">
+        <link rel="shortcut icon" type="image/x-icon" href="resources/images/favicon.ico">
+        <link rel="shortcut icon" type="image/png" href="resources/images/favicon-16.png" sizes="16x16">
+        <link rel="shortcut icon" type="image/png" href="resources/images/favicon-24.png" sizes="24x24">
+        <link rel="shortcut icon" type="image/png" href="resources/images/favicon-32.png" sizes="32x32">
+        <link rel="shortcut icon" type="image/png" href="resources/images/favicon-64.png" sizes="64x64">
+
+        <title data-template="config:app-title">Open Archive of Middle Persian Documents</title>
+        <link rel="stylesheet" href="resources/css/theme.css">
+        <script defer src="https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.7.0/webcomponents-loader.js"></script>
+        <script defer src="https://cdn.jsdelivr.net/npm/web-animations-js/web-animations.min.js"></script>
+        <script type="module" src="https://cdn.jsdelivr.net/npm/@teipublisher/pb-components@2.25.2/dist/pb-components-bundle.js"></script>
+        <custom-style>
+            <style include="pb-common-styles">
+                body {
+                    --pb-link-theme: {
+                        text-decoration: none;
+                        color: black;
+                    };
+
+                    --pb-content-theme: {
+                        margin-right: 32px;
+                    };
+
+                    --paper-card-header: {
+                        font-family: "Oswald",Verdana,"Helvetica",sans-serif;
+                        background-color: #607D8B;
+                    };
+
+                    --paper-card-header-color: #F0F0F0;
+                }
+
+                .tp-title {
+                    font-family: "Oswald",Verdana,"Helvetica",sans-serif;
+                    font-size: 36px;
+                    font-weight: 400;
+                }
+
+                pre {
+                    font-family: "Ubuntu Mono",Menlo,Consolas,Courier,monospace;
+                    font-size: 14px;
+                    width: 100%;
+                    overflow: auto;
+                    white-space: pre-wrap;
+                }
+
+                section {
+                    margin: 0 20px;
+                }
+                .content-body {
+                    position: relative;
+                    display: flex;
+                    justify-content: center;
+                }
+            </style>
+        </custom-style>
+    </head>
+
+    <body unresolved="unresolved">
+        <pb-page data-template="pages:pb-page" unresolved="unresolved" app-root="/exist/apps/OpenAMPD" template="" endpoint="/exist/apps/OpenAMPD">
+            <app-header-layout>
+                <app-header slot="header" reveals="reveals" fixed="fixed" effects="waterfall">
+                    <app-toolbar class="menubar">
+    <a href="/exist/apps/OpenAMPD/landing.html" class="logo"></a>
+    <pb-media-query query="min-width: 1024px">
+        <a href="/exist/apps/OpenAMPD/landing.html">Home</a>
+        <a href="/exist/apps/OpenAMPD/index.html">Explore</a>
+        <a href="/exist/apps/OpenAMPD/biblio">Bibliography</a>
+        <a href="/exist/apps/OpenAMPD/about" data-i18n="[title]menu.about" title="i18n(about)">
+            About
+        </a>
+        <pb-restricted>
+            <paper-menu-button>
+                <a slot="dropdown-trigger">
+                    <pb-i18n key="menu.admin.title">Admin</pb-i18n>
+                </a>
+                <paper-listbox slot="dropdown-content">
+                    <paper-item><a href="/exist/apps/OpenAMPD/odd-editor.html?root=/db/apps/OpenAMPD/resources/odd&amp;output-root=/db/apps/OpenAMPD/transform&amp;output=transform&amp;odd=openampd.odd" target="_blank">
+                                                <pb-i18n key="menu.admin.edit-odd">Edit ODD</pb-i18n>: openampd.odd</a></paper-item>
+                                        <paper-item><a href="/exist/apps/OpenAMPD/odd-editor.html?root=/db/apps/OpenAMPD/resources/odd&amp;output-root=/db/apps/OpenAMPD/transform&amp;output=transform&amp;odd=annotations.odd" target="_blank">
+                                                <pb-i18n key="menu.admin.edit-odd">Edit ODD</pb-i18n>: annotations.odd</a></paper-item>
+                                        <paper-item><a href="/exist/apps/OpenAMPD/odd-editor.html?root=/db/apps/OpenAMPD/resources/odd&amp;output-root=/db/apps/OpenAMPD/transform&amp;output=transform&amp;odd=docx.odd" target="_blank">
+                                                <pb-i18n key="menu.admin.edit-odd">Edit ODD</pb-i18n>: docx.odd</a></paper-item>
+                                        <paper-item><a href="/exist/apps/OpenAMPD/odd-editor.html?root=/db/apps/OpenAMPD/resources/odd&amp;output-root=/db/apps/OpenAMPD/transform&amp;output=transform&amp;odd=teipublisher.odd" target="_blank">
+                                                <pb-i18n key="menu.admin.edit-odd">Edit ODD</pb-i18n>: teipublisher.odd</a></paper-item>
+                                        <paper-item><a href="/exist/apps/OpenAMPD/odd-editor.html?root=/db/apps/OpenAMPD/resources/odd&amp;output-root=/db/apps/OpenAMPD/transform&amp;output=transform&amp;odd=vangogh.odd" target="_blank">
+                                                <pb-i18n key="menu.admin.edit-odd">Edit ODD</pb-i18n>: vangogh.odd</a></paper-item>
+                                        <paper-item><a href="/exist/apps/OpenAMPD/odd-editor.html?root=/db/apps/OpenAMPD/resources/odd&amp;output-root=/db/apps/OpenAMPD/transform&amp;output=transform&amp;odd=docx.odd" target="_blank">
+                                                <pb-i18n key="menu.admin.edit-odd">Edit ODD</pb-i18n>: docx.odd</a></paper-item>
+                    <paper-item>
+                        <pb-download url="api/apps/download">
+                            <pb-i18n key="appgen.xar-download">Download App as .xar</pb-i18n>
+                        </pb-download>
+                    </paper-item>
+                    <paper-item>
+                        <a href="/exist/apps/OpenAMPD/api.html" target="_blank">API Documentation</a>
+                    </paper-item>
+                    <paper-item>
+                        <a href="https://cdn.tei-publisher.com/" target="_blank">Webcomponents API</a>
+                    </paper-item>
+                </paper-listbox>
+            </paper-menu-button>
+        </pb-restricted>
+   </pb-media-query>
+
+    <!-- Search input -->
+    <pb-search action="/exist/apps/OpenAMPD/search.html" value="" redirect="redirect"></pb-search>
+    <pb-media-query query="min-width: 1024px">
+       <pb-lang name="lang" data-template="pages:languages">
+                                <paper-item value="sl">Slovenščina</paper-item>
+                                <paper-item value="it">Italiano</paper-item>
+                                <paper-item value="tr">Türkçe</paper-item>
+                                <paper-item value="no">Norsk</paper-item>
+                                <paper-item value="zh_CN">简体中文</paper-item>
+                                <paper-item value="cs">Česky</paper-item>
+                                <paper-item value="de">Deutsch</paper-item>
+                                <paper-item value="el">ελληνικά</paper-item>
+                                <paper-item value="fi">Suomi</paper-item>
+                                <paper-item value="en">English</paper-item>
+                                <paper-item value="ru">русский</paper-item>
+                                <paper-item value="es">Español</paper-item>
+                                <paper-item value="nl">Nederlands</paper-item>
+                                <paper-item value="uk">Українська</paper-item>
+                                <paper-item value="ro">Română</paper-item>
+                                <paper-item value="zh_TW">繁體中文</paper-item>
+                                <paper-item value="pl">Polski</paper-item>
+                                <paper-item value="pt">Português</paper-item>
+                                <paper-item value="fr">Français</paper-item>
+                                <paper-item value="bg">Български</paper-item>
+                                <paper-item value="ka">ქართული</paper-item>
+                                <paper-item value="sv">Svenska</paper-item>
+                            </pb-lang>
+       <pb-login id="login" group="tei"></pb-login>
+    </pb-media-query>
+    
+    <pb-media-query query="(max-width: 1023px)">
+        <paper-icon-button icon="icons:menu" drawer-toggle="drawer-toggle"></paper-icon-button>
+    </pb-media-query>
+    <div id="menubar-after" style="display: none;"></div>
+    <paper-dialog id="downloadDialog">
+        <h2>
+            <pb-i18n key="dialogs.generatingFile">Generating file ...</pb-i18n>
+        </h2>
+        <paper-dialog-scrollable>
+            <pb-i18n key="dialogs.downloadMessage"></pb-i18n>
+        </paper-dialog-scrollable>
+        <div class="buttons">
+            <paper-button dialog-confirm="dialog-confirm" autofocus>
+                <pb-i18n key="dialogs.close">Close</pb-i18n>
+            </paper-button>
+        </div>
+    </paper-dialog>
+</app-toolbar>
+                </app-header>
+
+                <main>
+                    <section>
+                        <h1 class="tp-title">An error has occurred</h1>
+                        <p>An error has been generated by the application.</p>
+                        <pre class="error">exerr:ERROR XPTY0004: The actual cardinality for parameter 1 does not match the cardinality declared in the function's signature: root($arg as node()?) as node()?. Expected cardinality: zero or one, got 2. [at line 230, column 55, source: /db/apps/OpenAMPD/modules/lib/api/document.xql]
+In function:
+	tpu:parse-pi($doc as document-node(), $view as xs:string?) as item()* [230:36:/db/apps/OpenAMPD/modules/lib/util.xql]
+	dapi:latex($request as map(*)) as item()* [284:43:/db/apps/OpenAMPD/modules/lib/api/document.xql]. XPTY0004: The actual cardinality for parameter 1 does not match the cardinality declared in the function's signature: root($arg as node()?) as node()?. Expected cardinality: zero or one, got 2.</pre>
+                    </section>
+                </main>
+            </app-header-layout>
+        </pb-page>
+    </body>
+</html>

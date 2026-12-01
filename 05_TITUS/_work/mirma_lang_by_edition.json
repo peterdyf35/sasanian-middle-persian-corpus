@@ -1,0 +1,170 @@
+{
+ "('Mir.Man.', None)": [
+  "Middle Persian",
+  "Parthian",
+  "Sogdian"
+ ],
+ "(None, 'ii')": [
+  "Middle Persian",
+  "Parthian",
+  "Sogdian"
+ ],
+ "(None, 'iii')": [
+  "Middle Persian",
+  "Parthian"
+ ],
+ "('HR', 'i')": [
+  "Middle Persian"
+ ],
+ "('CS', 'Br.')": [
+  "Middle Persian"
+ ],
+ "(None, 'Man.i')": [
+  "Middle Persian",
+  "Parthian",
+  "Sogdian"
+ ],
+ "(None, 'Man.iii')": [
+  "Middle Persian",
+  "Parthian",
+  "Sogdian"
+ ],
+ "('WL', 'i')": [
+  "Middle Persian",
+  "Parthian",
+  "Sogdian"
+ ],
+ "('BBB', '-')": [
+  "Middle Persian",
+  "Parthian",
+  "Sogdian"
+ ],
+ "('Kaw', 'A')": [
+  "Middle Persian",
+  "Parthian",
+  "Sogdian"
+ ],
+ "(None, 'C')": [
+  "Sogdian"
+ ],
+ "(None, 'D')": [
+  "Middle Persian"
+ ],
+ "(None, 'E')": [
+  "Sogdian"
+ ],
+ "(None, 'F')": [
+  "Middle Persian"
+ ],
+ "(None, 'G')": [
+  "Sogdian"
+ ],
+ "(None, 'H')": [
+  "Sogdian"
+ ],
+ "(None, 'I')": [
+  "Sogdian"
+ ],
+ "(None, 'J')": [
+  "Middle Persian"
+ ],
+ "(None, 'K')": [
+  "Sogdian"
+ ],
+ "(None, 'N')": [
+  "Parthian"
+ ],
+ "(None, 'T')": [
+  "Parthian"
+ ],
+ "(None, 'U')": [
+  "Parthian"
+ ],
+ "(None, 'V')": [
+  "Sogdian"
+ ],
+ "('KPT', '1.0')": [
+  "Middle Persian",
+  "Parthian"
+ ],
+ "('MKG', '2.1')": [
+  "Middle Persian",
+  "Parthian"
+ ],
+ "('FWKM', 'Mahrnamag')": [
+  "Parthian"
+ ],
+ "(None, 'Hermas')": [
+  "Middle Persian"
+ ],
+ "('MHC', 'Huy.')": [
+  "Parthian"
+ ],
+ "(None, 'Huy._Vc')": [
+  "Sogdian"
+ ],
+ "(None, 'Huy._VI')": [
+  "Sogdian"
+ ],
+ "(None, 'PRS')": [
+  "Middle Persian"
+ ],
+ "('Abeced.', 'A')": [
+  "Parthian"
+ ],
+ "('Sogdica', 'Gloss.')": [
+  "Sogdian"
+ ],
+ "('Sogd.Tales', 'Brahm.')": [
+  "Middle Persian",
+  "Sogdian"
+ ],
+ "(None, 'Words')": [
+  "Middle Persian"
+ ],
+ "(None, 'Mag.T.')": [
+  "Middle Persian",
+  "Parthian"
+ ],
+ "(None, 'Poem')": [
+  "Middle Persian"
+ ],
+ "(None, 'Farewell')": [
+  "Middle Persian"
+ ],
+ "(None, 'Grain')": [
+  "Parthian"
+ ],
+ "('WBH', 'Henoch-B.')": [
+  "Middle Persian"
+ ],
+ "(None, 'Abeced.')": [
+  "Middle Persian"
+ ],
+ "(None, 'Journ.')": [
+  "Middle Persian",
+  "Parthian"
+ ],
+ "(None, 'Astr.Ch.')": [
+  "Middle Persian",
+  "Parthian"
+ ],
+ "(None, 'Disint.')": [
+  "Middle Persian"
+ ],
+ "('WS', '1.1')": [
+  "Parthian"
+ ],
+ "(None, '1.54')": [
+  "Parthian",
+  "Sogdian"
+ ],
+ "('IC', 'BMPP')": [
+  "Parthian",
+  "Sogdian"
+ ],
+ "(None, 'Sad-Ohrm.')": [
+  "Middle Persian",
+  "Parthian"
+ ]
+}

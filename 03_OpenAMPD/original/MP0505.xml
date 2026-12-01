@@ -1,0 +1,148 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MP0505" type="document">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MP0505 / Tehran F</title>
+            <funder>Adam Benkato / UC Berkeley</funder>
+            <respStmt xml:id="DW">
+               <persName>Dieter Weber</persName>
+               <resp>Edition used for OpenAMPD</resp>
+            </respStmt>
+            <respStmt xml:id="AB">
+               <persName>Adam Benkato</persName>
+               <resp>Preparation of the document for OpenAMPD</resp>
+            </respStmt>
+            <respStmt xml:id="AZ">
+               <persName>Arash Zeini</persName>
+               <resp>TEI design and review</resp>
+            </respStmt>
+            <respStmt xml:id="WL">
+               <persName>Wanying Luo</persName>
+               <resp>TEI encoding</resp>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>First online OpenAMPD edition of MP0505 / Tehran F.</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>This document is published and distributed online by OpenAMPD at UC Berkeley.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <head>Published edition(s):</head>
+               <bibl corresp="#Weber_2008a">
+                  <biblScope unit="page">176–178</biblScope>
+                  <note>The first edition of Tehran F.</note>
+               </bibl>
+            </listBibl>
+            <msDesc>
+               <msIdentifier>
+                  <country>Iran</country>
+                  <institution>Tehran, private collection</institution>
+                  <idno type="shelfmark">None known</idno>
+                  <idno type="siglum">Tehran F</idno>
+                  <idno type="OpenAMPD">MP0505</idno>
+               </msIdentifier>
+               <physDesc>
+                  <objectDesc form="document">
+                     <supportDesc material="leather">
+                        <support>
+                           <material>Leather</material>
+                           <dimensions>
+                              <height unit="cm">N/A</height>
+                              <width unit="cm">N/A</width>
+                           </dimensions>
+                        </support>
+                        <extent>
+                           <measure unit="lines" type="recto" quantity="6">6 lines</measure>
+                           <measure unit="lines" type="verso" quantity="0">N/A</measure>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <p/>
+                     </layoutDesc>
+                  </objectDesc>
+                  <additions>
+                     Bulla(e): Bottom left.
+                  </additions>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <listPrefixDef>
+            <prefixDef ident="bibl" matchPattern="(.+)" replacementPattern="bibliography.xml#$1">
+               <p>Bibliographical information is stored in the bibliography.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="people" matchPattern="(.+)" replacementPattern="../registers/people.xml#$1">
+               <p>Information about person in the documents is stored in the people.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="berkeley" matchPattern="(.+)" replacementPattern="https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/$1">
+               <p>This is the base URL which expands the <code>@facs</code> attribute to form URIs for retrieving the relevant images of the document.</p>
+            </prefixDef>
+         </listPrefixDef>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term type="DocType">Administration</term>
+               <term type="corpus">Central Iran</term>
+               <term type="tag"/>
+            </keywords>
+         </textClass>
+         <calendarDesc>
+            <calendar xml:id="Pahlavi">
+               <p>Post-Yazdgird era (PY)</p>
+            </calendar>
+            <calendar xml:id="Julian">
+               <p>Julian calendar (CE)</p>
+            </calendar>
+         </calendarDesc>
+         <particDesc>
+            <p/>
+         </particDesc>
+         <settingDesc>
+            <p/>
+         </settingDesc>
+         <creation>
+            <date when="0040-03" calendar="#Pahlavi">Month Ardwahišt and Month Hordād, 40 PY</date>
+            <date when="0691-07" calendar="#Julian">July-August, 691 CE</date>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="transliteration" xml:lang="pal">
+            <pb xml:id="pb-1r-trl"/>
+            <ab xml:id="MP0505_trl-p1">
+               <lb n="1" xml:id="trl-p1-l1"/>plykˈ Y pṭˈ nmṭl dʾlyk
+               <lb n="2" xml:id="trl-p1-l2"/>lwcyk Y BYRḤ ʾrṭwhšṭ
+               <lb n="3" xml:id="trl-p1-l3"/>W BYRḤ hwrdṭ Y LẔNH ŠNṬ $$
+               <lb n="4" xml:id="trl-p1-l4"/>lʾd ḤG G-III-II ʿL ......
+               <lb n="5" xml:id="trl-p1-l5"/>Y lsyk W wlcyk YḤBWNṭ zʾṭʾnplhwˈ(?)
+               <lb n="6" xml:id="trl-p1-l6"/>(ḤṬYMWNṭ)
+            </ab>
+         </div>
+         <div type="transcription" xml:lang="pal">
+            <ab xml:id="MP0505_trc-p1">
+               <lb n="1" xml:id="trc-p1-l1"/>Friyag ī pad Namtar dārīg
+               <lb n="2" xml:id="trc-p1-l2"/>rōzīg ī māh Ardwahišt
+               <lb n="3" xml:id="trc-p1-l3"/>ud māh Hordād ī im sāl 40
+               <lb n="4" xml:id="trc-p1-l4"/>rāy gandum grīw-5 ō ......
+               <lb n="5" xml:id="trc-p1-l5"/>ī rahīg ud warzīg dād Zādānfarrox(?)
+               <lb n="6" xml:id="trc-p1-l6"/>(āwišt)
+            </ab>
+         </div>
+         <div type="translation" xml:lang="de">
+            <ab xml:id="MP0505_trans-p1">
+               <lb n="1" xml:id="trans-p1-l1"/>Friyag, der Verwalter in Namtar:
+               <lb n="2" xml:id="trans-p1-l2"/>Der Tagesration des Monats Ardwahišt (2. Monat)
+               <lb n="3" xml:id="trans-p1-l3"/>und des Monats Hordād (3.Monat) dieses Jahres 40
+               <lb n="4" xml:id="trans-p1-l4"/>wegen Weizen 5 grīw dem ......,
+               <lb n="5" xml:id="trans-p1-l5"/>dem Knaben und (Land-)Arbeiter, gegeben.Zādānfarrox(?) (hat’s)
+               <lb n="6" xml:id="trans-p1-l6"/>gesiegelt.
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>

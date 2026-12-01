@@ -1,0 +1,151 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MP2102" type="document">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MP2102 / P.110</title>
+            <funder>Adam Benkato / UC Berkeley</funder>
+            <respStmt xml:id="DW">
+               <persName>Dieter Weber</persName>
+               <resp>Text edition</resp>
+            </respStmt>
+            <respStmt xml:id="AB">
+               <persName>Adam Benkato</persName>
+               <resp>TEI encoding and review</resp>
+            </respStmt>
+            <respStmt xml:id="AZ">
+               <persName>Arash Zeini</persName>
+               <resp>TEI design and review</resp>
+            </respStmt>
+            <respStmt xml:id="OC">
+               <persName>Owen Cooksy</persName>
+               <resp>TEI encoding</resp>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>First online OpenAMPD edition of MP2102 / P.110.</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>This document is published and distributed online by OpenAMPD, UC Berkeley.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <listBibl>
+               <head>Previous edition(s):</head>
+               <bibl corresp="#Weber_1969">
+                  <biblScope unit="page">36-38</biblScope>
+                  <note>The first edition of P.110.</note>
+               </bibl>
+               <bibl corresp="#Weber_1992a">
+                  <biblScope unit="page">201</biblScope>
+                  <note>The edition used for OpenAMPD.</note>
+               </bibl>
+            </listBibl>
+            <msDesc>
+               <msIdentifier>
+                  <country>Germany</country>
+                  <institution>Universität Göttingen, Staats- und Universitätsbibliothek</institution>
+                  <idno type="shelfmark">Or. var.1, XXIV (a-c)</idno>
+                  <idno type="siglum">P.110</idno>
+                  <idno type="OpenAMPD">MP2102</idno>
+               </msIdentifier>
+               <physDesc>
+                  <objectDesc form="document">
+                     <supportDesc material="Papyrus">
+                        <support>
+                           <material>Papyrus</material>
+                           <dimensions>
+                              <height unit="cm">11.7</height>
+                              <width unit="cm">17.8</width>
+                           </dimensions>
+                        </support>
+                        <extent>
+                           <measure unit="lines" type="recto" quantity="6">6 lines</measure>
+                        </extent>
+                     </supportDesc>
+                     <layoutDesc>
+                        <p/>
+                     </layoutDesc>
+                  </objectDesc>
+                  <additions>
+                     Bulla(e): N/A
+                  </additions>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <listPrefixDef>
+            <prefixDef ident="bibl" matchPattern="(.+)" replacementPattern="../registers/bibliography.xml#$1">
+               <p>Bibliographical information is stored in the bibliography.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="people" matchPattern="(.+)" replacementPattern="../registers/people.xml#$1">
+               <p>Information about person in the documents is stored in the people.xml file.</p>
+            </prefixDef>
+            <prefixDef ident="local" matchPattern="(.+)" replacementPattern="/exist/rest/db/apps/openampd-data/data/images/$1">
+               <p>This is the base URL which expands the <code>@facs</code> attribute to form URIs for retrieving the relevant images of the document.</p>
+            </prefixDef>
+         </listPrefixDef>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term type="DocType"/>
+               <term type="location">Egypt</term>
+               <term type="tag">Military</term>
+            </keywords>
+         </textClass>
+         <calendarDesc>
+            <calendar xml:id="Pahlavi">
+               <p>Post-Yazdgird era (PY)</p>
+            </calendar>
+            <calendar xml:id="Julian">
+               <p>Julian calendar (CE)</p>
+            </calendar>
+         </calendarDesc>
+         <particDesc>
+            <p/>
+         </particDesc>
+         <settingDesc>
+            <p/>
+         </settingDesc>
+         <creation>
+            <date when="--12-14" calendar="#Pahlavi">Day Gōš, Month Spandarmad</date>
+            <date when-custom="undated" calendar="#Julian">N/A</date>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="transliteration" xml:lang="pal">
+             <pb xml:id="pb-1r-trl"/><!--facs="local:"-->
+            <ab xml:id="MP2102_trl-p1">
+               <lb n="1" xml:id="trl-p1-l1"/>].[
+               <lb n="2" xml:id="trl-p1-l2"/>]cygwn ʾp̄ʾ[yt?
+               <lb n="3" xml:id="trl-p1-l3"/>]. kwhškyh? Y[
+               <lb n="4" xml:id="trl-p1-l4"/>....[ Y]BLWNṭ' ʾp̄ʾyṭ'[ p](l)mwt' W
+               <lb n="5" xml:id="trl-p1-l5"/>.... ʿD ʿL lykws YWM gw(š)?[ MN?
+               <lb n="6" xml:id="trl-p1-l6"/>BYRḤ spndrmt ʾL kʾhyt'
+            </ab>
+         </div>
+         <div type="transcription" xml:lang="pal">
+            <ab xml:id="MP2102_trc-p1">
+               <lb n="1" xml:id="trc-p1-l1"/>].[
+               <lb n="2" xml:id="trc-p1-l2"/>]čiyōn abā[yēd?
+               <lb n="3" xml:id="trc-p1-l3"/>]. kōxšagīh? ī[
+               <lb n="4" xml:id="trc-p1-l4"/>....[ b]urd? abāyēd[ f]ramūd ud
+               <lb n="5" xml:id="trc-p1-l5"/>.... tā ō Likos rōz Gōš?[ az?
+               <lb n="6" xml:id="trc-p1-l6"/>māh Spandarmad ma kāhēd
+            </ab>
+         </div>
+         <div type="translation" xml:lang="de">
+            <ab xml:id="MP2102_trans-p1">
+               <lb n="1" xml:id="trans-p1-l1"/>].[
+               <lb n="2" xml:id="trans-p1-l2"/>]wie es nötig [ist?
+               <lb n="3" xml:id="trans-p1-l3"/>]. Anstrengung? des[
+               <lb n="4" xml:id="trans-p1-l4"/>....[ zu br]ingen nötig ist, befahl er und
+               <lb n="5" xml:id="trans-p1-l5"/>.... bis nach Lykos (am) Tag Gōš? (14. Tag) [vom?
+               <lb n="6" xml:id="trans-p1-l6"/>Monat Spandarmad (12. Monat). Keine Verögerung!?
+            </ab>
+         </div>
+      </body>
+   </text>
+</TEI>

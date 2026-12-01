@@ -1,0 +1,15 @@
+inscription_id,url,http_status,error,attempted_at
+darband-wall-inscription,https://sites.uci.edu/sasanika/files/2022/02/Гаджиев_Касумова_2006_Среднеперсидские_надписи_дербента_Ai4MQuM.pdf,0,'ascii' codec can't encode characters in position 28-34: ordinal not in range(128),2026-12-01T21:32:22.438453Z
+penjakent-mp-inscription,https://sites.uci.edu/sasanika/files/2026/05/Распопова-e1778870496504.png,0,'ascii' codec can't encode characters in position 28-36: ordinal not in range(128),2026-12-01T21:33:04.871117Z
+dura-europos-ostraca,https://sites.uci.edu/sasanika/files/2024/08/Screenshot-2024-08-01-at-12.17.15,404,HTTPError 404,2026-12-01T21:34:53.174007Z
+wolfsheim-belt-buckle,https://sites.uci.edu/sasanika/files/2026/09/Grabbeigabe-2026__S1R0014_©-Patrick-Bäuml-Wiesbaden.jpg,0,'ascii' codec can't encode character '\xa9' in position 54: ordinal not in range(128),2026-12-01T21:35:57.822460Z
+wolfsheim-belt-buckle,https://sites.uci.edu/sasanika/files/2026/09/Grabbeigabe-2026__S1R0032_©-Patrick-Bäuml-Wiesbaden.jpg,0,'ascii' codec can't encode character '\xa9' in position 54: ordinal not in range(128),2026-12-01T21:35:58.823272Z
+wolfsheim-belt-buckle,https://sites.uci.edu/sasanika/files/2026/09/Grabbeigabe-2026__S1R0033_©-Patrick-Bäuml-Wiesbaden.jpg,0,'ascii' codec can't encode character '\xa9' in position 54: ordinal not in range(128),2026-12-01T21:35:59.824019Z
+wolfsheim-belt-buckle,https://sites.uci.edu/sasanika/files/2026/09/Grabbeigabe-2026__S1R9984_©-Patrick-Bäuml-Wiesbaden.jpg,0,'ascii' codec can't encode character '\xa9' in position 54: ordinal not in range(128),2026-12-01T21:36:00.824881Z
+wolfsheim-belt-buckle,https://sites.uci.edu/sasanika/files/2026/09/Grabbeigabe-2026__S1R9991_©-Patrick-Bäuml-Wiesbaden.jpg,0,'ascii' codec can't encode character '\xa9' in position 54: ordinal not in range(128),2026-12-01T21:36:01.825692Z
+wolfsheim-belt-buckle,https://sites.uci.edu/sasanika/files/2026/09/Grabbeigabe-2026__S1R9993_©-Patrick-Bäuml-Wiesbaden.jpg,0,'ascii' codec can't encode character '\xa9' in position 54: ordinal not in range(128),2026-12-01T21:36:02.826652Z
+denkard,https://sites.uci.edu/sasanika/files/2024/03/de-Menasce-Le-troisième-livre-du-Dēnkart-8e1ea92a6be1dc5c.pdf,0,'ascii' codec can't encode character '\u0300' in position 49: ordinal not in range(128),2026-12-01T21:36:26.686801Z
+menog-i-xrad,https://sites.uci.edu/sasanika/files/2024/03/Anklesaria-Dānāk-u-Mainyo-i-Khard-6e166b31efa6b45e.pdf,0,'ascii' codec can't encode character '\u0304' in position 41: ordinal not in range(128),2026-12-01T21:36:42.583202Z
+menog-i-xrad,https://sites.uci.edu/sasanika/files/2024/03/مینوی-خرد-74be29084c11035a.pdf,0,'ascii' codec can't encode characters in position 28-32: ordinal not in range(128),2026-12-01T21:36:43.583958Z
+meshginshahr-inscription,https://www.jstor.org/stable/pdf/24048886.pdf,200,"JSTOR returned 3038-byte HTML block page, not a PDF (bot protection)",2026-12-01T21:37:39.901773Z
+meshginshahr-inscription,https://www.jstor.org/stable/pdf/613329.pdf,200,"JSTOR returned 3038-byte HTML block page, not a PDF (bot protection)",2026-12-01T21:37:39.901773Z

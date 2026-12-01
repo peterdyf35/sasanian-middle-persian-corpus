@@ -1,0 +1,60 @@
+bulk run started 2026-12-01T21:28:17Z
+== enumeration: browse ==
+browse start=1 -> 200
+browse start=11 -> 200
+browse start=21 -> 200
+browse start=31 -> 200
+browse start=41 -> 200
+browse start=51 -> 200
+browse start=61 -> 200
+browse start=71 -> 200
+browse start=81 -> 200
+browse start=91 -> 200
+browse start=101 -> 200
+browse start=111 -> 200
+browse start=121 -> 200
+browse start=131 -> 200
+browse start=141 -> 200
+browse start=151 -> 200
+browse unique ids: 152
+== enumeration: DTS collection ==
+dts page=1 -> 200
+dts page=2 -> 200
+dts page=3 -> 200
+dts page=4 -> 200
+dts page=5 -> 200
+dts page=6 -> 200
+dts page=7 -> 200
+dts page=8 -> 200
+dts page=9 -> 200
+dts page=10 -> 200
+dts page=11 -> 200
+dts page=12 -> 200
+dts page=13 -> 200
+dts page=14 -> 200
+dts page=15 -> 200
+dts page=16 -> 200
+dts unique files: 152
+CROSS-CHECK OK: browse ids == dts ids
+map rows: 152
+== downloads ==
+== export spot checks ==
+EXPORT MP0003 epub -> 500 4866 application/json
+EXPORT MP0003 pdf -> 500 321 application/json
+EXPORT MP0003 tex -> 500 10542 text/html
+EXPORT MP0401 epub -> 500 4716 application/json
+EXPORT MP0401 pdf -> 500 321 application/json
+EXPORT MP0401 tex -> 500 10542 text/html
+EXPORT MP0500 epub -> 500 4965 application/json
+EXPORT MP0500 pdf -> 500 321 application/json
+EXPORT MP0500 tex -> 500 10542 text/html
+EXPORT MP2500 epub -> 500 4334 application/json
+EXPORT MP2500 pdf -> 500 321 application/json
+EXPORT MP2500 tex -> 500 10542 text/html
+EXPORT MP6003 epub -> 500 4562 application/json
+EXPORT MP6003 pdf -> 500 321 application/json
+EXPORT MP6003 tex -> 500 10542 text/html
+bulk run finished 2026-12-01T21:41:53Z
+manifest rows: 456, failed rows: 0
+457
+11M	/home/hatch/workspace/Sasanian_Middle_Persian_Corpus/03_OpenAMPD/original
