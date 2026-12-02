@@ -1,99 +1,344 @@
 #!/usr/bin/env python3
-"""MacKenzie transliteration -> Mehraban Book Pahlavi (display-only).
+"""Transliteration -> Book Pahlavi (display-only), v2.
 
-Reads transliterated Middle Persian text and writes the same text encoded
-in Mehraban's Arabic codepoints, for display in the Mehraban Book Pahlavi
-font. The transliteration is ALWAYS the primary data: this tool never
-modifies the source, it only produces a separate display rendering.
+Reads Middle Persian text in Latin transliteration/transcription and writes
+either
+  * Mehraban Book Pahlavi encoding (Arabic codepoints, for the Mehraban font), or
+  * abstract SIGN names (TOOTH, WAW-NUN-AYIN-RESH, ...), independent of any
+    font or of the still-unpublished Unicode encoding.
 
-    python3 translit_to_book_pahlavi.py INPUT.txt > OUTPUT.txt
-    python3 translit_to_book_pahlavi.py --test   # run the built-in checks
+The source text is ALWAYS the primary data; this tool only produces a
+separate display/derived rendering and never modifies the input.
 
-Mapping table: mapping.json (same directory). Each entry records its
-scholarly basis (Pandey's Unicode proposal, MacKenzie/Wiktionary,
-MPCD/Rezania handbook). The reverse direction (script -> transliteration)
-is NOT solved here: d/g/y and w/r/n share one sign, so script text cannot
-be unambiguously read back.
+    python3 translit_to_book_pahlavi.py INPUT.txt                 # Mehraban text
+    python3 translit_to_book_pahlavi.py INPUT.txt --target signs  # sign names
+    python3 translit_to_book_pahlavi.py INPUT.txt --format html > page.html
+    python3 translit_to_book_pahlavi.py INPUT.txt --format jsonl  # dataset pairs
+    python3 translit_to_book_pahlavi.py INPUT.txt --strict --report
+    python3 translit_to_book_pahlavi.py --test
 
-Known limitations (see README.md):
-  - Word-initial vowels use matres lectionis approximations.
-  - χ (ligature x2) has no codepoint in the production font -> emitted as '?'.
-  - Vowels inside words are dropped (they are not written in Book Pahlavi).
+INPUT MODES (per word, see README):
+  translit       letter-for-letter (drwd, zydʾn, pws). Deterministic.
+  transcription  phonemic (drōd, ziyān, pus). HEURISTIC: Book Pahlavi spelling
+                 is historical, so phonemic -> script cannot be done by a table.
+  auto (default) a word containing a vowel letter (aāeēiīoōuū) is
+                 transcription; an ALL-UPPERCASE word is an Aramaeogram and is
+                 treated as translit; everything else is translit.
 """
 
+from __future__ import annotations
+
+import argparse
+import html
 import json
 import re
 import sys
+import unicodedata
+from collections import Counter
+from dataclasses import dataclass, field
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 MAPPING = json.loads((HERE / "mapping.json").read_text(encoding="utf-8"))
 
-CONSONANTS = {
-    ch: [chr(int(cp, 16)) for cp in v["out"]]
-    for ch, v in MAPPING["consonants"].items()
-}
-# Aliases: variant codepoints that mean the same transliteration letter.
-for alias, info in MAPPING.get("aliases", {}).items():
-    CONSONANTS[alias] = CONSONANTS[info["maps_to"]]
-INITIAL_VOWELS = {
-    ch: [chr(int(cp, 16)) for cp in cps]
-    for ch, cps in MAPPING["vowels"]["initial"].items()
-}
+GAP = "?"                       # emitted for signs the font cannot encode
 VOWELS = set("aāeēiīoōuū")
-DROPPED = set(MAPPING["dropped"])
-PUNCTUATION = {
-    ch: [chr(int(cp, 16)) for cp in v["out"]]
-    for ch, v in MAPPING.get("punctuation", {}).items()
+DIVIDER_ID = "DIVIDER"
+# Words whose attested Book Pahlavi spelling differs from the letter-by-letter
+# reading of their transliteration (historical spelling). Each entry needs
+# dictionary evidence -- do not guess. Applied before the letter loop, so
+# leading/trailing punctuation ([ud], ud,) does not block it.
+#   ud 'and' -> ʾwd: KOSH / MPCD dictionary, entry "ud",
+#   <trcEvid><lang>M</lang><mentioned>ʾwd,</mentioned> (Book Pahlavi spelling).
+WORD_SPELLINGS = {
+    "ud": "ʾwd",
 }
-GAP = "?"  # χ and anything else with no codepoint
+# Letters that are folded to the canonical mapping keys before lookup.
+FOLD = {
+    "\u02BC": "ʾ",   # modifier letter apostrophe -> ʾ
+    "\u02BB": "ʿ",   # modifier letter turned comma -> ʿ
+    "\u02BF": "ʿ",   # modifier letter left half ring -> ʿ
+    "\u02BE": "ʾ",   # modifier letter right half ring -> ʾ
+}
 
-# Digraphs that must be matched before single letters (longest first).
-DIGRAPHS = {"š": None, "ṣ": None, "ṭ": None, "ḥ": None, "ʿ": None, "ʾ": None}
+
+# --------------------------------------------------------------------------
+# Mapping tables (validated on load)
+# --------------------------------------------------------------------------
+def _cps(hexes):
+    return "".join(chr(int(h, 16)) for h in hexes)
 
 
-def convert_word(word: str) -> str:
-    """Convert one transliteration word to Mehraban-encoded text."""
-    # Aramaeograms (uppercase) are treated like minuscules.
-    w = word.lower()
-    out: list[str] = []
-    i = 0
-    # Word-initial vowel -> mater lectionis (approximation, see README).
-    if w and w[0] in INITIAL_VOWELS:
-        out.extend(INITIAL_VOWELS[w[0]])
-        i = 1
-    while i < len(w):
-        ch = w[i]
-        if ch == "χ":
-            out.append(GAP)
-        elif ch in CONSONANTS:
-            out.extend(CONSONANTS[ch])
-        elif ch in PUNCTUATION:
-            out.extend(PUNCTUATION[ch])
-        elif ch in VOWELS or ch in DROPPED:
-            pass  # not written in Book Pahlavi
-        else:
-            # other punctuation / digits / brackets pass through unchanged
-            out.append(ch)
-        i += 1
+def _sign_id(label: str) -> str:
+    """'tooth (daleth-gimel-yodh)' -> 'TOOTH'; 'he = <mem-qoph, ...>' -> 'HE'."""
+    head = re.split(r"\s*[(=]", label, maxsplit=1)[0].strip()
+    return re.sub(r"\s+", "-", head).upper()
+
+
+def _load_tables(m: dict):
+    cons: dict[str, tuple[str, str, bool]] = {}   # letter -> (text, sign id, approx)
+    for ch, v in m["consonants"].items():
+        if not v.get("out") or not all(re.fullmatch(r"[0-9A-Fa-f]{4,6}", h) for h in v["out"]):
+            raise ValueError(f"mapping.json: bad 'out' for {ch!r}")
+        approx = "approximation" in v.get("basis", "").lower()
+        cons[ch] = (_cps(v["out"]), _sign_id(v["sign"]), approx)
+    for alias, info in m.get("aliases", {}).items():
+        if info["maps_to"] not in cons:
+            raise ValueError(f"mapping.json: alias {alias!r} -> unknown {info['maps_to']!r}")
+        cons[alias] = cons[info["maps_to"]]
+    # reverse lookup single codepoint -> sign id (for vowel maters, signs target)
+    single = {t: sid for (t, sid, _a) in cons.values() if len(t) == 1}
+    init: dict[str, tuple[str, str]] = {}
+    for ch, cps in m["vowels"]["initial"].items():
+        text = _cps(cps)
+        ids = []
+        for c in text:
+            if c not in single:
+                raise ValueError(f"mapping.json: initial vowel {ch!r} uses unmapped codepoint")
+            ids.append(single[c])
+        init[ch] = (text, "+".join(ids))
+    punct = {ch: _cps(v["out"]) for ch, v in m.get("punctuation", {}).items()}
+    return cons, init, punct, set(m.get("dropped", []))
+
+
+CONSONANTS, INITIAL_VOWELS, PUNCTUATION, DROPPED = _load_tables(MAPPING)
+
+
+# --------------------------------------------------------------------------
+# Conversion core
+# --------------------------------------------------------------------------
+@dataclass
+class Diag:
+    kind: str          # unknown | gap | vowel-in-translit | heuristic
+    char: str
+    line: int = 0
+    col: int = 0
+
+    def __str__(self):
+        return f"{self.line}:{self.col}: {self.kind} {self.char!r}"
+
+
+@dataclass
+class Result:
+    text: str
+    diags: list = field(default_factory=list)
+    modes: Counter = field(default_factory=Counter)
+    approx: Counter = field(default_factory=Counter)
+
+
+class ConversionError(ValueError):
+    pass
+
+
+def _normalize(s: str, apostrophe_aleph: bool) -> str:
+    s = unicodedata.normalize("NFC", s)
+    s = "".join(FOLD.get(c, c) for c in s)
+    if apostrophe_aleph:
+        s = s.replace("'", "ʾ").replace("\u2019", "ʾ")
+    return s
+
+
+def _detect_mode(word: str, requested: str) -> str:
+    if requested != "auto":
+        return requested
+    letters = [c for c in word if c.isalpha()]
+    if len(letters) > 1 and all(c.isupper() for c in letters):
+        return "translit"            # Aramaeogram
+    return "transcription" if any(c.lower() in VOWELS for c in letters) else "translit"
+
+
+def _join_signs(parts):
+    out, prev_sign = [], False
+    for p in parts:
+        is_sign = bool(re.fullmatch(r"[A-Z][A-Z0-9\-+]*", p))
+        if is_sign and prev_sign:
+            out.append("+")
+        out.append(p)
+        prev_sign = is_sign
     return "".join(out)
 
 
-def convert_text(text: str) -> str:
-    """Convert running text, word by word (whitespace preserved)."""
-    return re.sub(r"\S+", lambda m: convert_word(m.group(0)), text)
+def _convert_word(word: str, target: str, mode: str, apostrophe_aleph: bool):
+    """Return (text, diags, mode_used, approx_counter). Diags have no position yet."""
+    used = _detect_mode(_normalize(word, apostrophe_aleph), mode)
+    w = _normalize(word, apostrophe_aleph).lower()
+    # Attested historical spellings (see WORD_SPELLINGS): replace the letter
+    # core, keeping any leading/trailing punctuation.
+    pre, core, post = "", w, ""
+    while core and not core[0].isalpha():
+        pre += core[0]
+        core = core[1:]
+    while core and not core[-1].isalpha():
+        post = core[-1] + post
+        core = core[:-1]
+    if core in WORD_SPELLINGS:
+        w = pre + WORD_SPELLINGS[core] + post
+    parts: list[str] = []
+    diags: list[Diag] = []
+    approx: Counter = Counter()
+    seen_letter = False
+
+    for ch in w:
+        initial = not seen_letter        # leading brackets/punctuation don't count
+        if ch.isalpha():
+            seen_letter = True
+        if ch == "χ":
+            if target == "signs":
+                parts.append("LIGATURE-X2")
+            else:
+                parts.append(GAP)
+                diags.append(Diag("gap", ch))
+        elif ch in CONSONANTS:
+            text, sid, is_approx = CONSONANTS[ch]
+            parts.append(sid if target == "signs" else text)
+            if is_approx:
+                approx[ch] += 1
+        elif ch in PUNCTUATION:
+            parts.append(DIVIDER_ID if target == "signs" else PUNCTUATION[ch])
+        elif ch in VOWELS:
+            if used == "translit":
+                diags.append(Diag("vowel-in-translit", ch))
+                parts.append(GAP)
+            elif initial and ch in INITIAL_VOWELS:
+                text, ids = INITIAL_VOWELS[ch]
+                parts.append(ids if target == "signs" else text)
+            # medial/final vowels are not written -> dropped silently
+        elif ch in DROPPED:
+            pass
+        elif ch.isalpha():
+            diags.append(Diag("unknown", ch))
+            parts.append(GAP)
+        else:
+            parts.append(ch)             # digits, brackets, hyphen
+    out = _join_signs(parts) if target == "signs" else "".join(parts)
+    if used == "transcription" and any(c.isalpha() for c in w):
+        diags.append(Diag("heuristic", word))
+    return out, diags, used, approx
+
+
+def convert_word(word: str, target: str = "mehraban", mode: str = "auto",
+                 apostrophe_aleph: bool = False) -> str:
+    """Convert one word. Backward-compatible: returns just the string."""
+    return _convert_word(word, target, mode, apostrophe_aleph)[0]
+
+
+def convert_text_ex(text: str, target: str = "mehraban", mode: str = "auto",
+                    apostrophe_aleph: bool = False, strict: bool = False) -> Result:
+    """Convert running text; returns text plus diagnostics with line:col."""
+    res = Result(text="")
+    out_lines = []
+    for ln, line in enumerate(text.splitlines(keepends=True), 1):
+        def repl(m, ln=ln):
+            o, diags, used, approx = _convert_word(m.group(0), target, mode, apostrophe_aleph)
+            res.modes[used] += 1
+            res.approx.update(approx)
+            for d in diags:
+                d.line, d.col = ln, m.start() + 1
+                res.diags.append(d)
+            return o
+        out_lines.append(re.sub(r"\S+", repl, line))
+    res.text = "".join(out_lines)
+    if strict:
+        bad = [d for d in res.diags if d.kind in ("unknown", "gap", "vowel-in-translit")]
+        if bad:
+            raise ConversionError("; ".join(str(d) for d in bad[:10])
+                                  + (f" (+{len(bad) - 10} more)" if len(bad) > 10 else ""))
+    return res
+
+
+def convert_text(text: str, **kw) -> str:
+    """Convert running text (whitespace preserved). Backward-compatible."""
+    return convert_text_ex(text, **kw).text
+
+
+# --------------------------------------------------------------------------
+# Output formats / CLI
+# --------------------------------------------------------------------------
+def render_html(src: str, font_url: str, converted_lines) -> str:
+    rows = []
+    for original, conv in zip(src.splitlines(), converted_lines):
+        if not original.strip():
+            continue
+        rows.append(f'<p dir="rtl" lang="pal" title="{html.escape(original)}">{html.escape(conv)}</p>')
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Book Pahlavi display</title>
+<style>
+@font-face {{ font-family: "Mehraban Book Pahlavi"; src: url("{html.escape(font_url)}") format("woff2"); }}
+body {{ font: 18px/1.5 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }}
+p {{ font-family: "Mehraban Book Pahlavi", serif; font-size: 2.2rem; line-height: 1.8; margin: .4rem 0; }}
+@media (prefers-color-scheme: dark) {{ body {{ background: #1b1b1b; color: #eee; }} }}
+</style></head><body>
+{chr(10).join(rows)}
+</body></html>
+"""
+
+
+def _report(res: Result, stream):
+    print("--- conversion report ---", file=stream)
+    print("words by input mode:", dict(res.modes), file=stream)
+    if res.approx:
+        print("approximated letters (lossy, see mapping.json):", dict(res.approx), file=stream)
+    for kind in ("unknown", "gap", "vowel-in-translit"):
+        items = [d for d in res.diags if d.kind == kind]
+        if items:
+            print(f"{kind}: {len(items)}", file=stream)
+            for d in items[:20]:
+                print("  ", d, file=stream)
+    n_h = sum(1 for d in res.diags if d.kind == "heuristic")
+    if n_h:
+        print(f"heuristic (transcription) words: {n_h} - spelling NOT verified against manuscripts",
+              file=stream)
 
 
 def main(argv: list[str]) -> int:
-    if "--test" in argv:
-        import test_converter  # noqa: F401  (runs its checks on import)
-        return 0
-    if len(argv) < 2:
-        print(__doc__, file=sys.stderr)
-        print("usage: translit_to_book_pahlavi.py INPUT.txt", file=sys.stderr)
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("input", nargs="?", help="UTF-8 text file ('-' for stdin)")
+    ap.add_argument("--target", choices=["mehraban", "signs"], default="mehraban")
+    ap.add_argument("--format", choices=["txt", "jsonl", "html"], default="txt")
+    ap.add_argument("--mode", choices=["auto", "translit", "transcription"], default="auto")
+    ap.add_argument("--strict", action="store_true", help="exit 1 on unknown letters / gaps")
+    ap.add_argument("--report", action="store_true", help="print a conversion report to stderr")
+    ap.add_argument("--apostrophe-aleph", action="store_true",
+                    help="treat ASCII ' and ’ as aleph (ASCII-style transliteration)")
+    ap.add_argument("--font-url", default="font/MehrabanBookPahlaviWeb-Rg.woff2",
+                    help="font URL used by --format html")
+    ap.add_argument("--test", action="store_true", help="run the test-suite")
+    a = ap.parse_args(argv[1:])
+
+    if a.test:
+        import test_converter
+        return test_converter.main()
+    if not a.input:
+        ap.print_usage(sys.stderr)
         return 2
-    text = Path(argv[1]).read_text(encoding="utf-8")
-    sys.stdout.write(convert_text(text))
+
+    for s in (sys.stdout, sys.stderr):
+        if hasattr(s, "reconfigure"):
+            s.reconfigure(encoding="utf-8")      # Windows consoles default to cp125x
+    raw = sys.stdin.buffer.read() if a.input == "-" else Path(a.input).read_bytes()
+    text = raw.decode("utf-8-sig")               # tolerate a BOM
+
+    kw = dict(mode=a.mode, apostrophe_aleph=a.apostrophe_aleph)
+    try:
+        res = convert_text_ex(text, target=a.target, strict=a.strict, **kw)
+    except ConversionError as e:
+        print(f"error: {e}", file=sys.stderr)
+        return 1
+
+    if a.format == "txt":
+        sys.stdout.write(res.text)
+    elif a.format == "html":
+        sys.stdout.write(render_html(text, a.font_url, res.text.splitlines()))
+    else:  # jsonl: aligned pairs for datasets (both targets always included)
+        both_m = convert_text_ex(text, target="mehraban", **kw).text.splitlines()
+        both_s = convert_text_ex(text, target="signs", **kw).text.splitlines()
+        for i, (src, m, s) in enumerate(zip(text.splitlines(), both_m, both_s), 1):
+            if src.strip():
+                print(json.dumps({"line": i, "translit": src, "mehraban": m, "signs": s},
+                                 ensure_ascii=False))
+    if a.report:
+        _report(res, sys.stderr)
     return 0
 
 

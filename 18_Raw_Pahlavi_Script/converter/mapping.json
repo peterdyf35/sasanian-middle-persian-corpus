@@ -1,8 +1,8 @@
 {
   "_comment": "MacKenzie transliteration -> Mehraban Book Pahlavi (Arabic codepoints). Display-only output; the transliteration is always the primary data. Each entry lists the Mehraban codepoint(s) and the scholarly basis. Reverse direction (script -> transliteration) is NOT solved by this table: d/g/y and w/r/n share one sign, so the script cannot be unambiguously read back.",
   "consonants": {
-    "ʾ": {"out": ["0626"], "sign": "aleph-heth", "basis": "Pandey §6.1 shape (two teeth); Mehraban alef; BIL alef"},
-    "ḥ": {"out": ["0626"], "sign": "aleph-heth", "basis": "MacKenzie: ḥ merges with ʾ in Book Pahlavi (Wiktionary table)"},
+    "ʾ": {"out": ["0627"], "sign": "aleph-heth", "basis": "Pandey §6.1 shape (two teeth); Mehraban alef = U+0627 (U+0626 is NOT in the font cmap); BIL alef"},
+    "ḥ": {"out": ["0627"], "sign": "aleph-heth", "basis": "MacKenzie: ḥ merges with ʾ in Book Pahlavi (Wiktionary table)"},
     "b": {"out": ["0628"], "sign": "beth", "basis": "Pandey 10BB6; BIL beth=beh; MPCD beth image"},
     "d": {"out": ["0639"], "sign": "tooth (daleth-gimel-yodh)", "basis": "Pandey 10BB0 TOOTH; MPCD gimel image = diagonal hook; BIL tooth=ain"},
     "g": {"out": ["0639"], "sign": "tooth (daleth-gimel-yodh)", "basis": "MacKenzie: d=g=y share one sign (Wiktionary table)"},
@@ -33,7 +33,7 @@
   },
   "vowels": {
     "_note": "Vowels are not written in Book Pahlavi except as matres lectionis. Word-initial long vowels take a mater (approximation, flagged in the README); all other vowels are dropped. This is the weakest part of the converter.",
-    "initial": {"a": ["0626"], "ā": ["0626"], "e": ["0639"], "ē": ["0639"], "i": ["0639"], "ī": ["0639"], "o": ["0626", "0631"], "ō": ["0626", "0631"], "u": ["0631"], "ū": ["0631"]},
+    "initial": {"a": ["0627"], "ā": ["0627"], "e": ["0639"], "ē": ["0639"], "i": ["0639"], "ī": ["0639"], "o": ["0627", "0631"], "ō": ["0627", "0631"], "u": ["0631"], "ū": ["0631"]},
     "medial_and_final": []
   },
   "punctuation": {
