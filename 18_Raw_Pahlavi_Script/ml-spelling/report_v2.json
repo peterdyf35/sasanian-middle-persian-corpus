@@ -1,0 +1,31 @@
+{
+ "raw_entries": 903,
+ "counts": {
+  "generated": 980,
+  "editorial_marks": 14,
+  "test_forced": 4,
+  "leak_same_trc": 2,
+  "leak_sibling_entry": 16,
+  "dup_pair": 6,
+  "paren_pairs_in_pool": 58
+ },
+ "pairs": {
+  "train": 790,
+  "dev": 80,
+  "test": 90,
+  "total": 960
+ },
+ "test_set": "v1 verbatim (seed 42); 4 misaligned pairs force-added",
+ "dev": {
+  "size": 80,
+  "seed": 7,
+  "carve": "by trc-group from train pool"
+ },
+ "baselines_test": {
+  "lexicon": {
+   "in_lexicon": 1,
+   "correct": 1
+  },
+  "heuristic_auto_sign_exact": 17
+ }
+}

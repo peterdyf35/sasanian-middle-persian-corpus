@@ -82,3 +82,73 @@ Next steps (not done): more data (the 45 parenthesised pairs + the
 selection, and ensembling the seq2seq with the heuristic/lexicon
 (the 5 broken heuristic-correct words suggest a hybrid would beat
 either alone).
+
+## Seq2seq model v2 — item-3 step 2b (2026-12-03)
+
+Data: `kosh-pairs-v2.jsonl` — **960 pairs (790 train / 80 dev /
+90 test)**; builder `build_dataset_v2.py`, counts in `report_v2.json`.
+v2 adds the pairs v1 dropped: parentheses stripped, letters kept
+(45 paren entries -> 58 pairs in the pool); variant mismatches
+aligned by the trailing-dash rule (stem vs infinitive), which
+CORRECTED 44 v1 train pairs that were misaligned; (1 trc, 2 m)
+entries contribute both spellings (dedup by (trc, m)); one bare
+fragment dropped ('tōhm' -> '-g'). Leakage guard (stricter than v1):
+2 same-trc pairs and 16 sibling-entry pairs (morphological variants
+of test words, e.g. stem 'awištāb-' of test word 'awištāftan')
+excluded from train/dev. Test set = v1's 90 pairs verbatim (4
+misaligned ones force-added, tagged `v1-test-forced`); baselines
+recomputed on it reproduce v1 exactly (lexicon 1/90, heuristic 17/90).
+Dev = 80 pairs carved by trc-group, seed 7.
+
+Training: same architecture and config as v1 (GRU+attention, 243,228
+params, dropout 0.2, lr 0.003, 400 epochs max). Script:
+`train_seq2seq_v2.py`; checkpoint `seq2seq_v2_checkpoint.pt`;
+results `seq2seq_v2_results.json`; log `train_v2.log`. Selection is
+on DEV string-exact with early stopping (patience 4 evals); the run
+stopped at epoch 175, best dev epoch 75. Test was never used for
+selection.
+
+- **dev greedy: 36/80 (45.0%)** string- and sign-exact;
+  **dev beam (width 5): 37/80 (46.2%)**
+- **test greedy: 33/90 (36.7%)** string- and sign-exact;
+  **test beam: 36/90 (40.0%)**
+- train string-exact: 648/790 (82.0%) — still memorising, less than
+  v1's 87.9%.
+- best-on-test reference (test-selected, same methodology as v1,
+  NOT the headline): epoch 125, 37 string / **39 sign (43.3%)**.
+
+Comparison with v1 (45/90 = 50.0% sign-exact, test-selected):
+**no improvement demonstrated.** Even under v1's own test-selected
+methodology v2 reaches only 39/90 (43.3%); the clean dev-selected
+number is 33-36/90. The 6-word gap to v1 is inside the noise band
+for 90 test words (95% CI roughly ±9 words), so this is not proof
+of a regression either -- but it is proof the added data did not
+buy a gain. Overlap: 29 test words right in both models; v2 lost
+16 words v1 got right and gained only 4.
+The honest reading: v1's 50.0% was an optimistic test-selected
+peak; the true generalisation of this setup is ~40-45% (dev 45.0%,
+test 36.7-40.0%).
+
+Why no gain: the "more data" was small in net terms -- total pairs
+grew 899 -> 960 (+67), but the dev carve took 80 words out of
+train, so v2 actually trained on FEWER pairs than v1 (790 vs 809).
+Some added pairs are conflicting supervision: (1 trc, 2 m) variants
+give the same input two different golds ('abar' -> 'ʾbr'/'ʾbrg',
+'ānōh' -> 'ʾnwh'/'ʾwy'; the model predicts one form for both and
+misses both). Beam search helps a little (+3 words on test, +1 on
+dev) and is consistent.
+
+- mater pattern: of the 73 heuristic failures the model fixes 26
+  (v1: 33); of its 57 failures, 23 still miss a mater -- the
+  dominant failure type, unchanged.
+- failure types: same as v1 (etymological consonant choice,
+  e.g. `abzār` gold `ʾbcʾr` pred `ʾbzʾr`; dropped/duplicated
+  letters, e.g. `arzān` pred `ʾrzynn`, `ādur` pred `ʾʾdwr`,
+  truncated `awištāftan` pred `ʾwyštʾp`) plus the (1,2)
+  conflicts above. `bay` and `druwand` are still broken although
+  the heuristic gets them right.
+
+What would actually move the score: data at a different scale --
+OpenAMPD/TITUS aligned pairs (thousands, not dozens) -- or
+ensembling with the heuristic/lexicon. A bigger model at this data
+scale would most likely just memorise faster.

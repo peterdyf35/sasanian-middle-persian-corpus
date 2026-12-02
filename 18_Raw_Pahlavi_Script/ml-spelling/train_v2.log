@@ -1,0 +1,82 @@
+/home/hatch/workspace/venvs/mp-lm/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+train=790 dev=80 test=90 in_vocab=48 out_vocab=28
+params=243228
+epoch 1/400 loss=2.4849 (3s)
+epoch 25/400 loss=0.1302 (75s)
+  eval ep25: dev string 33/80 (41.2%) sign 33/80 | test(ref) string 35/90 sign 35/90
+epoch 50/400 loss=0.0328 (149s)
+  eval ep50: dev string 32/80 (40.0%) sign 32/80 | test(ref) string 34/90 sign 35/90
+epoch 75/400 loss=0.0386 (223s)
+  eval ep75: dev string 36/80 (45.0%) sign 36/80 | test(ref) string 33/90 sign 33/90
+epoch 100/400 loss=0.0463 (299s)
+  eval ep100: dev string 34/80 (42.5%) sign 35/80 | test(ref) string 35/90 sign 36/90
+epoch 125/400 loss=0.0118 (376s)
+  eval ep125: dev string 34/80 (42.5%) sign 34/80 | test(ref) string 37/90 sign 39/90
+epoch 150/400 loss=0.0102 (451s)
+  eval ep150: dev string 33/80 (41.2%) sign 33/80 | test(ref) string 35/90 sign 36/90
+epoch 175/400 loss=0.1170 (547s)
+  eval ep175: dev string 28/80 (35.0%) sign 29/80 | test(ref) string 25/90 sign 26/90
+early stop at epoch 175 (no dev improvement for 4 evals)
+training done in 549s (stopped at epoch 175); best dev epoch 75: dev string 36/80, sign 36/80; test at that epoch: string 33/90, sign 33/90
+saved /home/hatch/workspace/Sasanian_Middle_Persian_Corpus/18_Raw_Pahlavi_Script/ml-spelling/seq2seq_v2_checkpoint.pt and /home/hatch/workspace/Sasanian_Middle_Persian_Corpus/18_Raw_Pahlavi_Script/ml-spelling/seq2seq_v2_results.json
+{
+ "dev": {
+  "greedy": {
+   "string_exact": {
+    "correct": 36,
+    "total": 80,
+    "accuracy": 0.45
+   },
+   "sign_exact": {
+    "correct": 36,
+    "total": 80,
+    "accuracy": 0.45
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 37,
+    "total": 80,
+    "accuracy": 0.4625
+   },
+   "sign_exact": {
+    "correct": 37,
+    "total": 80,
+    "accuracy": 0.4625
+   }
+  }
+ },
+ "test": {
+  "greedy": {
+   "string_exact": {
+    "correct": 33,
+    "total": 90,
+    "accuracy": 0.3667
+   },
+   "sign_exact": {
+    "correct": 33,
+    "total": 90,
+    "accuracy": 0.3667
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 36,
+    "total": 90,
+    "accuracy": 0.4
+   },
+   "sign_exact": {
+    "correct": 36,
+    "total": 90,
+    "accuracy": 0.4
+   }
+  }
+ },
+ "mater_pattern": {
+  "heuristic_failures": 73,
+  "of_those_model_fixed_sign_exact": 26,
+  "model_failures_still_missing_a_mater": 23,
+  "model_failures_total": 57
+ }
+}
