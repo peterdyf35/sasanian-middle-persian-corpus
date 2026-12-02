@@ -1,4 +1,4 @@
-# Transliteration → Book Pahlavi converter (display-only), v2
+# Transliteration → Book Pahlavi converter (display-only), v3
 
 Table-driven converter from Latin transliteration of Middle Persian to
 (a) Mehraban Book Pahlavi text (Arabic codepoints) or (b) abstract sign names.
@@ -32,6 +32,31 @@ See `REVIEW.md` (Persian) for the list of bugs found in v1 and what was fixed.
 `--target signs` is the migration path for when Unicode encodes Book Pahlavi
 (the Mehraban README says its Arabic-codepoint encoding will change then): keep
 sign names in your data, regenerate font text later.
+
+## Attached (joined) words — v3
+
+Book Pahlavi is cursive and some units are written **together with no space**
+(prefixes, clitics, compounds). Letters then take initial/medial/final forms
+across the boundary, so the attached unit looks different from the same two
+words written apart. Mark such units in the input with a **hyphen between
+letters**:
+
+    a-dātihā    ud-ī    kt-bt
+
+- Each part is converted on its own (lexicon + word-initial mater rules apply
+  per part) and the parts are concatenated with **no separator** — no space and
+  no `-` glyph — so the font joins them. `test_converter.py` verifies in the real
+  font (HarfBuzz) that the attached text shapes differently from the spaced text.
+- Only a hyphen **between two letters** is a join mark. Leading/trailing hyphens
+  (`-ī`, `dād-`), `--` and hyphens next to digits/brackets pass through unchanged.
+- `--no-join` restores the old behaviour (literal `-`). In `--target signs` the
+  boundary is written `~` (`KAPH+TAW~BETH+TAW`).
+- **Which words are attached is NOT decided by the converter.** It only follows
+  your marks. An automatic list (ud, ī, ō, pad, …) would need a cited source per
+  entry, like `lexicon.json`; nothing is guessed.
+- Letters that join only to the right (aleph, waw/reh) end the join, so the
+  next unit starts a fresh initial form even without a space — this is the font's
+  normal Arabic-style joining, not something the converter controls.
 
 ## Lexicon (attested spellings)
 

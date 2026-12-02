@@ -169,8 +169,9 @@ def _join_signs(parts):
     return "".join(out)
 
 
-def _convert_word(word: str, target: str, mode: str, apostrophe_aleph: bool):
-    """Return (text, diags, mode_used, approx_counter, lexicon_word_or_None).
+def _convert_part(word: str, target: str, mode: str, apostrophe_aleph: bool):
+    """Convert ONE unit (no attachment marks inside).
+    Return (text, diags, mode_used, approx_counter, lexicon_word_or_None).
     Diags have no position yet."""
     used = _detect_mode(_normalize(word, apostrophe_aleph), mode)
     w = _normalize(word, apostrophe_aleph).lower()
@@ -232,24 +233,57 @@ def _convert_word(word: str, target: str, mode: str, apostrophe_aleph: bool):
     return out, diags, used, approx, lexicon_hit
 
 
+# A hyphen BETWEEN two letters marks an attached (written-together) unit, e.g.
+# a-dātihā, ud-ī. Book Pahlavi is cursive: attached units are written with no
+# space, so the letters join and take initial/medial/final forms across the
+# boundary. A space (even a thin one) or a literal '-' glyph breaks that joining,
+# which is why such words used to look wrong. Leading/trailing hyphens and
+# hyphens next to digits/brackets are NOT join marks and pass through unchanged.
+JOIN_RE = re.compile(r"(?<=[^\W\d_])[-\u2011](?=[^\W\d_])")
+SIGN_JOIN = "~"     # attached-unit boundary in the 'signs' target
+
+
+def _convert_word(word: str, target: str, mode: str, apostrophe_aleph: bool,
+                  join: bool = True):
+    """Convert one whitespace-delimited token. Returns
+    (text, diags, [modes per part], approx_counter, [lexicon words]).
+    Each attached part is converted on its own (so the lexicon and the
+    word-initial mater rules see it as a unit) and the parts are concatenated
+    with NO separator, so the font can join them."""
+    parts = JOIN_RE.split(word) if join else [word]
+    outs, diags, modes, hits = [], [], [], []
+    approx: Counter = Counter()
+    for p in parts:
+        o, d, used, a, hit = _convert_part(p, target, mode, apostrophe_aleph)
+        outs.append(o)
+        diags += d
+        modes.append(used)
+        approx.update(a)
+        if hit:
+            hits.append(hit)
+    return (SIGN_JOIN if target == "signs" else "").join(outs), diags, modes, approx, hits
+
+
 def convert_word(word: str, target: str = "mehraban", mode: str = "auto",
-                 apostrophe_aleph: bool = False) -> str:
+                 apostrophe_aleph: bool = False, join: bool = True) -> str:
     """Convert one word. Backward-compatible: returns just the string."""
-    return _convert_word(word, target, mode, apostrophe_aleph)[0]
+    return _convert_word(word, target, mode, apostrophe_aleph, join)[0]
 
 
 def convert_text_ex(text: str, target: str = "mehraban", mode: str = "auto",
-                    apostrophe_aleph: bool = False, strict: bool = False) -> Result:
+                    apostrophe_aleph: bool = False, strict: bool = False,
+                    join: bool = True) -> Result:
     """Convert running text; returns text plus diagnostics with line:col."""
     res = Result(text="")
     out_lines = []
     for ln, line in enumerate(text.splitlines(keepends=True), 1):
         def repl(m, ln=ln):
-            o, diags, used, approx, lexicon_hit = _convert_word(m.group(0), target, mode, apostrophe_aleph)
-            res.modes[used] += 1
+            o, diags, used, approx, hits = _convert_word(m.group(0), target, mode, apostrophe_aleph, join)
+            for u in used:
+                res.modes[u] += 1
             res.approx.update(approx)
-            if lexicon_hit:
-                res.lexicon[lexicon_hit] += 1
+            for h in hits:
+                res.lexicon[h] += 1
             for d in diags:
                 d.line, d.col = ln, m.start() + 1
                 res.diags.append(d)
@@ -321,6 +355,9 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--report", action="store_true", help="print a conversion report to stderr")
     ap.add_argument("--apostrophe-aleph", action="store_true",
                     help="treat ASCII ' and ’ as aleph (ASCII-style transliteration)")
+    ap.add_argument("--no-join", action="store_true",
+                    help="do NOT treat a hyphen between letters as an attachment mark "
+                         "(old behaviour: the hyphen is emitted as a literal '-')")
     ap.add_argument("--font-url", default="font/MehrabanBookPahlaviWeb-Rg.woff2",
                     help="font URL used by --format html")
     ap.add_argument("--test", action="store_true", help="run the test-suite")
@@ -339,7 +376,7 @@ def main(argv: list[str]) -> int:
     raw = sys.stdin.buffer.read() if a.input == "-" else Path(a.input).read_bytes()
     text = raw.decode("utf-8-sig")               # tolerate a BOM
 
-    kw = dict(mode=a.mode, apostrophe_aleph=a.apostrophe_aleph)
+    kw = dict(mode=a.mode, apostrophe_aleph=a.apostrophe_aleph, join=not a.no_join)
     try:
         res = convert_text_ex(text, target=a.target, strict=a.strict, **kw)
     except ConversionError as e:

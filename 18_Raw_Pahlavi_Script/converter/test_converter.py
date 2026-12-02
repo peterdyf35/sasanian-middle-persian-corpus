@@ -107,6 +107,16 @@ def check_properties():
     _lex = _json.loads((HERE / "lexicon.json").read_text(encoding="utf-8"))
     yield all(v.get("spelling") and v.get("source") for v in _lex["entries"].values()), "every lexicon entry has a spelling and a source", ""
     yield convert_text_ex("ud dād").lexicon == {"ud": 1, "dād": 1}, "lexicon hits are counted in the report", ""
+    # attached units: a hyphen BETWEEN letters means "written together" (no space,
+    # no hyphen glyph) so the cursive font can join across the boundary
+    yield convert_word("kt-bt") == convert_word("kt") + convert_word("bt"), "hyphen between letters -> units concatenated, no separator", "attached words"
+    yield "\u002D" not in convert_word("a-dātihā") and convert_word("a-dātihā") == convert_word("a") + convert_word("dātihā"), "no literal '-' in attached output; each part converted as a unit", ""
+    yield convert_word("ud-ī") == convert_word("ud") + convert_word("ī"), "lexicon applies per attached part", ""
+    yield convert_word("kt-bt", join=False) == convert_word("kt") + "-" + convert_word("bt"), "join=False keeps the old literal hyphen", ""
+    yield convert_word("-ī").startswith("-") and convert_word("dād-").endswith("-"), "leading/trailing hyphen is not a join mark", ""
+    yield convert_word("kt-bt", target="signs") == "KAPH+TAW~BETH+TAW", "signs target marks attachment with '~'", ""
+    yield convert_text("kt-bt kt bt").count(" ") == 2, "spaces between separate words are preserved", ""
+    yield convert_text_ex("a-dātihā").modes == {"transcription": 2}, "attached parts counted individually in the report", ""
 
 
 def _find_font():
@@ -156,6 +166,22 @@ def check_font():
         hb.shape(font, buf, {})
         bad = [i.codepoint for i in buf.glyph_infos if i.codepoint == 0]
         yield not bad, f"shape {w!r} has no .notdef", "HarfBuzz + real font"
+
+    # attached words must really JOIN in the font: the shaped glyphs of an attached
+    # pair differ from the spaced pair (medial/initial forms, no space glyph)
+    names = TTFont(str(font_path)).getGlyphOrder()
+
+    def shaped(s):
+        buf = hb.Buffer()
+        buf.add_str(s)
+        buf.guess_segment_properties()
+        hb.shape(font, buf, {})
+        return [names[i.codepoint] for i in buf.glyph_infos]
+
+    for joined, spaced in (("kt-bt", "kt bt"), ("a-dātihā", "a dātihā"), ("pad-ēw", "pad ēw")):
+        g_j, g_s = shaped(convert_text(joined)), shaped(convert_text(spaced))
+        yield g_j != g_s and "u0020" not in g_j and "u002D" not in g_j and ".notdef" not in g_j, \
+            f"attached {joined!r} shapes differently from spaced, no space/hyphen glyph", "joining verified in the real font"
 
 
 def main():
