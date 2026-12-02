@@ -36,6 +36,10 @@
     "initial": {"a": ["0626"], "ā": ["0626"], "e": ["0639"], "ē": ["0639"], "i": ["0639"], "ī": ["0639"], "o": ["0626", "0631"], "ō": ["0626", "0631"], "u": ["0631"], "ū": ["0631"]},
     "medial_and_final": []
   },
+  "punctuation": {
+    ".": {"out": ["003A"], "note": "Sentence end. The printed Book Pahlavi text (e.g. Madan 1911) marks phrase/sentence ends with a two-dot divider, not a single baseline dot. Mehraban's U+003A colon renders as two vertically stacked dots, matching that mark (verified by rendering). TITUS's '.' is an editorial sentence-end mark; for display it is rendered as the divider."},
+    ",": {"out": ["003A"], "note": "Editorial comma (clause boundary) — rendered as the same two-dot divider, because in the printed text every divider is the same two-dot mark; the transliteration's '.' and ',' are both modern editorial marks."}
+  },
   "dropped": ["ˈ"],
   "gaps": {
     "χ": "Ligature x2 (Pandey 10BD2). Mehraban has the glyph but assigns it no codepoint in the production font, so it cannot be typed. Left as a gap (emitted as '?').",
@@ -44,5 +48,5 @@
   "aliases": {
     "ʼ": {"maps_to": "ʾ", "note": "U+02BC modifier letter apostrophe is sometimes used for aleph; treated as ʾ (U+02BE). ASCII apostrophe (') is left as punctuation."}
   },
-  "passthrough": "Spaces and punctuation (including [ ] lacunae marks) pass through unchanged, so word breaks survive. The output is display text, not a new edition."
+  "passthrough": "Spaces and other punctuation (including [ ] lacunae marks) pass through unchanged, so word breaks survive. The output is display text, not a new edition. NOTE: the printed text has MORE two-dot dividers than the transliteration encodes (TITUS marks only editorial '.' and ','); a fully faithful rendering needs the divider positions read from the print and marked in the input."
 }

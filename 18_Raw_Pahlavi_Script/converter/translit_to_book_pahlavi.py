@@ -42,6 +42,10 @@ INITIAL_VOWELS = {
 }
 VOWELS = set("aāeēiīoōuū")
 DROPPED = set(MAPPING["dropped"])
+PUNCTUATION = {
+    ch: [chr(int(cp, 16)) for cp in v["out"]]
+    for ch, v in MAPPING.get("punctuation", {}).items()
+}
 GAP = "?"  # χ and anything else with no codepoint
 
 # Digraphs that must be matched before single letters (longest first).
@@ -64,10 +68,12 @@ def convert_word(word: str) -> str:
             out.append(GAP)
         elif ch in CONSONANTS:
             out.extend(CONSONANTS[ch])
+        elif ch in PUNCTUATION:
+            out.extend(PUNCTUATION[ch])
         elif ch in VOWELS or ch in DROPPED:
             pass  # not written in Book Pahlavi
         else:
-            # punctuation / digits / brackets pass through unchanged
+            # other punctuation / digits / brackets pass through unchanged
             out.append(ch)
         i += 1
     return "".join(out)

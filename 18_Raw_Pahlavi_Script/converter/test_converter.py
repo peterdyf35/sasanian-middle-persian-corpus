@@ -38,6 +38,9 @@ CASES = [
     ("ṣ", ["0686"], "ṣ merges with c"),
     ("ṭ", ["062A"], "ṭ has no own sign; rendered as t (approximation)"),
     ("χ", ["003F"], "χ — GAP: no codepoint in the production font (emitted as '?')"),
+    ("dād.", ["0639", "0639", "003A"], "dād + sentence end — '.' renders as the two-dot divider (Mehraban colon), not a tiny Latin dot"),
+    ("ohrmazd,", ["0626", "0631", "0645", "0631", "0631", "0645", "0636", "0639", "003A"],
+     "ohrmazd + editorial comma — ',' renders as the same two-dot divider"),
 ]
 
 

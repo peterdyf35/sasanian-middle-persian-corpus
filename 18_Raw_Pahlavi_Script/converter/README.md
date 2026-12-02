@@ -3,7 +3,26 @@
 Converts MacKenzie-transliterated Middle Persian text into Mehraban Book
 Pahlavi encoding (Arabic codepoints), for display in the Mehraban font.
 Small and table-driven: the whole mapping is `mapping.json`, the converter
-is one short script, and `test_converter.py` checks 24 cases.
+is one short script, and `test_converter.py` checks 26 cases.
+
+## Punctuation — the two-dot divider (fixed 2026-12-02)
+
+The printed text (e.g. Madan 1911) ends phrases and sentences with a
+**two-dot divider**, not a single baseline dot. The first version of this
+converter passed TITUS's `.` and `,` through unchanged, so Mehraban
+rendered them as tiny Latin marks that looked absent at reading size.
+Now `mapping.json` has a `punctuation` table: both `.` and `,` render as
+**U+003A**, whose Mehraban glyph is two vertically stacked dots —
+visually the same mark as the printed divider (verified by rendering).
+
+**Honest limit:** the printed text has MORE dividers than the
+transliteration encodes — the three real lines of Dēnkard VI carry about
+4–5 two-dot marks, while TITUS gives this sentence only one `.` and one
+`,`. No converter can place dividers the transliteration does not contain.
+A fully faithful rendering needs the divider positions read from the
+print and marked in the input (e.g. a `⁚` marker that the converter maps
+to U+003A). Until then, the render has the right *shape* of punctuation
+but fewer marks than the original.
 
 ## Scope — read this first
 
@@ -60,7 +79,7 @@ trusted on its own).
 ## Usage
 
     python3 translit_to_book_pahlavi.py input.txt > display.txt
-    python3 test_converter.py          # 24/24 checks
+    python3 test_converter.py          # 26/26 checks
 
 To view `display.txt`, open it in a browser/page with the Mehraban font
 loaded (see `../mehraban-sample/sample.html` for the pattern) — plain
