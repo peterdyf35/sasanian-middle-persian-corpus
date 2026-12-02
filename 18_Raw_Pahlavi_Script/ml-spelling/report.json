@@ -1,0 +1,22 @@
+{
+ "raw_pairs": 903,
+ "dropped": {
+  "variant_mismatch": 101,
+  "editorial_marks": 14,
+  "parens": 45,
+  "dup_trc": 11
+ },
+ "clean_pairs": 899,
+ "train": 809,
+ "test": 90,
+ "lexicon": {
+  "in_lexicon": 1,
+  "correct": 1,
+  "accuracy_on_test": 0.0111
+ },
+ "heuristic_auto": {
+  "exact_sign_match": 17,
+  "accuracy_on_test": 0.1889
+ },
+ "failures_shown": 73
+}

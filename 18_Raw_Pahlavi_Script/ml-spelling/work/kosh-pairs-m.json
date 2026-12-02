@@ -1,0 +1,6323 @@
+[
+ {
+  "trc": "a-",
+  "m": "ʾ-",
+  "entry_id": "9c267fa250dad6a35d6f29f03761bb2a07a7ee73",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āb",
+  "m": "ʾb",
+  "entry_id": "51a4b4c5f0b89b8c54acd7ab12f57988ff3ae6c7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ābād",
+  "m": "ʾbʾd",
+  "entry_id": "27cb89834a07820104a5d68610d44cf408dc52d4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abāg",
+  "m": "ʾbʾg",
+  "entry_id": "8adb2e085bcb76d7b89deb3a865cb469d1df8597",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Ābān",
+  "m": "ʾbʾn",
+  "entry_id": "a925574e989334c2a9afeff4d78944fb69ad1278",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "aband",
+  "m": "ʾbnd",
+  "entry_id": "b52deec2b51f69a1c2da6fd03da1ac57a12d9118",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abar",
+  "m": "ʾbr",
+  "entry_id": "4d897cb4f34bcdb9fe03820ff6ee9fac100c2469",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abar",
+  "m": "ʾbrg",
+  "entry_id": "4bec3244cc6014774cc3d265396dfe9b72b8155f",
+  "has_paren": false,
+  "n_M_forms": 3
+ },
+ {
+  "trc": "abārīg",
+  "m": "ʾbʾryg",
+  "entry_id": "53fd64c6b2f58b1c06d222da0ff7b891d53de596",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abaxšāyīdan, abaxšāy-",
+  "m": "ʾbxšʾy-",
+  "entry_id": "34b6549aa21bcb7bfc7a14c89affc51e6ca4270e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abāxtar",
+  "m": "ʾbʾxtr",
+  "entry_id": "6a8e8050ff11db5f2ad24204c0eaf52e1568439d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abaydāg",
+  "m": "ʾbydʾg",
+  "entry_id": "533c37e6fd5e750c0eca4641583994d29dd03b0b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abāy-",
+  "m": "ʾbʾyd",
+  "entry_id": "46613f04805b6f2399838dc5c1493f47605c0a5d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abāz",
+  "m": "ʾbʾc",
+  "entry_id": "ab63d8297e495a084159a776578524c1d771b5d9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abd",
+  "m": "ʾβd",
+  "entry_id": "087e7bd3d31adf8b68ae550a0eea4e43198cdd6b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abdom",
+  "m": "ʾbdwm",
+  "entry_id": "20ef41c003cb3ecbe51050dd62bdba31c29e4b6e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abē",
+  "m": "ʾby-",
+  "entry_id": "b5c1909df6e543e859e73ca3daceff021157f37e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abē-gumān",
+  "m": "ʾbyʾwš",
+  "entry_id": "cc60b2d7154421ff3f22e8215a68531e9a31c22d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abesar",
+  "m": "ʾbysr",
+  "entry_id": "fac8c112c4a18cfc54986052cdc400276ded30bf",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abesīhīdan, abesīh-",
+  "m": "ʾbysyh-",
+  "entry_id": "d6921bed869b4b0b066d8b169e6da6afe9ee9576",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abespurdan, abespār-",
+  "m": "ʾbyspwrd, ʾbyspʾr-",
+  "entry_id": "903259c7ec73e816bab783434b15569f4dc3b2b9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abē",
+  "m": "ʾbywnʾ!",
+  "entry_id": "02afa1b0578972080c3e1ea96744aab63f49ab59",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abēzag",
+  "m": "ʾbycg",
+  "entry_id": "ad6bdf76b64a53b28ca3b272b0228439d079425f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abgandan, abgan-",
+  "m": "ʾbgnd, ʾbgn-",
+  "entry_id": "a52d102eb701aa625e9f833e0eeddedeebfc5825",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abr",
+  "m": "ʾβr",
+  "entry_id": "7f2e57e1608af4c043b2b88fb5475c01ba782c50",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abrāstan, abrāz-",
+  "m": "ʾbrʾst",
+  "entry_id": "6221ed13db4f1e0c2a6c0cfe15aacf4bfbdfc3be",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abrēšom",
+  "m": "ʾbryšwm",
+  "entry_id": "89eab896828e6e44c28733c691b50478ce74d836",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abrōxtan, abrōz-",
+  "m": "ʾbrwxt, ʾbrwc-",
+  "entry_id": "8f4a2f7879631e400f5158b284dde4886496c7c2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ābus, ābustan",
+  "m": "ʾbwws",
+  "entry_id": "80bc388e27cf794f34c277007954c983b0d1820d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abzār",
+  "m": "ʾbcʾr",
+  "entry_id": "8d78ee90d05867a5faeb7cc3f79f6ac74cd667fb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abzār",
+  "m": "ʾbzʾr",
+  "entry_id": "6c709df6a1b0a83ad914383e6ad181f3d96de4cc",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "abzūdan, abzāy-",
+  "m": "ʾbzʾy-",
+  "entry_id": "79b17d413955ea838ae6db8687cd171a82e290a6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "a-dān",
+  "m": "ʾdʾn",
+  "entry_id": "89933aa73cd4ea3c17ee492889938ab155d55f5c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "adēn",
+  "m": "ʾdyn",
+  "entry_id": "56bfb4a25c76ddec56add31c60d77e083a2e5f5c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ādūg",
+  "m": "ʾʾdwg",
+  "entry_id": "1a5d949866024606cbe138a605755b3fce9b2a5a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ādur",
+  "m": "ʾdwr",
+  "entry_id": "e7e4730f5d96412262d8ca217f36723ba6ce8ace",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āfrāh",
+  "m": "ʾʾprʾh",
+  "entry_id": "bab8d25eb1056a30977dc848923722a5a57de744",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āfrīdan, āfrīn-",
+  "m": "ʾp(w)ryd, ʾpwr-",
+  "entry_id": "0c1aa3c133efd861b144e824eccf0d2c425e6a54",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āfrīn",
+  "m": "ʾpryn",
+  "entry_id": "42bfbfc8382a4561ed79b53e7e1943e5f2ab6d16",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "afsōn",
+  "m": "ʾpswn",
+  "entry_id": "459bd81af0eefe5e667a9303d6108387dd2b7a31",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-ag",
+  "m": "-g",
+  "entry_id": "b3c5bd144e671c8889756bfc03f1f2f48c25abd5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-āg",
+  "m": "ʾg",
+  "entry_id": "1e7ee1bf3c8aa7e8f77229bb9f169b4a03621537",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āgāh",
+  "m": "ʾgʾ (h)",
+  "entry_id": "f5939b45b6488079ccfebebb0ef0299b126806fd",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "agar",
+  "m": "ʾgr",
+  "entry_id": "fbcfbd6e802422864b2bb5170be5b512f2ccffd2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "agār",
+  "m": "ʾgʾr-",
+  "entry_id": "9049ab850e04a9f20ec390e683ee173714318a93",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "agārīhistan, agārīh-",
+  "m": "ʾgʾryyh-",
+  "entry_id": "f49715f5575cbf6dc6041565d7a8410f1351a482",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āgenēn",
+  "m": "(ʾ)ʾg(y)nyn",
+  "entry_id": "20460e783045092588c1ef8de999fad4787438a9",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "a-gumēg",
+  "m": "ʾgwmyg",
+  "entry_id": "24cbf8e39f0a7e7263913b5088ac8be6b99dbb55",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āgustan",
+  "m": "ʾʾgwst",
+  "entry_id": "8111efa49a9692ad5dd0a0480a604e9a7ca88487",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āhan",
+  "m": "ʾʾhwn",
+  "entry_id": "18fc0b16985b696d99f894bd5538e8b2b81a2fc4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ahanūz",
+  "m": "ʾhnwn-c",
+  "entry_id": "5530985fa6224ecc8cd72ccf6e7286c0855e8df4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āhīd",
+  "m": "(ʾ)ʾhyd",
+  "entry_id": "9df22e4fc6923c6c952efd2de2a7b06f9a02cccd",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āhixtan, āhanǰ-",
+  "m": "ʾhxtn, (ʾhynz-)",
+  "entry_id": "babef2093bb6559c082118ae6623e0a735ecab4c",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ahlaw",
+  "m": "ʾhlw",
+  "entry_id": "08ad18f04d086677fd9b67206b158e7992ac3d0e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ahlomōγ",
+  "m": "ʾhlmwg",
+  "entry_id": "f121398c6ce1cf9fc280620efbe63d60b13702a8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āhōg",
+  "m": "ʾʾhwg",
+  "entry_id": "1054af58abb1844cbb6ea99cbc96d6721db8d610",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ahrāftan, ahrām-",
+  "m": "ʾhrʾptn, ʾhrʾm-",
+  "entry_id": "0d04956c0079a911ae2af9016cd0c0531ee2474a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Ahreman",
+  "m": "ʾhrmyn",
+  "entry_id": "864e3f167f90feee4e09db0be47cf0c70554c7fb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āhūg",
+  "m": "(ʾ)ʾhwg",
+  "entry_id": "fb2cfb32fe0f0759aff1281b0555c7ca1ff03ac3",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ahy",
+  "m": "ʾhy",
+  "entry_id": "5eda72254a71926c46e2e847ac3fb9f69a398759",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "aǰgahān",
+  "m": "ʾjgʾhʾn",
+  "entry_id": "3f3b0b330da93a349a8f894c2ef651aa5c93846b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "a-kanārag",
+  "m": "ʾqnʾrg",
+  "entry_id": "448a361edd59877ba49a7d75a7ded50dce5cccf2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Akōman",
+  "m": "ʾqwmn",
+  "entry_id": "b96187bcad4b0640f04243c711670995391f727b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Aleksandar",
+  "m": "ʾlxsyndr",
+  "entry_id": "36dba65355d5ddb88756e5a86077334bd1401ccf",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āluh",
+  "m": "ʾʾlwf",
+  "entry_id": "ef9b2a4b7c4c1ffab6c143554cf1901a30eb0756",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "amā",
+  "m": "ʾmʾh",
+  "entry_id": "f7cc78c29c67f20083953c4d1e6acc897e2ec45c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āmadan, āy-",
+  "m": "ʾmdn, ʾʾy-",
+  "entry_id": "483514fbabfae3c58f3bf8879c5bef04f7c1a53d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "amahraspand",
+  "m": "(ʾ)mhrʾspnd",
+  "entry_id": "897b04e502ef19677b3cf992d8d852fc796acb5a",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āmēxtan, āmēz-",
+  "m": "ʾmyxtn, ʾmyz-",
+  "entry_id": "49034fdaf5801e83c944e90e57bacfe25dc8d959",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āmurzīdan, āmurz-",
+  "m": "ʾmwrz-yd",
+  "entry_id": "bb180903be60bc4411795acd6fb03627bc61b284",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "an-",
+  "m": "ʾn-",
+  "entry_id": "98fae32b76504d6aa511fb7c14826d8df60e223f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ān",
+  "m": "hʾn",
+  "entry_id": "4cdd1efd4cd2ad48e400cf5c6d48965422ce271a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-ān",
+  "m": "-ʾn",
+  "entry_id": "748a90da9430e0ebdf73d99b12d3540828ce1a43",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ānāftan, ānāb-",
+  "m": "ʾnʾpt, (ʾnʾm-)",
+  "entry_id": "352708e252d84480e776111a498cfa8a2f976cdd",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "anāg",
+  "m": "ʾnʾg",
+  "entry_id": "8abfcc17ab445051da88dc6ea23ae0171b3278e2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "anagr",
+  "m": "ʾnyrʾn",
+  "entry_id": "43174a869a52e04db86e36c5a129148c3676ca3c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "an-āmurzid",
+  "m": "ʾnʾmwrzʾyd",
+  "entry_id": "0c1eff17b4c603fc0117e73a0c2e59f4219963c3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "andar",
+  "m": "ʾndr",
+  "entry_id": "9aa40a1c574ef8a6ba020ce496d3d1ff6e859d58",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "andarōn",
+  "m": "ʾndrwn",
+  "entry_id": "24fd2ec1fdbc6bb99282bcabf7fc553fe66640e4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "andōh",
+  "m": "ʾndwx-",
+  "entry_id": "8da8806eb11ede88390c53c24031819d1eff3728",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "anōdag",
+  "m": "ʾnwdg",
+  "entry_id": "465ecdfb0671e277522e40df6cb4211ae1baa430",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ānōh",
+  "m": "ʾnwh,ʾwy",
+  "entry_id": "b0678e413ec2caef134a754115be4d32e006862a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "anōšag",
+  "m": "ʾnwšg",
+  "entry_id": "62ca078cce2b70dd3ab714fd112a26445510ff10",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "any",
+  "m": "ʾn(y)",
+  "entry_id": "2b7eb8f095389582eddd8e6f23e28ddfebabaa77",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "appar",
+  "m": "ʾpr",
+  "entry_id": "21fbd85127a89be8a557963bebcd6846224a0187",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "appurdan, appar-",
+  "m": "ʾpwrd, ʾp(w)r-",
+  "entry_id": "6b33c1604eef1afaf011f98e80827cbd9bb5d4c3",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Ard",
+  "m": "ʾyrd",
+  "entry_id": "3d6d844b3df9f868488436a41d76a1d018d91967",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ardāyīh",
+  "m": "ʾrdʾyyh",
+  "entry_id": "f728d90c1273c2ddc0df5f65cc3c6ffdf3136d66",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ardīg",
+  "m": "ʾrdyg",
+  "entry_id": "471e81b915f72f93196b22b3943ddfe97fbe70a6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ardīkkar",
+  "m": "ʾrdyqr",
+  "entry_id": "d2697e9225e895ce590cbb662650494cf413c7a7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Ardwahišt",
+  "m": "ʾrdywhyšt",
+  "entry_id": "e6f8da6c4d7bb2255034a60b4328b5a584dda126",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "arešk",
+  "m": "(ʾ)ryšk",
+  "entry_id": "d582b58370f4cf7b73f4c185d8e3a2eb6968fbf8",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ārešn",
+  "m": "ʾʾryšn-",
+  "entry_id": "4d02d83bb74502be1e0a667ff6b4f677bf24d56a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ars",
+  "m": "ʾrs",
+  "entry_id": "88e32cd77b5f6b64399cd67345a3f3211210aba3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "arwēs",
+  "m": "ʾrwys",
+  "entry_id": "608066a4f6c07397a7cbd0b8740179373a71197f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "arzān",
+  "m": "ʾrzʾn",
+  "entry_id": "694337a1a6c5393f287a3948f2e3c437ab681853",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "arzīz",
+  "m": "ʾrzyz",
+  "entry_id": "02dec271616fd3c0aeef3a81d44478c09c4375cf",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ārzōg",
+  "m": "ʾwrzwg",
+  "entry_id": "e2b5ef3bd460b52c3e8405336b2136fdac143ce7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "a-sāg",
+  "m": "ʾsʾ g",
+  "entry_id": "36ac45331a8c513ce857e1e6cb8a92c78bf14cc3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ast",
+  "m": "ʾst",
+  "entry_id": "51b6f2e194f4c7397273882a64d2d923b17bc785",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ast",
+  "m": "ʾst(g)",
+  "entry_id": "f541b46b1232d5c95da041aa9bac5ad42a548649",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āstār",
+  "m": "ʾstʾr",
+  "entry_id": "90c96d1daeccf8ac01891ad360fc043159040deb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āstawān",
+  "m": "ʾʾstwʾn",
+  "entry_id": "db2a8208ffaf48a098785d3a834cfa0aac1a0f96",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "astōdān",
+  "m": "ʾstwdʾn",
+  "entry_id": "72eef4dace5726e92b673265852d07937a2545ea",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "aškamb",
+  "m": "škmb",
+  "entry_id": "2e1eea6a4d563afdf6f16d76b27cf098f22ca72e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āškārag",
+  "m": "ʾšqʾrg",
+  "entry_id": "26bb696c45afc0a8749fdaf13b24e2217ce25116",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ašmā",
+  "m": "ʾšmʾ(h)",
+  "entry_id": "8b26b55209c51319070fd64375b2bf23a11d944e",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āšnāg",
+  "m": "ʾʾšnʾg",
+  "entry_id": "7bec8bf9327802c29c7460ae78fce04bc37a77b4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ašnawāg",
+  "m": "ʾšnwʾg",
+  "entry_id": "0b660df1711c26517349c59ed42fdbe9da8fb531",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ašnūdan, ašnaw-",
+  "m": "šnwdn, ʾšnw-",
+  "entry_id": "d0cf9f9df6196e14130a45f184e2b5d15b851178",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Aštād",
+  "m": "ʾštʾd",
+  "entry_id": "0c4e8ba4598c69d1c78a586d4c49b7ad1c3d9aad",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āštīh",
+  "m": "ʾʾšt",
+  "entry_id": "9f401b1adddc972369d4062cbdc6c247282d229c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āwām",
+  "m": "ʾwʾm",
+  "entry_id": "cb32ac8fe0147e3022f1d98667a7c39e39d10771",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-āwand",
+  "m": "-ʾw(y)nd",
+  "entry_id": "b0daa0d002a45675de83e307710c55ce515fc593",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "awar",
+  "m": "ʾwr",
+  "entry_id": "768aeee7aedc38f9329e8b7d5528d2f6a3e38390",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āwarišn",
+  "m": "ʾwryšn",
+  "entry_id": "4b4387308579ea7cd7293166f11601c72e8f0190",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "awestād",
+  "m": "ʾwystʾd",
+  "entry_id": "4a232e8403ec025d7c6fc9e943f6dea7266f8233",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "awestām",
+  "m": "ʾwystʾm",
+  "entry_id": "12857db4a137fd2857878005ab3f3acd6951abcd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "awestwār",
+  "m": "ʾwystwʾr",
+  "entry_id": "7864a14f9e0efe435e92ad5b12d1d9440c766895",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "awēšān",
+  "m": "ʾwyšʾn",
+  "entry_id": "f8bf58ef3c5fa30b8f3b75ffdf0f8388e2dcfbfb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "awiš",
+  "m": "ʾwyš",
+  "entry_id": "e5673b94d80e919502450ed07d7eac44189202f6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "awištāb",
+  "m": "ʾwyštʾb",
+  "entry_id": "976c1387bdc79d70a5f70ca09fdc4cd06017859e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "awištāftan, awištāb-",
+  "m": "ʾwyštʾb-",
+  "entry_id": "55ca7a7988541a89e9e8aea205ae96d63c16cf3c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āwištan, āwāš-",
+  "m": "ʾwyšt",
+  "entry_id": "1ee1b1357b6e0e3f56a8daade3474710b6b2ba55",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āwurdan, āwar-",
+  "m": "ʾʾwrd, ʾwr-",
+  "entry_id": "084a4b9ac0ee28c1509303981f4c77d7a3099486",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āxistan, āxēz-",
+  "m": "ʾxyst, ʾxyz-",
+  "entry_id": "399cdbd811508ce15fb7c7df87e76cf743367d40",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "axrāmīdan, axrām-",
+  "m": "ʾxrʾm-",
+  "entry_id": "59d38daa3b50b6195367894b489146eafa30fb98",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "axtar",
+  "m": "ʾxtr",
+  "entry_id": "dc103bc611738469fe5c60dea8764c128ba87587",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "axw",
+  "m": "ʾwx",
+  "entry_id": "a6ecab0444626b079b62f408354feb5bac4bba76",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ayāb",
+  "m": "ʾyʾb",
+  "entry_id": "94c1154de9aaf51dbcb0ac115f42afe31115a4c1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ayād",
+  "m": "ʾyʾd",
+  "entry_id": "6c6e0837caebc0071cf0209b91c9982bc63115e7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āyaft",
+  "m": "ʾʾypt",
+  "entry_id": "5ea0bf51112c5273c24fffadadd650aa39e85cbb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ayāftan, ayāb-",
+  "m": "ʾyʾpt, ʾyʾb-",
+  "entry_id": "1506e183a8e0276b93e14d23daab433ccdc319b5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ayār",
+  "m": "hyʾr",
+  "entry_id": "c7e09bddf7053aa668bf898e21bc45a5292e870a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ayārdīdan, ayārd-",
+  "m": "ʾyʾrd-",
+  "entry_id": "7f4271ce62608ee7402f28cce6aa3f034224295f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ayāsīdan, ayās-",
+  "m": "ʾyʾs-",
+  "entry_id": "220a909fd427d49372d447cc3c23d78f6dd9c121",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ayāstan",
+  "m": "ʾyʾst",
+  "entry_id": "f7f26d2680649ebe7611a6febf6ec73a8503f98f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ayōxšust",
+  "m": "ʾʾywxšyst !",
+  "entry_id": "bb6401f7ceddc06aa9a9f6566552a3f19ea2aa2e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "az",
+  "m": "ʾc, zʾ",
+  "entry_id": "a51d0962307fddadced337f317a53cea31be26aa",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āz",
+  "m": "ʾʾz",
+  "entry_id": "ef797e73b6c6eb5f26aef61442d317fd1743fdc5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "azabar",
+  "m": "ʾcʾbr",
+  "entry_id": "4746098dcda60c18d3e69a080fcce7405dfd619b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āzardan",
+  "m": "ʾʾzyrdn",
+  "entry_id": "ddfaad81d47ef2f9351858894b04474265e8ec23",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āzarm",
+  "m": "ʾʾzrm",
+  "entry_id": "a1135f930019a3b5fc5a01c8cbbac854699f7086",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āzarm",
+  "m": "ʾʾzrm-",
+  "entry_id": "8c3177eefbf04c844015521004e3151cd8a04cb5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Azdahāg",
+  "m": "ʾzdhʾg",
+  "entry_id": "49028f31ebeb3d5ed429ac03358b9dff5cd9df87",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "aziš",
+  "m": "ʾcyš, ʾzyš",
+  "entry_id": "4009c193ec6cf094b4eec8d7f330b2d4421cd75f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "āznāwar",
+  "m": "ʾzn",
+  "entry_id": "b6767a0a93899e2922a4133620847a41b2bba7e8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "azruftan, azraw-",
+  "m": "ʾzrw-",
+  "entry_id": "ce0fc0876a86884446ef27917ac3c94833698a63",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bahr",
+  "m": "bhr",
+  "entry_id": "f563952fb1339231dd003c982dae55a01da947f6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bālāy",
+  "m": "bʾlʾy",
+  "entry_id": "45a5993e52a49884d594eaacd3d048a345597495",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bāmbišn",
+  "m": "bʾnbyšn",
+  "entry_id": "982e6d39e3b5e4303b9bf5bbf8276ea8d7fedea1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bāmdād",
+  "m": "bʾmdʾd",
+  "entry_id": "3b874b95f0e62831f6d0ef1fc0083963ab906149",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-bān",
+  "m": "-bʾn",
+  "entry_id": "829837cb38e1e742a0ab0e4e54d0db9cf5e0b5b9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bār",
+  "m": "bʾr",
+  "entry_id": "97b45557894d9c9ab7bc49835645f29a915a954a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bār",
+  "m": "bʾr",
+  "entry_id": "0d108e1ee5fc30d32d3b01218ff030dc907142fb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "barsom",
+  "m": "brswm",
+  "entry_id": "f385599770af4fc7127ca64390360adedac34d79",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bastan, band-",
+  "m": "bstn, (bn-)",
+  "entry_id": "f25813d7cfee5d21e99fa83ad3ecad383301b57a",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bāstān",
+  "m": "bʾystʾn",
+  "entry_id": "719b457367a34e65e27b3bef65e99fa0b475083d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bāš",
+  "m": "bʾš",
+  "entry_id": "211d5f2d4db0fd97524504f319dcadd40d3afca2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "baxtan, baxš-",
+  "m": "bxt, bxš-",
+  "entry_id": "4f04e0228d0415e729e33e25475c3ab6be8fda2f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bay",
+  "m": "by",
+  "entry_id": "b15df55c67d584c79fb61d9cdd884464b361a34c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bazag",
+  "m": "bzg",
+  "entry_id": "01cae3997ce2443625a8050d3484b4b2fcaa5423",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bazakkar",
+  "m": "bzkr",
+  "entry_id": "f9833849aaf760c207397839b4c209559e972e78",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "be",
+  "m": "bʾ",
+  "entry_id": "4045fb2e4a6f3e1fe96c4d9a152b5dcc895a0a69",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "be",
+  "m": "bʾ",
+  "entry_id": "b526d7a5c582f43ddf4e21d45e28362c2649bfde",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-bed",
+  "m": "-byd",
+  "entry_id": "1cec7bf5001175813f8dc8783d5c7714b8c522f9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bēdom",
+  "m": "bydwm",
+  "entry_id": "2307474aeabb71e467a96ab733742886f0beb136",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bērōn",
+  "m": "byrwn",
+  "entry_id": "95018dccfc5d790cb8885f91d40b845d23077aee",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bēšaz-",
+  "m": "byšʾz-",
+  "entry_id": "598b6c5baa7fe939dc457fcb19b49991c2f4c89b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bēwar",
+  "m": "bywr",
+  "entry_id": "2da985cab93bf93c2d26eff23458fe5bb33d6331",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bištan, bēš-",
+  "m": "byšt, byš-",
+  "entry_id": "c9ac8871e2ec631930a39281bd5137d1977c7904",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bizešk",
+  "m": "bzyšk",
+  "entry_id": "3d1bba3ea02cff583f3326ce87a3a1fd65fe160a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bowandag",
+  "m": "bwndg",
+  "entry_id": "ec93975bd99f193cf03ad4b3fc4c2419ad5c195e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bōxtag",
+  "m": "bwxtg",
+  "entry_id": "1b0cf8c9077cf37642ac7aceca131485dddf44d6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bōxtan, bōz-",
+  "m": "bwxtn, bwz-",
+  "entry_id": "1733a38376b78f1fb2f466303d899b0a3a1db577",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bōxtār",
+  "m": "bwxtʾr",
+  "entry_id": "972a6439dfd976a477b9db75c1716f4defab355f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bōy",
+  "m": "bwy",
+  "entry_id": "86b7b6ceee0a3481e9d7868337b47896b9971677",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bōyāg",
+  "m": "bwyʾg",
+  "entry_id": "a70a83935eb1f4f1b3ba789a6c0c5d090678a51e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "bōyestān",
+  "m": "bwystʾn",
+  "entry_id": "8c219a68105ecff819191cc972491c5ef053c8db",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "brād",
+  "m": "brʾd",
+  "entry_id": "eb0e86dc8bb089e4aa5d6931781d7719489a429d",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "brahm",
+  "m": "brhm(g)",
+  "entry_id": "18762726b7d257068ea5db069edd030fc698e8e0",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "brahnag",
+  "m": "brhng",
+  "entry_id": "5e5124ea4cdc5047c7341c6a453b8ab48726e515",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "brāzīdan, brāz-",
+  "m": "brʾz-",
+  "entry_id": "e7e9de4fe6f1c7b4dc493857a8fe351b0d46a416",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "brēzan",
+  "m": "bryzn",
+  "entry_id": "86e3786bad8d38ec54213fbaeed3f4e63a12272d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "brīdan, brīn-",
+  "m": "bryd",
+  "entry_id": "8cacfad7a16163c74a77d6497f6e1ba8d68c7de6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "brištan, brēz-",
+  "m": "bryz-",
+  "entry_id": "24bc7b0ac4c809984727bbb9929858767b906801",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "brūg",
+  "m": "brwg",
+  "entry_id": "ec516c2a328579f7067dfa68967cad9e468af8b0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "būdan, b-",
+  "m": "bwdn, bw-",
+  "entry_id": "e3cb41d0f91e3887c15230f4424ec13280cb823d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "burd",
+  "m": "bwrd",
+  "entry_id": "5db25cea188cdb0eb3b67c651075d6dfdb129094",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "burdan, bar-",
+  "m": "bwrd, br-",
+  "entry_id": "54121a9ad4a491ec80fc6d7addd58d58a7450099",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "burīdan, bur-",
+  "m": "bwr-",
+  "entry_id": "36c687637190f837d3db63b54e107b83f0f1b963",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "būšāsp",
+  "m": "bwšyʾsp",
+  "entry_id": "3852a6f3c168a980b0e978dba3c5edea0618d825",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čahār",
+  "m": "chʾr",
+  "entry_id": "538304531c93ac3a9465c9199c71ef5547378d72",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čamišn",
+  "m": "cmbyšn (?)",
+  "entry_id": "caf15f361a7482a1803621c7b42762b343ebc3f2",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čang",
+  "m": "šnng",
+  "entry_id": "c9e9a01b5729d8f7a0455d0dfc595c55262031fa",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čarag",
+  "m": "crg",
+  "entry_id": "bc51254b3f9378c97323c1d24165152a195373c3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čarm",
+  "m": "crm",
+  "entry_id": "04f1827889964c2ae1611c98858a5fa4c8cc3ae3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čašmag",
+  "m": "cšmg",
+  "entry_id": "7154a79988a9f64fcc64b6ebc341a4c6c935b567",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čašmagāh",
+  "m": "cšmgʾh",
+  "entry_id": "c1f8ae389128f3e8049c6d3be9abd941f8408c9f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čāšnīg",
+  "m": "cʾšnyg",
+  "entry_id": "657f9f0459345cf48e0ac219fd1bbcda25a661e8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čaxrag",
+  "m": "cxr",
+  "entry_id": "0efb3018cb9f10bae19f8f79fdc9d42a1421d131",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čē",
+  "m": "cy",
+  "entry_id": "511b316ba99f1226eaf2da930271c557ee69355a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čegām-iz",
+  "m": "cygʾmyc",
+  "entry_id": "5cf9bf01713b9e15bf03a292bc106b16b66b0a2b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čēr",
+  "m": "cyr",
+  "entry_id": "e3781c1ef3b857344de2121fd99605099e4d3daf",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čīdan, čīn-",
+  "m": "cyydn, cyn-",
+  "entry_id": "9ed5ee13a09969447a31716780e3606074c24e0d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čīdan, čēh-",
+  "m": "cy-",
+  "entry_id": "d1fbd85711eaca343b9a527aba65fa2e376181c1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čihr",
+  "m": "cyhr",
+  "entry_id": "fb406f9009dbc22379ed8393a47ab0bf497a79ba",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čihr",
+  "m": "cyhr",
+  "entry_id": "17075b7425ab7245e22578872cdac10882f438fe",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čim",
+  "m": "cym",
+  "entry_id": "5eadf80cf33148b8991b635e24e15405c40b9130",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cʾwn",
+  "entry_id": "a4b348bdc5893f1bb70ff496249ac07a0aea1472",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dad",
+  "m": "dd",
+  "entry_id": "805d193d075f8c467872c61a3cd8c27bcb0aa597",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dād",
+  "m": "dʾd",
+  "entry_id": "ffa011e66ad6dbfd68e87b22c9c22e52cd9af7a6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dādan, dah-",
+  "m": "dʾdn, (dy-)",
+  "entry_id": "52f56b71b486481427637aefbe9822a43d574ecd",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dādestān",
+  "m": "dʾ(d)ystʾn",
+  "entry_id": "a69e7b022ed9373e5569f290ec88ed3a8433d55b",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "daftan, dam-",
+  "m": "dm-",
+  "entry_id": "8bdf65a1109b62bd003668d9b3fd9f12de5b9f96",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dagr",
+  "m": "dgr > dyr",
+  "entry_id": "1d334522ca7c87a9a2bb1704c1b2e54a9a1a884b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dah",
+  "m": "dh",
+  "entry_id": "f87f4ab5064551b1d7fefc6d4b28819562a44709",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dahan",
+  "m": "dhyn",
+  "entry_id": "885a1a27605f84f02e00d7a1d47bf39951c03257",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dahibed",
+  "m": "dhybyd",
+  "entry_id": "4e781baa3c7be233c4d80ea6f35d89dd9190c465",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dahom",
+  "m": "dhwm",
+  "entry_id": "11762e34ade3f4831083aeaf0d2d2ecf5354c662",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dāmād",
+  "m": "dʾmʾd",
+  "entry_id": "fd6e48071d27e6bc35ce63edd30e52850d59b265",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dānāg",
+  "m": "dʾnʾg",
+  "entry_id": "191bae600b69ff08bc82e1e97b5dca075d47ed2f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dānistan, dān-",
+  "m": "dʾn-ystn",
+  "entry_id": "19dbd9b0a083d0f9b05617f86a10e70107103f78",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dar",
+  "m": "dr",
+  "entry_id": "f98116d18ece06c458f2492e904e1c8ca5ff68fb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dār",
+  "m": "dʾr-",
+  "entry_id": "a8e4c9801cb209a73f6aa857efd3b48132736642",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-dār",
+  "m": "-dʾr",
+  "entry_id": "c9176bdfceb107a936cc8212d9b25fcd80d827c3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dard",
+  "m": "drd",
+  "entry_id": "00471459dc2b1774047312c4f91d92a9f71daf27",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "dārēn",
+  "m": "dʾrwyn",
+  "entry_id": "037b7d59fd54f8641559349dae609b014292a886",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dārgardīh",
+  "m": "dʾrgyrdyh",
+  "entry_id": "0ba628a1380169da6b62818056ed9b1d6163717d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "darmān",
+  "m": "drmʾn",
+  "entry_id": "0c4cd38ab68303d87f73f464820ee9fb0cf89287",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dārūg",
+  "m": "dʾrwg",
+  "entry_id": "b9c1a0ccb2b972992a59c5704b3473a0dc4cae26",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dastgird",
+  "m": "dstygyrd",
+  "entry_id": "f8f0e6183c7742e8a6aaeecec903293e41522a59",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dastwar",
+  "m": "dstwr",
+  "entry_id": "f380125e9283c9d4910a0eb95d844aefb963b0a3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dāšn",
+  "m": "dʾš(y)n",
+  "entry_id": "1e43ccf633a62f6c12cd4b9ae05371d690399dbd",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dāštan, dār-",
+  "m": "dʾštn, dʾr-",
+  "entry_id": "e47358e8c4f2f8f674b84c1a6af9cbcf9328b1db",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dawīdan, daw-",
+  "m": "dw-",
+  "entry_id": "4e82faa6ab024c9748d6ed8d227739c5d888b3c5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "daxšag",
+  "m": "dxšg",
+  "entry_id": "0df080b82cf540f2de0665b2b9e787d88616d701",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Day",
+  "m": "dyy",
+  "entry_id": "6cb417588840f49ad158f60fc656a37049cae9c0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dāyag",
+  "m": "dʾyg-",
+  "entry_id": "422ee394bfcda439ebcf8c7be34abf8196dce8ec",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "deh",
+  "m": "dyh",
+  "entry_id": "7d70f7e77c332f54c089278d577d6e3c637e9786",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dēs",
+  "m": "dys",
+  "entry_id": "244e359853c3dd795f7fa33c22479472a15dba8b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dēsīdan, dēs-",
+  "m": "dys-yd",
+  "entry_id": "c59d00347c57a71c6f000e510459c71ff9c8136e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dēwār",
+  "m": "dywʾr",
+  "entry_id": "a188df927cf8f93d51add27c505ef68b8f2f6062",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dibīr",
+  "m": "dbyr",
+  "entry_id": "a43bd4140b3cf1a70f78d94b4eb9b5e2442b450f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dīdan, wēn-",
+  "m": "dydn, wyn-",
+  "entry_id": "f2ec4a6111b1d3d7814bfa4fc24772aedabb2615",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "diz",
+  "m": "dyz",
+  "entry_id": "788acaa5cb7d301bcbe1645441c2f3993c86a801",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dō",
+  "m": "dw",
+  "entry_id": "fde86529ddc640010f5a95c36f6e649dabd45cfd",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "dōšāram",
+  "m": "dwšʾrm",
+  "entry_id": "70c689276919b50b0d87b895b1946028e7466479",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "drahm",
+  "m": "drhm",
+  "entry_id": "ced34d7630002f075718cdd3c32a72281356e94c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "draxt",
+  "m": "drxt",
+  "entry_id": "11852d46a4116c54b5ce4e3a1382a2bfc39cd83f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "drayā",
+  "m": "dryʾb",
+  "entry_id": "5628c55424ebc3b046a26253fffc8089c7fb6478",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "drāyīdan, drāy-",
+  "m": "drʾyst, drʾy-",
+  "entry_id": "3efb7dae4b1fc5cadc719eff8636636802d3b884",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "drō",
+  "m": "drw",
+  "entry_id": "1a0d157f33edba20b9e94789d4e86a8854e43a78",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "drōd",
+  "m": "drwd",
+  "entry_id": "fcb433615839778bfb63ab5f629b1fd5fa572ec0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "drūdan, drūn-",
+  "m": "drwd, (dwr-)",
+  "entry_id": "dd37de8a3f6a5131e6131bf04ae7e4cc86cd2422",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "druwand",
+  "m": "drwnd",
+  "entry_id": "3adc55cbf17f1c50b5f6e1a83054308e3988093a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "druxtan, drōz-",
+  "m": "drwxt, drwz-",
+  "entry_id": "c8a58ded0a60fa185cf4a42d5f5353482b6ee843",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dūd",
+  "m": "dwd",
+  "entry_id": "1e00e69627e6711b4e7b396cfb508c0760470df8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dudīgar",
+  "m": "dwdygr",
+  "entry_id": "3568c5355bd1863194cb18cdafe01ddf30917221",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "duǰ-",
+  "m": "dwjdyn-",
+  "entry_id": "eb48bda75eef7ecf7af79fda860c90abb8d7c183",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dūr",
+  "m": "dwr",
+  "entry_id": "7c1b9f42de3ed5f111b9c687d4633c82eff8592a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "duš-",
+  "m": "dwšcyhr",
+  "entry_id": "c4fd55d8fe620ded491de6fc61534ddca6b9ece5",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "dušmat",
+  "m": "dwšmtyy!",
+  "entry_id": "642ebf553e5eea9622412636496ca81e13c7ccae",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dušmen",
+  "m": "dwšmnyʾdyh",
+  "entry_id": "79174bf59048c793159729e1dc4bb78ab5d64980",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dušox",
+  "m": "dwš(w)x",
+  "entry_id": "09721cd21932bc14819d0d1ff88fcdcce668f479",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dušxwaršt",
+  "m": "dwšxwʾštyh!",
+  "entry_id": "c31441bf274c3e1fcb4c14e648f6b09814122029",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "duxt",
+  "m": "dwxt",
+  "entry_id": "efbecbee94aef2494ffabde699e7efd1d057e05e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "duz",
+  "m": "dwz",
+  "entry_id": "32615dade76576e10aa9244f01778dc10e43c363",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dwārīdan, dwār-",
+  "m": "dwʾr-",
+  "entry_id": "d88e7c561a0b8ee6a6ff03712f99dcb3a9a242a1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "dwāzdah",
+  "m": "dwʾzdh",
+  "entry_id": "945bf0400a9c775913f64bb853270c07d72b6f1d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēd",
+  "m": "ʾyd",
+  "entry_id": "068cffe8d55289a7c376d7bafb9916af7e3f0289",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēdar",
+  "m": "ʾydr",
+  "entry_id": "674ee22d4c8fc52d513690af01d74d22793f6cf5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēg",
+  "m": "ʾyg",
+  "entry_id": "49c384e7e9b7943a6d18a7e388a450e1d6cb7e66",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēk",
+  "m": "yk",
+  "entry_id": "c44ab5d9789b47043c2b8532244c02f920a3ee4c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēn",
+  "m": "yn",
+  "entry_id": "405d4da56339073d07c5f280672843fb5cfef1e8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-endag",
+  "m": "-yndg",
+  "entry_id": "17814d71adb3d2ea2b5a4e54aa4c2e78ee02a344",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-ēn-īdan",
+  "m": "-yn-ydn",
+  "entry_id": "8152c0084cb265ec0ea7d75fd8842c329e212d27",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēr",
+  "m": "ʾyr",
+  "entry_id": "ba2d5c374f9e51b8ed76198f4e611326afc6875e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēraxtan, ēranǰ-",
+  "m": "yrxt, (ʾyrnz-)",
+  "entry_id": "ed96ec2b9cfc70ca94dc9f052ff9a5c592767cbc",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēr-kaš",
+  "m": "ʾyrkš",
+  "entry_id": "fafd5a924b69e4f21ec73d27f9488d662c73980d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "estādan, est-",
+  "m": "yst-ʾdn",
+  "entry_id": "ce78ade23a9425cdcc2f1dda9caecb7e8ac405a2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ē",
+  "m": "yw",
+  "entry_id": "e91ac4bbb15d60c190f07ac3592b33e6f7f9085a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēwēn",
+  "m": "ʾywyn",
+  "entry_id": "f41c4a298804ca12e99d7811b9fc570aa280b64a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēwēnag",
+  "m": "ʾywyng",
+  "entry_id": "06fb4634eaf9a7d051d887f97b796bc64f91f8c6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ēw-tāg",
+  "m": "yw tʾg",
+  "entry_id": "3beac0249e26cebdc984bf4bc13422a614883158",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "farrox",
+  "m": "prwx",
+  "entry_id": "e1a9612a8bd68cd443ea07aa4ed2ff04b29228d1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "framān",
+  "m": "frmʾn",
+  "entry_id": "c8f426cd36ecd2a5759b0207a19127c80ce1fe93",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "framōš",
+  "m": "prʾmwš",
+  "entry_id": "39de8019a540c728b95758f0622c6b4364c56fd3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "framūdan, framāy-",
+  "m": "prmʾdn, prmʾy-",
+  "entry_id": "ce561fc2f6f6746b76a5ac05718e015df4445dd1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "framuštan, framōš-",
+  "m": "prʾmwšt, prʾmwš-",
+  "entry_id": "51a39944a07d5c24ceb8eeae6de3be84fc444edd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "franaftan, franam-",
+  "m": "prnpt, prnm-",
+  "entry_id": "7371304c9e87a983900d7c464cdfbc17f7b6b31e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frašgird",
+  "m": "prš(y)gyrd",
+  "entry_id": "a07b60447bfb06278146be116b0edfa3d875dd3c",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frašmurw",
+  "m": "fršymwrw",
+  "entry_id": "a1a9b47882334e133afe5fabb3a7ad621f28fbd4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frawahr",
+  "m": "prwhr-",
+  "entry_id": "b0ea41d448d7836af43dcf223aad96209a4ae840",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "fraward",
+  "m": "frwrd-",
+  "entry_id": "810113c20a466527369cd89c2f96ce418c21ba9a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frawardag",
+  "m": "prwrdg",
+  "entry_id": "21cfc676dd71bbb10d229b04fedcf8fdaca8fd3b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Frawardīn",
+  "m": "frwrdyn",
+  "entry_id": "017edafd989d88dac73d4d4227732ee1617d5ac6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frāy",
+  "m": "prʾy",
+  "entry_id": "31936372a28040ea2266ba0da3a663a1435bf1aa",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frayādīdan, frayād-",
+  "m": "pryʾd-",
+  "entry_id": "5183fae757d1601c5ba00aed8abcb921337e53b5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frāz",
+  "m": "prʾz",
+  "entry_id": "fd083450b1ab3a20c2c5fc95cf0765876f91b2f5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frazāftan, frazām-",
+  "m": "przʾptn",
+  "entry_id": "a03167b1dc333087b25b9b134f3bc770b48527cf",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frazand",
+  "m": "frzynd",
+  "entry_id": "1dac81b10aa947473ef71481fb3364a558b44a1a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frēg",
+  "m": "pryyg",
+  "entry_id": "c368fb3a96f8420dbf3b1ab3f13e2dd389ee6435",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frēstādan, frēst-",
+  "m": "pryst-ʾd",
+  "entry_id": "21c0564e0e1271e386ea847ec9c47cef3ab23ad5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frēstag",
+  "m": "prystg",
+  "entry_id": "fe3e06b4fe44235d519cada113fd60b79b3daa6e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frōd",
+  "m": "prwd",
+  "entry_id": "7d883acd1204994543bf73d912ded4d815de08ec",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frōxtan, frōš-",
+  "m": "prwxš-",
+  "entry_id": "9da53d96f965a17f225ec3cf166381c479bc9057",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "frušag",
+  "m": "prwšg",
+  "entry_id": "82d758dbf466e852b3893d5912b7d12071a2a1a2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gabr",
+  "m": "gbr",
+  "entry_id": "a6d50b78684f642ef7b8876ca0a36003e3200067",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gāh",
+  "m": "gʾh",
+  "entry_id": "1cf159e91978a0b5aad6aaf557a45b9c536e7245",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-gānag",
+  "m": "-gʾng",
+  "entry_id": "aff17bf919812dc5d8d95878f7e3a01f6fc9d25f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ganǰ",
+  "m": "-wr",
+  "entry_id": "08ba8689ef36a3ca8fb0a03c40387b36c244e35e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-gar",
+  "m": "-gr",
+  "entry_id": "32fb2ae1f561309e7145fc4290cf77fb23afb4a7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-gār",
+  "m": "-gʾr",
+  "entry_id": "52e507eb761c39eabcb6ffd18c2e86a49042593e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "garān",
+  "m": "grʾn",
+  "entry_id": "98a23c2a1b8e0eea1cecf64ac164df8e50d3d434",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "garasmān",
+  "m": "grʾsmʾn",
+  "entry_id": "6f91309bcde8ab4968202be394b294c94fef217f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gardan",
+  "m": "grdn",
+  "entry_id": "8ef9b87c6bb30333c13bd131119bc0b6a1320636",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gardānīdan, gardān-",
+  "m": "grd(y)nydn",
+  "entry_id": "822a3f90654898518c7cdb95bc8941fe2272e232",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gardīdan, gard-",
+  "m": "grd-",
+  "entry_id": "4f39f0f05ac3b370257cf002a7d5e106177d1e64",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "garm",
+  "m": "grm",
+  "entry_id": "50d4723059bda8ef4f0816a51cd572c31f50310a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "garmāg",
+  "m": "grmʾg",
+  "entry_id": "a068f2e78a64ddbd66f21ca7675c310e00e07724",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "γarrānāg",
+  "m": "grnʾg ?",
+  "entry_id": "0faac41ff42d81d13fd51b8645f5596222da650f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gāw",
+  "m": "gʾw",
+  "entry_id": "11fa74e0d5668f4484c21932abecd6625efc52b4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gēg",
+  "m": "gyyg",
+  "entry_id": "75d336e4b962e337e7da893b2e6f63ae32a1ecd1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-gen",
+  "m": "-gyn",
+  "entry_id": "c4030352e602d817cc99f31f65b202478fa259a6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gētīg",
+  "m": "gytyg",
+  "entry_id": "0c5bef84592c0782af3d27919ab56202c3e6a4b4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gird",
+  "m": "gyrd",
+  "entry_id": "672b53de77ecdd756c922961e915e2e8f0cbe947",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gōgird",
+  "m": "gwgyrd",
+  "entry_id": "d04507d8d0c0e535ec3c84109d74c228a8b82f6d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gōhr",
+  "m": "gwhr",
+  "entry_id": "304b5f6c6bc3ab6378636dfd6221f2359f7251c3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gōn",
+  "m": "gwng",
+  "entry_id": "b00988d3749a8c0c9df1f3813486afa0116f9314",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gōwāg",
+  "m": "gwʾg",
+  "entry_id": "0f404ac66e153d1df55d178b5cc70239aabd7a4d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "grāmīg",
+  "m": "grʾmyg",
+  "entry_id": "a7fb96a9cafc72f952c38a408d295acec214d2fa",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "graw",
+  "m": "grwgʾn",
+  "entry_id": "2828102f338d8641f5a5a6cdcb2f420a1111314d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "griftan, gīr-",
+  "m": "grypt, gyr-",
+  "entry_id": "234505b1515df0e32477b5da69487d7a66c3eb51",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "grīw",
+  "m": "gryw",
+  "entry_id": "81ad422a91e631dff36d4ec88b1a5a4b9bf7af2d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "griyistan, griy-",
+  "m": "gryy-stn",
+  "entry_id": "779dc1b4655d4680a443c33dfd74210f1b7ce218",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "guftan, gō-",
+  "m": "gwptn, gw-",
+  "entry_id": "c24e8b77df60f790e4b4f18480cdf1c0e65aca8c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gugān-",
+  "m": "gwgʾn-",
+  "entry_id": "d1b326fc01dd180687b75970a4d5763e411cc8df",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gugāy",
+  "m": "gwgʾy",
+  "entry_id": "198b9a9a94c60a0a94ed7ed659bae42217d527e0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gumārdan, gumār-",
+  "m": "gwmʾr-dn",
+  "entry_id": "7004a2edf7226fdb448bb2dd9fb6e3100617b24b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gumēg",
+  "m": "gwmyg",
+  "entry_id": "f4d201674d9c12f66fc304aca513bec365167d92",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gumēxtan, gumēz-",
+  "m": "gwmyxtn, gwmyz-",
+  "entry_id": "01a4195e8f0560960fb15c99c8199d4bc398ac41",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gyāg",
+  "m": "gyʾg",
+  "entry_id": "cf296e84e9a326129e8a2a72da3075731f168139",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "gyān",
+  "m": "gyʾn",
+  "entry_id": "d60cbeee28000623aff5a6056968b8b71497c367",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "h",
+  "m": "h-",
+  "entry_id": "6721c60c4d555879fef308fb1b241a70f181a1e1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "haft",
+  "m": "hpt",
+  "entry_id": "df3f26757bd125de1941219fc998f6cf8af487ab",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "hagriz",
+  "m": "hgryc",
+  "entry_id": "d434d3c78531fc8486d2408cb2434b122858daca",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hamābēr",
+  "m": "hʾmʾbyr",
+  "entry_id": "837894fb62e03e2a39c1ff3cac82b69e158cacdd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hamāg",
+  "m": "hʾmʾg",
+  "entry_id": "bac5631bbd4952a46f0b21eb15d35a42d95b3524",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hambārīdan, hambār-",
+  "m": "hmbʾr-",
+  "entry_id": "3ac5fdfdf6f2d2e9bed6a27914fe56cf8f3c1f69",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hambasān",
+  "m": "ʾmbsʾn",
+  "entry_id": "dddfa828b765d7f12927ac2742e96caa3b1d4c74",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hambastag",
+  "m": "hmbst",
+  "entry_id": "120d72d70d3795baec73639451de1548bc9190e6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hambastan, hambah-",
+  "m": "hmbst, hmbh-",
+  "entry_id": "6a06868ce93eb1d8f8d2e64adfb07fc3f91017d7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hambāstan, hambāh-",
+  "m": "hmbʾstn, hmbʾh-",
+  "entry_id": "e3af80ae3e1190f3b8f6ab69aee63012893b2353",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hambāz",
+  "m": "ʾmbʾz",
+  "entry_id": "2bcb0516fe9cf89f87dae30655c70efb1876b3a3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hambōy-",
+  "m": "hwmbwy-",
+  "entry_id": "ef6f78ee03238ec9ed8c8ccd7372e06ac1540191",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hamē",
+  "m": "hmyw",
+  "entry_id": "46177b488030148c115f53e46e08751533dabce3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hamē",
+  "m": "hmywyg",
+  "entry_id": "f1bae1c8fa8caba2115d010e5e817827ebb49f11",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hamēšag",
+  "m": "hmyšg",
+  "entry_id": "1dea4991cd39857125adeba35291046b38dca657",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ham-gōhr",
+  "m": "hmgwhr",
+  "entry_id": "f81d547b144fc1113c058c55be7a9c32b4b370f4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ham-gōnag",
+  "m": "hmgwng",
+  "entry_id": "7613622f944e7d4da2a4e3724ed118dece355631",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hāmkišwar",
+  "m": "-wr",
+  "entry_id": "39fef7a368228a13773b055b40217001964f6279",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hammōxtan, hammōz-",
+  "m": "hmwxtn",
+  "entry_id": "a288be38c6e2914c9d5dd1cfb303c4f0d5a7e6c2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "handarz",
+  "m": "ʾndrz",
+  "entry_id": "d46846e4efa55ca59476f8083e0003b1cd1697ba",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "handāxtan, handāz-",
+  "m": "hndʾc-",
+  "entry_id": "2e5c7ae799b97470372c5204e05b32214765da4f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "handēšīdan, handēš-",
+  "m": "hndyš-",
+  "entry_id": "001b582c35073b888ad17d3c39b9d12bdd6e9b88",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hangārdan, hangār-",
+  "m": "hngʾr-",
+  "entry_id": "56b37e00a5d185a2f5d262e875b56811cb1ff9a0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hangōšīdag",
+  "m": "ʾngwšydg",
+  "entry_id": "1bcd97fb2ac2e7003d28ed2e4f312d23ca1957df",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "harg",
+  "m": "hrʾg",
+  "entry_id": "5b3213f7c4c0e693ff2c712a508e30b49b8fce86",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "harrōb-",
+  "m": "hrwb-",
+  "entry_id": "77e6461cfec9ce118f7ca36a0212cef9ed8bfa05",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "har",
+  "m": "hrw",
+  "entry_id": "38282a5f0ade88501cd6e060b26537fab706ff8f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "harwīn",
+  "m": "hrwyn",
+  "entry_id": "35995c432088a0a75280815244e9e5b46a87aec5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "harwisp",
+  "m": "hrwsp",
+  "entry_id": "804c19c56adb40f4b7aa6b8ee4abb8466b733b6f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hašāgird",
+  "m": "hšʾgyrd",
+  "entry_id": "eed28188d207632348d2df49244b96d5f967fac5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hāwand",
+  "m": "hʾw(y)nd",
+  "entry_id": "2c67beaedab12b400d23e325ccdae73dd767533a",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hazār",
+  "m": "hzʾr",
+  "entry_id": "806e6fb6942184101494db001b22b76e789e13f5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hēn",
+  "m": "hyyn",
+  "entry_id": "6a8f47f191f5c2f7f73cd4897c7f49955ee01e6e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hindūg",
+  "m": "hyndwg",
+  "entry_id": "5ffa09aa72268ea585cc62574b49093e8512116c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hištan, hil-",
+  "m": "hyštn, hyl-",
+  "entry_id": "287e4d8a1eb36e85ccbad5d15b9b966953500950",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Hordād",
+  "m": "hrwdʾd",
+  "entry_id": "9600b1c5eb472d2c39a490d7fd9772b12aa6473f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hōšag",
+  "m": "hwšg",
+  "entry_id": "170277db15acebb35c6b4efac1ef1c3e3c92f509",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hōšīdan, hōš-",
+  "m": "hwš-",
+  "entry_id": "fbdf38228016357d9fbbccc390f3696cee1ec0b7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hōy",
+  "m": "hwy",
+  "entry_id": "fb78b0304195ded112fae2fd0c6b7fbb9c395ca8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Hrōm",
+  "m": "hrwm",
+  "entry_id": "6a0556e534736b7bfd4170203c859e4386e29648",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hu-čihr",
+  "m": "hwcyhr",
+  "entry_id": "82b876a5acc24efff11018fc94a683d996584274",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hūg",
+  "m": "hwg",
+  "entry_id": "863bc5aa7c7906957bacd9395366eff1202dbef8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hunar",
+  "m": "hwnr",
+  "entry_id": "f23c50d883c3c3bace634e22b6cf79165495c866",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hunarāwand",
+  "m": "hwnrʾwynd",
+  "entry_id": "c98b69ed89a56ac323fa75593f11cd4781a67f9b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "hušnūd",
+  "m": "hwšnwd",
+  "entry_id": "9a690e26f66e9cf68b5180a204478e137e45ea40",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ī",
+  "m": "y(g)",
+  "entry_id": "11e0df6d1643dee73a27af9c4cfdb5d008caf2e8",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-īdan",
+  "m": "-ydn",
+  "entry_id": "e77755eedc149b8bbf6eb614515a2a95b44255c1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-īg",
+  "m": "-yg",
+  "entry_id": "e2beb12692b592e2a2e562aab7a21045d1835c41",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-īh",
+  "m": "-yh, -yy",
+  "entry_id": "6f08b3e044bcc53a1458a44d76a0ad5e76501d13",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-īh-istan",
+  "m": "-yh-ystn",
+  "entry_id": "59459ef2efe71792f65228594e10f276ee81940f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "im",
+  "m": "ym",
+  "entry_id": "feffbb694ea0c52cf3ecd6a4abadf72e31c05b7e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-istan",
+  "m": "-ystn",
+  "entry_id": "966a8d484ff22b983f98fa798644a6072356bea6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-išn",
+  "m": "-yšn",
+  "entry_id": "e87dce622a7faae259d7a2b301b53d8d61640c50",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "iz",
+  "m": "-yc, -yz",
+  "entry_id": "dac377afa30ce6693ff750cfaeb0bc0c28e60671",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-īzag",
+  "m": "-yzg",
+  "entry_id": "a31a062ab464486aa37fdf3da7852c4bf905989f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰadag",
+  "m": "jdg",
+  "entry_id": "e621dd41d72fa8c89d2921be2a3b7076d73ea848",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰādag",
+  "m": "jʾdg",
+  "entry_id": "ab2447ed5d2659d47861449f8a7e34f43bf2973a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰādūg",
+  "m": "jʾdwg",
+  "entry_id": "f62f8eec604255aec181933bf2112dff9d111571",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰām",
+  "m": "jʾm",
+  "entry_id": "e9c873ea1a8ad886c88b24aaf85dd7d07e026124",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰāmag",
+  "m": "jʾmg",
+  "entry_id": "0e73a5eb40c3de3d00918ec5496c1fa8b6bac9fd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰang",
+  "m": "jnng",
+  "entry_id": "dfc95d639cbfe65c896d20f1ab4f89262427a256",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰār",
+  "m": "jʾr",
+  "entry_id": "d72f7d2c7e6925ee3e0d0df04076f2bd066a3383",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰāwēdān",
+  "m": "jʾydʾn)",
+  "entry_id": "ed27b2d6deed677e3c2c2cdcd00feb9a4554fd4a",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰud",
+  "m": "jwd",
+  "entry_id": "75bac35f5c41b63a93b51d8b61a077b7a8ed6741",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰūdan, ǰōy-",
+  "m": "jwwdn, jwy-",
+  "entry_id": "559668c99d4d5373771bdaea94cf87853f374480",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ǰuttar",
+  "m": "jwtr",
+  "entry_id": "b3423bcc8863e8cf456c828f33685b2e4a831893",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ka",
+  "m": "kʾ",
+  "entry_id": "eb090294d923348f537c86a04f4688bf2b80a939",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kabōtar",
+  "m": "kbwtr",
+  "entry_id": "6dc287b7fc7744e41f4f3f784a026ab0fd94f412",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kadag",
+  "m": "kdg",
+  "entry_id": "8b2259ee562ecef64ba786d56f475fe7bac35e6a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kadām",
+  "m": "kdʾm",
+  "entry_id": "0cb4b2b66ca44e4cd61ad142349dd249c8de44e3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kahas",
+  "m": "khs",
+  "entry_id": "32a7364b969c47fcf55c3728bb415be5705db662",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kahwan",
+  "m": "qhwn",
+  "entry_id": "985f58b61f620c37460eab893e468094d46e2066",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kam",
+  "m": "kmb",
+  "entry_id": "953558ff07d4e581eea6072280f0ba866f965b90",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kāmistan, kām-",
+  "m": "kʾm-yst",
+  "entry_id": "a0cabd1a322fb0e668222c34d4b6a879570a227b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kanār",
+  "m": "knʾrg",
+  "entry_id": "d13f3eec2f39ae0c21111409d113a5e87e7887b1",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "kandan, kan-",
+  "m": "knd",
+  "entry_id": "88cfc4847d88bc8f163722bf2d83845eaf92467a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kanīg",
+  "m": "knyg",
+  "entry_id": "2c6e1b45a13c621917531ee4a89aa70862127182",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kanīzag",
+  "m": "knycg",
+  "entry_id": "db62d67941a35c32185bed88b15b2b98f43aa38f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kār",
+  "m": "kʾr",
+  "entry_id": "9a8a93c6c78ab4c5fb28bd48e3f25cdc5c3a6ae6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kard",
+  "m": "kyrd",
+  "entry_id": "1c3c87465c0b89c8a3e1d2865cda449302ffbdb5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kardagān",
+  "m": "kyrdgʾn",
+  "entry_id": "f5e4b61727eaa15c7759327ea7f51267bce302fd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kardagār",
+  "m": "kyrdgʾr",
+  "entry_id": "2c7dbb73bea944179dbb7714b395e63088271893",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kardan, kun-",
+  "m": "kyrdn, kwn-",
+  "entry_id": "f1293e5d4093b37a1dc0d405bfc29d62a81b3715",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kārezār",
+  "m": "kʾryzʾr",
+  "entry_id": "7f62c5e12d8b8824cbfac3ad6a9d0ab22d84149d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kār-framān",
+  "m": "kʾrprmʾn",
+  "entry_id": "8107c5d80c77a8d49a13ca8b7cbb75d7d01ea97f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "karr",
+  "m": "qr",
+  "entry_id": "9f85209e8c6ecae5d2a297807584b33482658e28",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "karzang",
+  "m": "kyrzng",
+  "entry_id": "d239dc616df1d44b11c189dc6ba8a8e7cbecb1b1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kas",
+  "m": "ks",
+  "entry_id": "9a575126026cf2b926ecae87b5ffae6579ba7e8f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kē",
+  "m": "ky",
+  "entry_id": "0ede69b5d2ed89bf669103083ddd1df67120be2a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "keh",
+  "m": "kyh",
+  "entry_id": "6600443da11bdb8f72fe9b89e0ace3211247b28d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kēwūd",
+  "m": "kywd",
+  "entry_id": "ec91d3a97c0d02d8595d0043635d0ea47283befe",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kirb",
+  "m": "kyrb",
+  "entry_id": "b4e4ca7816bcc3a7fdf6ce75f356a844effee50a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kirbag",
+  "m": "kyrbg",
+  "entry_id": "8f8f74f390bc488f25805740009e03d252611ff8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kirbakkar",
+  "m": "kyrbkr",
+  "entry_id": "61af32e65f4deda0e045a2e47a196a594eb95d5e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kirīh-",
+  "m": "kyryh-",
+  "entry_id": "f4ccabe7e556e69642f77892fb0aad265e5cec92",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kirm",
+  "m": "krm",
+  "entry_id": "1977cb930d8bf3dc1eed8dac1e4ca9ed0c0d8645",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kirrōg",
+  "m": "qrwg",
+  "entry_id": "e70d3b22ddc3f87f025042ebd6b3435e240ff1ab",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kiš",
+  "m": "kš",
+  "entry_id": "b15341a740a327d63904eff41719a905119f11fe",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kištan, kār-",
+  "m": "kyšt, kʾr-",
+  "entry_id": "6b57ed6f84f000d72a291d4bb467e8a9c2654704",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kišwar",
+  "m": "kyšwr",
+  "entry_id": "ab164043a97f691bdfecd86f9bb872acd970f62d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kōdak",
+  "m": "qwdk",
+  "entry_id": "8e33c1fc03d24bae2f5c04a9c3307720e84a0b3e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kōr",
+  "m": "kwr",
+  "entry_id": "fab4c0e62c339a185786d8a75747b5556abf201a",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "kōšīdan, kōš-",
+  "m": "kwš-ydn",
+  "entry_id": "8261c999ababa314462909a64bc870e5fd192ea3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kū",
+  "m": "kw",
+  "entry_id": "c9bff37f0229bcea015a6f8ce9905fa361685cae",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kundāg",
+  "m": "qndʾ-",
+  "entry_id": "1c6312bcfc1eb88ea060403fc626576480aa6d21",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kunišn",
+  "m": "kwnyšn",
+  "entry_id": "1dc6ceacaf3e60bd903a9a3caa2ad75bdc0a33d1",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "kustag",
+  "m": "kwstg",
+  "entry_id": "1f8f5c2736b8a23c7074f75e3cf7e6e6cf616699",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "kuštan, kuš-",
+  "m": "kwšt, kwš-",
+  "entry_id": "b513242fb7c600c56a40765a2e000ceda16c5c62",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "lab",
+  "m": "lb",
+  "entry_id": "995994a76c9e4a627a86f0346a0f8637ca048654",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ma",
+  "m": "mʾ",
+  "entry_id": "d020a3d7b1b0b62a5cda40cc8eab2dc9d6ec1d92",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mād",
+  "m": "mʾd",
+  "entry_id": "f455ebc9cda707efd3a225264d22f44d8febeb5d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "madan",
+  "m": "mdn",
+  "entry_id": "8fffbcae9aa3e654f8830859fb34e7148224ec38",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mādar",
+  "m": "mʾdr",
+  "entry_id": "65c9bb2005eb41c2eb9cca6e39ef801ddddccf0f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mādayān",
+  "m": "mʾdyʾn",
+  "entry_id": "6ae63f96810951fa18233f78962969c07da109be",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "magind",
+  "m": "mgyn(d)",
+  "entry_id": "ba70a7f6011374ff4576b85a3a9343e5fa9598cf",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "māhīg",
+  "m": "mʾhyg",
+  "entry_id": "78ac75a4a38afe1aefc8b6f92c7d323b28e6f23c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "māhīgān",
+  "m": "mʾhygʾn",
+  "entry_id": "6ea04dfc2f43c6ef6e03222a1e10258e6c3aadd3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mahist",
+  "m": "mhyst",
+  "entry_id": "f352fcce47f0eb2bc79f361a8716c8d1218b68b3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "makōg",
+  "m": "mkwg",
+  "entry_id": "9696cb3bb101e607de0f41f5915ebf7f9f3011d7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "man",
+  "m": "mn",
+  "entry_id": "57e3727fd79600db10ad3c178daf7af611df16d4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mānāg",
+  "m": "mʾnʾg",
+  "entry_id": "f326cb4bc8c0ed507ca3191eb089237b8acdb771",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "māndag",
+  "m": "mʾndg",
+  "entry_id": "e7ff59f88a155f771dda4df57efb9f71f83cce0e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "māndan, 1 mān-",
+  "m": "mʾnd",
+  "entry_id": "25a64bb1f29664f16fcc62e20f7ee3d43f9fe090",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mar",
+  "m": "mr",
+  "entry_id": "05d67942b3079bb9f8871dade7a855e0faadd018",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mard",
+  "m": "m(y)rd",
+  "entry_id": "e162cd1a4c901f4e23a4e1cee2aaa70a8ab8f155",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mardōm",
+  "m": "mrdwhm",
+  "entry_id": "f83807d974fffa0c90e3f61f0cb1fe61725ae393",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "marg",
+  "m": "mrg",
+  "entry_id": "1c00eb1d1f664a838b16ff8147808b3063e12079",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mārīg",
+  "m": "mʾryg-",
+  "entry_id": "40a8988ca01255f82f4af37eafbde1ddec78fdad",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "marw",
+  "m": "mrw",
+  "entry_id": "a4c3961ce3358a6229ed5d11b041c482ed6a77dd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "marz",
+  "m": "mrz",
+  "entry_id": "dd5b96f13808844350a91dccc6c2cc46d1d4046d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "marzīdan, marz-",
+  "m": "mrzyst, mrz-",
+  "entry_id": "c0af61d23c14dc2666c1191cd5c2870e422017b1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mašk",
+  "m": "mškbrzyn",
+  "entry_id": "519c2657542bbe6c924c4592095fd85a028dc3de",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "may",
+  "m": "my",
+  "entry_id": "c2d5b5c8ad66ee40df3716dc5e52c8294a1c9c83",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mayān",
+  "m": "myʾn",
+  "entry_id": "0971a17a240592994174d6f8a847e47b1f8f4965",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "māzdēsn",
+  "m": "mʾzdys",
+  "entry_id": "d97ab31ab1087af00fc68c149f8d8309eace7762",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "meh",
+  "m": "mhy, myh",
+  "entry_id": "2014cd430aa78f6dd3a0a2bf9de8d55d2b39e832",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "menīdan, men-",
+  "m": "mn-",
+  "entry_id": "28defa9da307db71773b285616ce714a3d6a2c2d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mēnōg",
+  "m": "mynwg",
+  "entry_id": "3f1709e1f6e2deef94276c1169a2129e33beead7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mēwag",
+  "m": "myw",
+  "entry_id": "58d6bfb3f2d347ad9055b06f3d5bdd245f284127",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mihr",
+  "m": "myhr",
+  "entry_id": "7511ec6f0fff44c548f92519c05f4408da137064",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "morwārīd",
+  "m": "mwrwʾryd",
+  "entry_id": "fe87cdb6f711e79cfbaa24819c0e51addf7f5f9b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "mōy",
+  "m": "mwy",
+  "entry_id": "67d8f72bb996a4242a1701784e9d4fe37e011c47",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "muhr",
+  "m": "mwhr",
+  "entry_id": "0d864e5d39b6e8e3ba4e7db48ba85832713dbd09",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "murdan, mīr-",
+  "m": "mwrd, myr-",
+  "entry_id": "89234d34e35af5a18924864784d97c93e19d188f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "murw",
+  "m": "mwrw",
+  "entry_id": "8d5e487cbec68f904e0b822ea1f67c4ae0ea82e1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "murwāg",
+  "m": "mwrwʾ",
+  "entry_id": "221944486c4bef645ff4167ffdbf321a3cab61bf",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nāf",
+  "m": "nʾp",
+  "entry_id": "0aa698ba1fbfe069d19ed7a13a5700c735a5ad0a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nāmag",
+  "m": "nʾmg",
+  "entry_id": "0cd98c3e2dd9796cc1dd457121dc5e6a6e9c6177",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "namak",
+  "m": "nmyhk",
+  "entry_id": "2dc9df8b0073a21b7691fccb6ca2a9f610515e52",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nar",
+  "m": "nr",
+  "entry_id": "0bc4412bdb8db6502ddae8fa81c652c46072be0b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "narm",
+  "m": "nrm",
+  "entry_id": "f428919c42bd191e13495afe2d4599e36667d552",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nasā",
+  "m": "n(y)sʾh",
+  "entry_id": "28f9f4a870ef446fa781619f8c6d8442c5dea54e",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "naxčīr",
+  "m": "nhcyhr",
+  "entry_id": "d333eb270149c47c57ca37e47b1229f00ff75395",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "naxust",
+  "m": "nxwst",
+  "entry_id": "3474b2d50130fb19882ace5b7a4b54ff39011d11",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nāy",
+  "m": "nʾy",
+  "entry_id": "049597f55b32eb7ca94551a08c0a6d42f1357a97",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nē",
+  "m": "ny",
+  "entry_id": "616af9b209b2930b969dc4f9892a01a44bfcc499",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nēk",
+  "m": "nyk",
+  "entry_id": "9f92e4b8da4926add0a6a9368bdd547373d99d56",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nēkōg",
+  "m": "nyyqww!",
+  "entry_id": "1e87a030be26d50a0dacab0de5a9e6cf82ddeff4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nēm",
+  "m": "-rwc",
+  "entry_id": "281ed2abf1788b4422507839d4026cde90f1fe88",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nērōg",
+  "m": "nyrwg",
+  "entry_id": "c9c317d4a5460e116682b02e8e4ed200bcfe3b5e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nēst",
+  "m": "nyst",
+  "entry_id": "9bdb4153455e9c206c55527b614fb5fa74fc489f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nēzūmān, nēzūmānīg",
+  "m": "nyzwmʾn",
+  "entry_id": "be643cbe36ab5a44b6828ec1db19baa9be1e7203",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nibastan, nibay-",
+  "m": "nbst",
+  "entry_id": "ea508ff8145e7870e30e404cdb2fe26d0249e905",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nibāstan, nibāy-",
+  "m": "nbʾst",
+  "entry_id": "b5751ce9355c42711f9f6e9bd79e1984dcefc56e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nibēg",
+  "m": "nbyg",
+  "entry_id": "38a1466348187e46f4995f627a3a7e171d56cec6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nibištan, nibēs-",
+  "m": "nbyšt, nbys-",
+  "entry_id": "272f1148502777aa294c186b0bf790ea2589ccf4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nīdan, nay-",
+  "m": "nyydn, ny-",
+  "entry_id": "8e6107435cee75aa8e04c4bab4362a2c5bcea931",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nigāh",
+  "m": "ngʾh",
+  "entry_id": "476032561ef5def09af0582057f4a1133183d208",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nigār-",
+  "m": "ngʾr-",
+  "entry_id": "0cc6575f6325620292950d59e8076cc8c4560249",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nihādag",
+  "m": "nyhʾdg",
+  "entry_id": "c1c6b44cbd437d0e1d346931f3c8188a5f8f3a6d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nihādan, nih-",
+  "m": "nyhʾd, nyh-",
+  "entry_id": "ad77145b2746cb8a91a6fa1b32f2304dc537151c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nimūdan, nimāy-",
+  "m": "nmwdn, nmʾy-",
+  "entry_id": "74cb11779d5d25799ebba3395be493665f3743b7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nīš-",
+  "m": "nyyš-ydn",
+  "entry_id": "eea0608f1f19ea1472c1b1dffd634167f11a2331",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nišastan, nišīn-",
+  "m": "nšst, (nšyy-)",
+  "entry_id": "ead889d9fc8aafd22c54819bab3723dcd16dffa2",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nišāstan, nišān-",
+  "m": "nšʾst, (nšʾy-)",
+  "entry_id": "615ac1f732b228bcf74105e5c14f4c85efb75e1f",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nišāyišn",
+  "m": "nšʾy-",
+  "entry_id": "6ce8da6b6faed9c0a8730c5c5cbb41bc502edd62",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nišēm",
+  "m": "nšym",
+  "entry_id": "736fe3d9e57fe33dadfbd04bc0e5605f7c1322de",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "niwāg",
+  "m": "nwʾg",
+  "entry_id": "ceca5e19b4bb541d74b665f06532aae491ba7b8a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nixwār-",
+  "m": "nyxwʾr-",
+  "entry_id": "2a75f325bb9da23dae0e86acdea16be36c1c3baa",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "niyābag",
+  "m": "nyʾbg",
+  "entry_id": "18067349164bf224e9b356b0ff1b69a466eafd1b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "niyāg",
+  "m": "nyʾg",
+  "entry_id": "1c2b84e7ada7214501ad0509e9500fd51829af84",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "niyāz",
+  "m": "nyʾz",
+  "entry_id": "4d558f0ea3922f75e62a0e97ccb15c30269fb1bf",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "niyōxšīdan, niyōš-",
+  "m": "nywš-",
+  "entry_id": "757bfd6cde52645cb1ccfcb7c773ffd10c848c4e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nō",
+  "m": "nwh",
+  "entry_id": "ec86c7760531e205fc03d8720e02bebb17b7110a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "nōg",
+  "m": "nwg",
+  "entry_id": "6faf6c1767eb0c1ff1d23252fd69a13c62fcc26e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ō",
+  "m": "ʾw",
+  "entry_id": "dd2196c0dad616bba0c5ea311dffcfc055b141ad",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōbārdan, ōbār-",
+  "m": "ʾwbʾrd",
+  "entry_id": "5249c6273987e1715e2d2e95c6dda7008966fb0d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōbastan, ōbad-",
+  "m": "ʾwbyst",
+  "entry_id": "9e489c59f698c0a9079364c0fdb8e3a74996441e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōftādan, ōft-",
+  "m": "ʾwptʾd",
+  "entry_id": "95f4c87e00231e0e827b087a3cdb35cf3b29225c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōh",
+  "m": "ʾwh",
+  "entry_id": "810534517c75bc20e528b217935f5dfa6a322333",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Ohrmazd",
+  "m": "ʾwhrm(y)zd",
+  "entry_id": "ffff0b3f50e91c0c5fefc803b0ddda64fb0c11ef",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "-ōmand",
+  "m": "-wmnd",
+  "entry_id": "5424e2e2d54c4cfed12667a01c309f307a60190b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōrōn",
+  "m": "ʾwrwn",
+  "entry_id": "4f2a087e83a3fcd8fabee5fa6b2724f47034b610",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōstīgān",
+  "m": "hwstygʾn",
+  "entry_id": "ae66dec212b7fed93629a7febe836cb460c20f01",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōšbām",
+  "m": "ʾwšybʾm",
+  "entry_id": "025bd8c2c3a137c7f4e80638e51d99730f19b497",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōšmurdan, ōšmār-",
+  "m": "ʾ(w)šmʾr-",
+  "entry_id": "2e84e1f48eeb903f288a6e09eed7eb7a0444a5d8",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "owōn",
+  "m": "ʾʾwn",
+  "entry_id": "5e9e40683fb44bc874ddcf3aed02ebe07b1b0629",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōy",
+  "m": "ʾwy",
+  "entry_id": "b4a2e880e72be512d273496200436804a0d9fc1b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ōzadan, ōzan-",
+  "m": "ʾwzdn, ʾwzn-",
+  "entry_id": "f36ed3ae7bf26f838a4cfc3d103f61895f8a57dc",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pad",
+  "m": "pd",
+  "entry_id": "5952ae18b854496d99b3a760f2ce6598404301fc",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pad-",
+  "m": "*pd-",
+  "entry_id": "c36741316b3f06e5e1059b76e49ff8684f10f29b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pādan, pāy-",
+  "m": "pʾd, pʾy-",
+  "entry_id": "084c6e7c9c067810ffc0d7483baef35d1742898b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pādāšn",
+  "m": "pʾdʾšyn",
+  "entry_id": "b50b3fe6d00d984cfd39a089396d96bf4399cfd2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pādēz",
+  "m": "pʾdyz",
+  "entry_id": "7d9f2bbc4945ea372780006bb232b21b64581f1c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pādifrāh",
+  "m": "pʾdyprʾh",
+  "entry_id": "48f2ab6e47ccbf9b2745d6bc6b4d9911cec4e398",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "padīrag",
+  "m": "pdyrg",
+  "entry_id": "a1575e5dbd1ed6dd02cf7517fd865bce751d9119",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "padīriftan, padīr-",
+  "m": "pdyr-yptn",
+  "entry_id": "14f7d7a522f1ebd97969a5860886ae284b66351f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "padisāy",
+  "m": "pdysʾy",
+  "entry_id": "84dcb99d62bc549d779b0ffab15fb85fc086b23b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "padiš",
+  "m": "pdyš",
+  "entry_id": "26400097954fbdfcd999152a9e28b05d11ea5fa2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pādixšā",
+  "m": "pʾdxšʾy",
+  "entry_id": "3808f9f212053865a058cd5c13b9acaa474ea81f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pād-rōzag",
+  "m": "pʾdrwcg",
+  "entry_id": "d1f9c9f25f359a8355911033c54c39df7ef0d5f8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pahikaftan, pahikaf-",
+  "m": "phykf-",
+  "entry_id": "1f33be1124fb3ea06223bdf11e9fdfc83ea605ac",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pahikar",
+  "m": "phykr",
+  "entry_id": "c42b61eb17962ebdee2cbb6648a43227f8998812",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pahikār",
+  "m": "phykʾʾr",
+  "entry_id": "bad7d04b4cb7b619cb373351adc72080853d5135",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pahrēxtan, pahrēz-",
+  "m": "phryz-",
+  "entry_id": "13c8abe163872f9a582cbcc481fb7120872da6ff",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pahrēxtan, pahrēz-",
+  "m": "(phrystn), phryz-",
+  "entry_id": "b17d86d5ed2352b140f8564198c0fc844b98bf1f",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pānag",
+  "m": "pʾng",
+  "entry_id": "8ec7f2f4d6bfd4bb1b6ddf07324b9bff24524765",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pānzdah",
+  "m": "pʾnzdh",
+  "entry_id": "2cda55000ed418011cee60c13168af7c8f80560a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pārag",
+  "m": "pʾrg",
+  "entry_id": "7684bd270913d6c469418b58db96d8e64712161f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pardaxtan, pardaz-",
+  "m": "prdxt",
+  "entry_id": "abbc555dc9586e06b7bdc1098c0b6e0ad21fd80a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "parīg",
+  "m": "pryg",
+  "entry_id": "64d43c8a80f142e2b78993996cc8d9953ab8fa54",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "parisp",
+  "m": "prysp",
+  "entry_id": "fcddae11dbb0246355ed99a2681b038a29dcb531",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paristīdan, parist-",
+  "m": "pryst-",
+  "entry_id": "10f3cba150cc2f291d23a48d55f95b52ff038c8f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "parnagān",
+  "m": "prngʾn",
+  "entry_id": "834b39329eb601d7e2ca2fa7ebc7512cde4d97f7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "parr",
+  "m": "pr",
+  "entry_id": "0399672bf423bc22bbce34e0834a1440f438c579",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "parrōn",
+  "m": "prwn",
+  "entry_id": "543d8fa2f206e6bf6ae8532e5d33425dd75757cf",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "parrwar",
+  "m": "prwr",
+  "entry_id": "c8781b45fad90f0644b32d269e4cb9dd477d157e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "parwānag",
+  "m": "prwʾng",
+  "entry_id": "4478e480d6772f03afb5f0a205f7458af5e96621",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "parwardan, parwar-",
+  "m": "prwrdn",
+  "entry_id": "3ece7f8e85b6771e89dd5238c14c0fa29ead8a7b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "parzīn",
+  "m": "prcyn",
+  "entry_id": "67730d9bb612050041b985a0af84d30cc055a02d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pāsbān",
+  "m": "pʾsbʾn",
+  "entry_id": "f605635eebae256b34896fb7c014da1be204a699",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "passandīdan, passand-",
+  "m": "psynd-",
+  "entry_id": "5e23b5def797d5855f4d26a2a688728497b1ea31",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "passāxtan, passāz-",
+  "m": "psʾxt, psʾc-",
+  "entry_id": "c388df1f76373879937bd1584c02e9a4490e792e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "passazag",
+  "m": "pscg",
+  "entry_id": "d78a2218176da82ea57e8657d942e25354a2194a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "passox",
+  "m": "pswx",
+  "entry_id": "0d35ac566be9fc15b5e1b62788dfecd940ccb7ee",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pattūdan, pattāy-",
+  "m": "ptʾy-",
+  "entry_id": "6b8c505945d1fedd96428d256895d0a8870366e2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pay",
+  "m": "pyy",
+  "entry_id": "e94c3bd789c86b4e8dfa7fe96f5493546afd6036",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pāy",
+  "m": "pʾy",
+  "entry_id": "ef1902e1e7dc6c0631cf1bfa0eb3e355e26bbd34",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "payādag",
+  "m": "pyʾdg",
+  "entry_id": "22c143d59d7ff6453b5c7a73889d72c32ef75b5a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paydāg",
+  "m": "pydʾg",
+  "entry_id": "9851ab80bae550afd2584591e1792a23abf9487a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paydāgēnīdan, paydāgēn-",
+  "m": "pydʾgynyd",
+  "entry_id": "445d27174cfcc71d5a7cde1f8c4b6018e26b5568",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paygām",
+  "m": "pygʾm",
+  "entry_id": "bf5d25802b326e53693a93bed50d58adb155438c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pāygōs",
+  "m": "pʾygws",
+  "entry_id": "0e9df9a63d20f6237e9f63a88c0e66817dee19ed",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paymān",
+  "m": "pymʾn",
+  "entry_id": "2cff7d54e4053a1e52f6283da1ebe84ef2582d6d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paymōg",
+  "m": "pymwg",
+  "entry_id": "c75e55558b20c8aae8bba492196a7e1de088cff8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paymōxtan, paymōz-",
+  "m": "pymwxt, pymwc-",
+  "entry_id": "86a974f9842cd54a13b2ee0cede17e4c3790868b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paymōzan",
+  "m": "pymwcn",
+  "entry_id": "b519ad89abd6482b35e4dc049c5980f3d99ceb6d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "payrāstan, payrāy-",
+  "m": "pyrʾst, pyrʾy-",
+  "entry_id": "1b81907c75462036dc943bc8946a5bb72f969e1a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "payrāyag",
+  "m": "pyrʾyg",
+  "entry_id": "3cf391cfb737c5072226a5d76dfa07bcc361a1d9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paywastan, paywand-",
+  "m": "pywst, (pywyn-)",
+  "entry_id": "6f7840621dc6b4d726dca1ef81e1fb8ad7c9e9c3",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "paywāz-",
+  "m": "pywʾz-",
+  "entry_id": "69d6dcdd085aad2706fe1c9640ea4fab54e79adb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pāzen",
+  "m": "pʾcn",
+  "entry_id": "7f893fcd28a07eb02bba5754080aafc0767d2b7f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pērāmōn",
+  "m": "pyrʾmwn",
+  "entry_id": "6e6776661de0ef09885c7ba36d1b78a28a04a463",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pērōz",
+  "m": "pyrwz",
+  "entry_id": "b56ca9293a39cac8282ac26427fd1eb91be33a7a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pēšār",
+  "m": "pyšʾr",
+  "entry_id": "a8e84f8d1e4ee7718063e69bec23ce11c2ba874f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pēšōbāy",
+  "m": "pyšwbʾy",
+  "entry_id": "32c0a5c6beeb9496513c7f38517c43fbb82296da",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "petyārag",
+  "m": "ptyʾr",
+  "entry_id": "c388fadd38a509d894e9cd9c89ba75891ff81909",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pid",
+  "m": "pyd",
+  "entry_id": "1e0d2c3a8500be49d987d298cb851e1de67d8332",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pidar",
+  "m": "pydr",
+  "entry_id": "53d48c5538403104159fde81f16a749b4bfc416a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pīl",
+  "m": "pyl",
+  "entry_id": "7f53d0e6428845f30f67ab63ee25ef11129129da",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pillagān",
+  "m": "pylg",
+  "entry_id": "6b3ff84cb809af2fe4299b0c227d31a6001d4749",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "piring",
+  "m": "pryng",
+  "entry_id": "d19c1b2c7fd15919308e13e0e17ec023ea36b28f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pōlāwad",
+  "m": "pwlʾwd",
+  "entry_id": "4128fc9f0cb55531cdf15be4070b03d6e866b27c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "poxtan, paz-",
+  "m": "pwxtn",
+  "entry_id": "a368d903a4e290d13357a4105bc1c9125e09496a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "purr",
+  "m": "pwr",
+  "entry_id": "1abc2ca37823f2478d88d1e0602584ec8b646ff6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pursīdan, purs-",
+  "m": "pwrs-ydn",
+  "entry_id": "b6c492704a25a5a808e3d840d2217b86da8b6226",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "pus",
+  "m": "pwsr",
+  "entry_id": "75b419d5d154514bafc4df5443cec4c94292338b",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "rabih",
+  "m": "rbyh",
+  "entry_id": "f07b7a5f50ef8bb927926e2a4f6cfb270ddbf0af",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "radag",
+  "m": "rdg",
+  "entry_id": "a21b29a7ffc847176a7a7ab234b67855b3fc4fea",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "raftan, raw-",
+  "m": "rptn, rw-",
+  "entry_id": "8d8c2b3c4b68cdb55018382f86e7efdbf81fffb4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rag",
+  "m": "rg",
+  "entry_id": "96bf16cb2228255276c751bf7d625c4c7df363d9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rah",
+  "m": "rh(y)",
+  "entry_id": "eca3fa6d59e623f0af317a02f64965d6cfd28a04",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāh",
+  "m": "rʾh",
+  "entry_id": "c2621fb5c2384ddc3cee27e876a4790573a30eb9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rahīg",
+  "m": "rhyg",
+  "entry_id": "894d491398bd33de0062f1d788e79191e0a2d41d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rām",
+  "m": "rʾm",
+  "entry_id": "932b232542c04c7822383d1c11c6821bceeed888",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāmēnīdan, rāmēn-",
+  "m": "rʾmyn-",
+  "entry_id": "94ff4cbf5bfc6c83f6dac5af6b8f78fb67e06bd7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāmišn",
+  "m": "rʾmyšn",
+  "entry_id": "8920461d273a0b1343e6645e3bc08f1d7737912d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rang",
+  "m": "rng",
+  "entry_id": "4c2af60aaf39daecd6fa7c8ac678c75053fe8f75",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rasīdan, ras-",
+  "m": "rs-ydn",
+  "entry_id": "b0c09f87fefd307fac32cb892ac5559defe4daad",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāst",
+  "m": "rʾst",
+  "entry_id": "78ea08ae24f35d73f5d2f79aaa82d1043a2c0eac",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Rašn",
+  "m": "ršn",
+  "entry_id": "374fd96adc9329435553e5745f6939c5e8e9d13f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāy",
+  "m": "rʾy",
+  "entry_id": "642b2cba0230bca96cdb0d22fc4a417a69d43a83",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāyēnāg",
+  "m": "rʾynʾg",
+  "entry_id": "65a483e926cf27550ae93e058e6a9f6fa2338b59",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāyēnīdan, rāyēn-",
+  "m": "rʾyn-ydn",
+  "entry_id": "f16be6d1613a27d60108d096e6398a1b224f71bb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāyēnīdārīh",
+  "m": "rʾynydʾryh",
+  "entry_id": "a624e867786a3f7cb8e41488eebf84a6b774b4ed",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "raz",
+  "m": "rz",
+  "entry_id": "baa68bb5381588172ff602b7b2402507bb3cb68a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāz",
+  "m": "rʾz",
+  "entry_id": "662682e79bc86401797a812d1fc33f1d1336ab1f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rāz-kirrōg",
+  "m": "rʾz qrwg",
+  "entry_id": "4d9db50648390ed3427ecd6abaaf6df5efaef555",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "razm",
+  "m": "rzm",
+  "entry_id": "8b2df1cd0b67c30c47b112f7139237b24b423c8d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "razūr",
+  "m": "rzwr",
+  "entry_id": "582fdc46274c95a80a7449ec882b520948138764",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rēm",
+  "m": "rym",
+  "entry_id": "08108b07ddc9cc296e65ea8357788e9bdebccc18",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rēman",
+  "m": "rymn",
+  "entry_id": "5914167f69abf9b2236d030b18474c93b359d68c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rēxtan, rēz-",
+  "m": "ryz-",
+  "entry_id": "5ac759e3b591d9fd9bbadfab530409d56faf3ecc",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rist",
+  "m": "ryst",
+  "entry_id": "d0f9840c89c02158e278bfb22302c75ac6ec792c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rist-āxēz",
+  "m": "rystʾhyz",
+  "entry_id": "4bc1ab999a214126e176ecc895401fa6e987b9c5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōd",
+  "m": "rwd",
+  "entry_id": "e9da2298d83c4d1603db4375d1e99ebba97ad843",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōn",
+  "m": "rwn",
+  "entry_id": "7684650c92f67566e5e5fec255e28edd3f198985",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōšn",
+  "m": "rwšn",
+  "entry_id": "e3e33f0afa88a221aa3ee31d6ccdf7cac5ab7b54",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōšn",
+  "m": "-ygr)",
+  "entry_id": "a9fe9b3dfa0bf50d121ae40ffe4094282bfafa5b",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōy",
+  "m": "rwy",
+  "entry_id": "a9e8d0ad4a3d7872065f09aa3fe0100997c725ac",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōy",
+  "m": "rwy",
+  "entry_id": "220c5e58283afc789643380e1c87f29957778768",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōyēn",
+  "m": "rwyn",
+  "entry_id": "dc86fe22d8c402db9ddc9bf7ad6e7ef3ef9d2dd6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōz",
+  "m": "rwc/z",
+  "entry_id": "5117db70e310ad09b4d946d0aac6a03f3231ec3e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōzag",
+  "m": "rwcg",
+  "entry_id": "b7d169d255c83703223fe6b10530f78daff6ece6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rōzēnīdan, rōzēn-",
+  "m": "rwcyn-",
+  "entry_id": "72e8071211eb021f00a6e5d6c4151f3f0ce12028",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rubūdan, rubāy-",
+  "m": "rbwdn, rbʾy-",
+  "entry_id": "587e4fa6772103e68e0f49b4584f389c3767b058",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "rustan, rōy-",
+  "m": "rwst, rwy-",
+  "entry_id": "4a6a8937780baa5f575433aabfd8e5a61277aa34",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ruwān",
+  "m": "rwʾn",
+  "entry_id": "994c65feb505e68e5a084693afea152e799b8de4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ruzd",
+  "m": "rwzd",
+  "entry_id": "26762c4ad890627ac8653ab3083e4ceb9baf7d96",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sad",
+  "m": "sd",
+  "entry_id": "797b7ecb84027b62bdcf4c56fcc0ad8dc1ddc390",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Sadwēs",
+  "m": "sdwys",
+  "entry_id": "4cc0c573e2c69b23f62b3e4a8243a205d83a58a2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sagēn",
+  "m": "sygyn",
+  "entry_id": "4fd889cc86c2b5dd35e03730e99cca22ebc42011",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sahīg",
+  "m": "shyg",
+  "entry_id": "cb52e70decbf0f01fa933a5c092c928c6af0ec46",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sālār",
+  "m": "sʾlʾr, sʾrʾr",
+  "entry_id": "a5166b1da031386f599536fb7a0d6fa6b27d16d3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sāmān",
+  "m": "-wmnd",
+  "entry_id": "a15d7b0cadc8e6b4082fdade9ebd83b6af7b9138",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sar",
+  "m": "sr",
+  "entry_id": "7f94e1313780f0780e0ec9cd181ecc71db50ce52",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sard",
+  "m": "srd",
+  "entry_id": "2b69fbe712d95f0483b8b19268415a3964abcc7a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sarw",
+  "m": "srw",
+  "entry_id": "82fefdfbc61554494993641e07a69da1dd6ccb3f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "saxwan",
+  "m": "sxwn",
+  "entry_id": "caa49654f3c90ba946a7bf9207f6db07b46dbba3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sāyag",
+  "m": "sʾyg",
+  "entry_id": "3e566c59394ec42027a6a669ba689db878d9dc8c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "saz-",
+  "m": "sz-",
+  "entry_id": "ca52e50daa3ff229a5d6c9016738df2eb669ca1b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "se",
+  "m": "sh",
+  "entry_id": "e23e50684a8ad4b6ac455674dc72196e8b40724a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sēzdah",
+  "m": "syzdh",
+  "entry_id": "08dd4f0f75a55dbeee3325b148f420df7588e3c5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sidīg",
+  "m": "sdyg",
+  "entry_id": "32a9d4fe32578cafb2475645f823af3d4f846512",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sīh",
+  "m": "syh",
+  "entry_id": "a48fa39af1f4412612114dbaff833504e52515f0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sōgand",
+  "m": "swgnd",
+  "entry_id": "f51da2e8a9571f64bfe46da1a8bf6e0c9617d8a9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sōxtan, sōz-",
+  "m": "swxt, swc-",
+  "entry_id": "0627da1d8b8efdd7e5f15ae76e9bfede2d852422",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sōzāg",
+  "m": "swcʾgyn",
+  "entry_id": "8128e99e51f2a49c9e9b339c8e9bddade38f515a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "spar",
+  "m": "spr",
+  "entry_id": "b2545bf7036072cb5cf3fe4f853d20dd3bbf0e00",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "spās",
+  "m": "ʾs-, spʾs",
+  "entry_id": "b21d50fbacf1356cbddac6ea795768330529bfeb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "spaxr",
+  "m": "spxr",
+  "entry_id": "bc4355780b58c9c4404cc745a5e09621a5958ce8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "spēd",
+  "m": "spyd",
+  "entry_id": "46ccd24de93c87a3151ab03bc8315cc195af68e7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "spīg",
+  "m": "spyg",
+  "entry_id": "0df90f3d8b595176c23e6f6a58c48b2d3ea5cb46",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "spīz-",
+  "m": "spyxtn, spyz-",
+  "entry_id": "f9867da12424821d4dceb5432cdb0a2473a216d9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "spōxtan, spōz-",
+  "m": "spwxt",
+  "entry_id": "12e6443e312db85a0eb4f9a3c4a81bfe6d70e6a7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sprahm",
+  "m": "sprhm(g)",
+  "entry_id": "e9a6049ae7d82a57f8b40f014f6b217db414ff36",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "srōd",
+  "m": "srwd",
+  "entry_id": "d10ef07435137a13796fb34aada9d6e6e7d111ae",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Srōš",
+  "m": "srwš",
+  "entry_id": "a7bd4fb9b0c836b2ff96789b82b54a355fc2f930",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "srūdan, srāy-",
+  "m": "srʾy-",
+  "entry_id": "fc3a26422aad13f7866473effa50dad3bb9a03f6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "stabr",
+  "m": "stbr",
+  "entry_id": "e4fe7db2d762d82e5996fdb3d31cb05a8b5cdc9d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "stadan, stān-",
+  "m": "std, stʾn-",
+  "entry_id": "d4482f24e7cd89f4e6d07f078113d672566669c2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "staft",
+  "m": "stpt",
+  "entry_id": "6b9f5e117f38f32df990bc72dfeada347ac47205",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "stambag",
+  "m": "stmbg",
+  "entry_id": "a05d008fe0696b2b73452359a237d5ae05491151",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "stārag",
+  "m": "stʾrg",
+  "entry_id": "145e61594c43ee8a41e4c5d6f0177a6429a97db1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "stāyīdan",
+  "m": "stʾyd",
+  "entry_id": "326493df00a70c445194c99bbd089d1ca54f30df",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "stēzag",
+  "m": "styz-",
+  "entry_id": "65b0589253d59d409e0e74fc7bb142ea4dbf4b98",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "stūdan, stāy-",
+  "m": "stwd, stʾy",
+  "entry_id": "e891085e5328d9d849c53e0024b6a54e23080f08",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "stūn",
+  "m": "stwn",
+  "entry_id": "2c7dcba6e98df543e445a1f961b7cac2f8c39385",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sūd",
+  "m": "swd",
+  "entry_id": "df6b8820a687f6d7dea2a424aa8f5c1bed08d0a2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sūr",
+  "m": "swr",
+  "entry_id": "d76ba5fc1f948fc3e7e5fab0fad0473819b71813",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "suy",
+  "m": "swy-",
+  "entry_id": "3d55fab9c6d21d2e2f945d15beb87c0f7593d765",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šab",
+  "m": "šb",
+  "entry_id": "7ce523c5475b7e1716772f2a0b254b0a07c192d9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šād",
+  "m": "šʾd",
+  "entry_id": "f789946095cecbb49047ca115cf7f59710b18f50",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šafšēr",
+  "m": "šfšyr",
+  "entry_id": "b084f15da4e3491cd3dbb84bbd29bb76eedd0c6d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šagr",
+  "m": "šgr",
+  "entry_id": "c00213b25408d3af6a795a69240a36fb71d11658",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šāh",
+  "m": "šʾh",
+  "entry_id": "66bf3836d380dc9a262db943ac9c7e0482dc4c6a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "sāhīgān",
+  "m": "sʾhygʾn",
+  "entry_id": "7c11e1185e178a4d15dd80ed1a994bff0d5aa5d0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šahr",
+  "m": "šhr",
+  "entry_id": "191fe14fa9f4d9262a2282ed8a4a20054e0d10c3",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "šahryār",
+  "m": "šhryʾr",
+  "entry_id": "6bee1779709320a60651fb1fa51a51600e102acf",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šakar",
+  "m": "šqr",
+  "entry_id": "3df7be3a3aa0e27af34e3cb073443d8e46e469a8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šarm",
+  "m": "šrm",
+  "entry_id": "920a68c0e24f41aed05452334f9d12bdbe627b96",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šast",
+  "m": "šst",
+  "entry_id": "f648a9be791de0a3e9027946b9e8ea34d4a9bd8a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šaš",
+  "m": "šš",
+  "entry_id": "6784777ccd9b534c29fdf6b3eb811775b76b0db6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šāyistan, šāy-",
+  "m": "šʾy-",
+  "entry_id": "d747904b8e3f33dbb83a54c5d8289a569403850d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šāzdah",
+  "m": "šʾzdh",
+  "entry_id": "74e143599b56e3e2ac5fb007a5cba4041d6c665b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šēb-",
+  "m": "šyb",
+  "entry_id": "2f759288b01cd2a2648ebbbf7b7e359090244925",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šīr",
+  "m": "šyyr",
+  "entry_id": "870a99d773a19db016d18d94fae50fecb177682d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šīrēn",
+  "m": "šyryn",
+  "entry_id": "9a7362a9807547ccda639db9c0528c9773706783",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "škāftan, škāf-",
+  "m": "skʾpt",
+  "entry_id": "cfea7aa578bff72a93166b5b37bd664c537bcb7a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "škarwīdan, škarw-",
+  "m": "škrw-st",
+  "entry_id": "1656d6597bce2e51f12b1241b5b08fcd06fe3637",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "škastan, šken-",
+  "m": "škn-",
+  "entry_id": "cd13af01414d88eb42b86e9fae53be02bf3255ee",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "škōh",
+  "m": "škwh",
+  "entry_id": "86778fb469e56c4647fcba842ea6371bf0d50703",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šnāxtan, šnās-",
+  "m": "šnʾxtn, šnʾs-",
+  "entry_id": "d4bb2ea473effd2acab8784c43e515377d204f2b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šnāzīdan, šnāz-",
+  "m": "šnʾz-",
+  "entry_id": "1d3c9bda010e6a286f5588e759b79146989280ef",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šnōhr",
+  "m": "šnwhr",
+  "entry_id": "71fc561c262df9171aaa9eab48c206fc445063a0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šnōmag",
+  "m": "šnwm-",
+  "entry_id": "60e39076ac39fd9a256fa6d21b5d4ab9218b03af",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šnūg",
+  "m": "šnwg",
+  "entry_id": "ffe8c081853403c294b1cd267ca8cda040711d91",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šudan, šaw-",
+  "m": "šwdn, šw-",
+  "entry_id": "d9251825e7274bb2b6b37a082fc4a77729df47f6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "šustan, šōy-",
+  "m": "šwst, šwy-",
+  "entry_id": "39edc5ed25304937cdc9e29df70e6229bc9c3d0a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tāg",
+  "m": "tʾg",
+  "entry_id": "f221c2a593c7d707b87347393b6aa641d7d6b78f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tagarg",
+  "m": "tgrg",
+  "entry_id": "afa9f3677887227665f68ca719d35a3be909165a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tanīgard",
+  "m": "tnygyrd",
+  "entry_id": "ed0c170c709312fc3b40eb49065f0aa64007fd9a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tanīhā",
+  "m": "tnyhʾ",
+  "entry_id": "ae6994168f9999c98eabc3af6c6f621edc3d37da",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tanūr",
+  "m": "tnwr",
+  "entry_id": "46523d82ecaf833dfed1f1a994aea6465b359cd6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tar",
+  "m": "tr",
+  "entry_id": "6821756c86e26cc4ef4f02ed4f5a88d9d9ac8ef5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tār",
+  "m": "tʾr",
+  "entry_id": "c00fe4bad18722fa0a04d05c6342db7ddf548b87",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "targumān",
+  "m": "trgwmʾn",
+  "entry_id": "c7961cae64f08282420a4e96cb559076506ee660",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tārīg",
+  "m": "tʾryg",
+  "entry_id": "d727248b5740ca7f5fcde9b5cb47a07696ed9f02",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tars",
+  "m": "trs",
+  "entry_id": "9abb28bbcf0cf1a2dc1f11691dfe5fbd7aa9ba10",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tarsāg",
+  "m": "trsʾg",
+  "entry_id": "a09540f2d9421b2d6e2ca016ae802d90e3f85f7b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tarwēnīdan, tarwēn-",
+  "m": "trw-",
+  "entry_id": "d03c9b236aad8043a0c6ac11b151c1e82b6e7329",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "taxtan, taz-",
+  "m": "txtn, tz-",
+  "entry_id": "c3fb7fb0af9ae9ac0a43026ed57b6362b71d1f5e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tāxtan, tāz-",
+  "m": "tʾc-",
+  "entry_id": "748540fb9f57110a5c34e08fb76456c3f53fd2be",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tēmār",
+  "m": "tymʾr",
+  "entry_id": "bccd1cb710c550633171d3a038511a41b5fcf5a9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tēz",
+  "m": "tyz",
+  "entry_id": "105e9e53e88ce114ee240ddb720a69facdbac939",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tigr",
+  "m": "tygr",
+  "entry_id": "39dae1aa25a8c604608634b78e909b21fce4200d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Tīr",
+  "m": "tyr",
+  "entry_id": "5ac4a107a49af6fe292160f1974a3bed44a2f131",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tis",
+  "m": "-yc",
+  "entry_id": "ef63f5a3cc4214065b57ff9fc75a978259687b34",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tišnag",
+  "m": "tyšng",
+  "entry_id": "0d507f8ce7613d84a45d02958141192512e4cb33",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tō",
+  "m": "tw",
+  "entry_id": "04c17dfb4f2b28fd9b1404be85f9893011006e32",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tōhm",
+  "m": "twhm, -g",
+  "entry_id": "6360dcab7c2428306974ae65ece732fea20cf051",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tom",
+  "m": "tm",
+  "entry_id": "191a57a9989b1ed62fcf414b2a77fa71402a6a64",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tōxtan, tōz-",
+  "m": "twz-",
+  "entry_id": "7b5ce429980a21627c2b66160f67c2271b95ce5e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tuhīg",
+  "m": "twhyg",
+  "entry_id": "24fc63f6cabb978a3ade7b79f4ad50932a372ef7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tuwān",
+  "m": "twʾn",
+  "entry_id": "16e8f13159f7d7e5903bbc0bf8440da1c235071f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "tuxšāg",
+  "m": "twxšʾg",
+  "entry_id": "f40a2e027ef91e281c0023d165828d5d7964590d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "u-",
+  "m": "ʾw-",
+  "entry_id": "01d09980d8a3a281346b4330d323a3f03989c4db",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ud",
+  "m": "ʾwd",
+  "entry_id": "8b2ad0edae21f9cd360cba69cb5bcc1af815a362",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "ul",
+  "m": "ʾwl",
+  "entry_id": "d589ba3231b0be7c86ce334cf3b34b775c7b6507",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "urwāhm",
+  "m": "ʾwrwʾhm-",
+  "entry_id": "6ed94233f7309eeb78d7c2849c23604c9f313c3f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "urwar",
+  "m": "ʾwrwr",
+  "entry_id": "638872ce81c2eec8ecdeaabd017e5691b503fbb9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "uzdehīg",
+  "m": "ʾwzdh",
+  "entry_id": "df3316149b54c315b3e3239841f3aca1faf1d008",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "uzdēs",
+  "m": "ʾwzdys",
+  "entry_id": "c95c251cb96af2c5b42d29791005ff39c31ea932",
+  "has_paren": false,
+  "n_M_forms": 3
+ },
+ {
+  "trc": "uzīdan",
+  "m": "ʾwzyd, ʾwzyh-",
+  "entry_id": "74fe51b3437319785d49fd23593f2b44e272687c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "uzwān",
+  "m": "zwʾn",
+  "entry_id": "212688366f480e027fd6435efd7a94a104fb9173",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "uzwārdan, uzwār-",
+  "m": "zwʾrdn",
+  "entry_id": "34ed6dc3f58651034a22ea299e8890952eff5352",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wābar",
+  "m": "wʾbr",
+  "entry_id": "db0d4f560a52772bc8a87eee1260bf82d99c3316",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wābarīgān",
+  "m": "wʾbrygʾn",
+  "entry_id": "cc2e2e88229fe30a33a65ade88cbf2c9cd3c906e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wad",
+  "m": "wd",
+  "entry_id": "e75c5b1f5ccae186fa171380996635f5ba13addc",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wād",
+  "m": "wʾd",
+  "entry_id": "1ce8ff065e0e736cb03f9aae43e10e569052a731",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wad-dil",
+  "m": "wddyl",
+  "entry_id": "ba234473038575ac98e187538e07e052849ea28a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wafr",
+  "m": "wpr",
+  "entry_id": "22122c4943004b0a72bc1d607ed81b32da75995c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wahāg",
+  "m": "whʾg",
+  "entry_id": "411b9409b593dd2dce9bf61d9276b678afd1c15d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wahār",
+  "m": "whʾr",
+  "entry_id": "9a1f150c60e1b649fa26784dd828ceefbe96dbdb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wahīg",
+  "m": "whyg",
+  "entry_id": "2d34517c95f8e36969fe1abb64a93ba3a9cea5cd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wahišt",
+  "m": "whyšt",
+  "entry_id": "c8959e53abf2af82b223264d63a68fd4841b209a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Wahman",
+  "m": "whmn",
+  "entry_id": "ba08d8c41ca274f777afbc803d9beb107aac148f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wahmān",
+  "m": "ʾwʾhmʾn",
+  "entry_id": "f0e16f8d93af17f0159c072647c7120bdc475191",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "Wahrām",
+  "m": "whrʾm",
+  "entry_id": "e5ad83755c909b20bd4539b0606e4b92b7341740",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wānīdan, wān-",
+  "m": "wʾn-yst",
+  "entry_id": "be486e747844c061adb6a389b744c099c3a03971",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wany",
+  "m": "wny",
+  "entry_id": "a2a41ba6ae5b3a8b3088b67356108e938077580a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wanyūdīh",
+  "m": "wny(b)wdyh",
+  "entry_id": "af3ce8a238f0c0c87d82a44bf83216eb2209c827",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "war",
+  "m": "wr",
+  "entry_id": "267a5e2911d8c3cd6c76991965fa918691fd779e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wārān",
+  "m": "wʾrʾn",
+  "entry_id": "a0b747953070870c974c7dc8b1672a8fcb7fc932",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wardag",
+  "m": "wrdg",
+  "entry_id": "500911aa550355b222363f6904bbb4075c9f2e74",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wardišn",
+  "m": "wrdyšn",
+  "entry_id": "3caf455d58bd4a34421d3a53afab338501e6c575",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wārīdan, wār-",
+  "m": "wʾr-yst",
+  "entry_id": "46b6d66ae7a861797fde47f3a6dff115c967beef",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "warrag",
+  "m": "wrg",
+  "entry_id": "a948f0cc3557a5c978fb39adf6ad5e2b19cf8b80",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "warz",
+  "m": "wrz",
+  "entry_id": "48fc135a69917aabe724b3a2c180a936c85e0aaa",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "warz",
+  "m": "wrc/z",
+  "entry_id": "5ee06a910df76e8823561e7ec4344fc6b8bb1f05",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "warzāwand",
+  "m": "wrcʾwynd",
+  "entry_id": "982811597cfb8d93dd5044eb50ba717e707cc152",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "warzīgar",
+  "m": "wrzygr",
+  "entry_id": "c248828273b4f4709f2d71326263ac40546f7ba5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "waštan, ward-",
+  "m": "wštn, wrd-",
+  "entry_id": "27fa0812da3ca2600993cf8e73cfa7cfee4ca44d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wattar",
+  "m": "wtr",
+  "entry_id": "8e6455b62960657e8df1493f061d68a6c83b1d7a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wāy",
+  "m": "wʾy",
+  "entry_id": "77ffb98b796e59dd4314b151ddcf0797850e5755",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "1 wāy-",
+  "m": "wʾy-",
+  "entry_id": "e7db1ae6024cbb395e0c42f73808c24a467861ea",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wayōdagān",
+  "m": "*wywdgʾn",
+  "entry_id": "45b405bcc706d4de6e9e157b85806158b2851ab2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wāzār",
+  "m": "wʾcʾr-",
+  "entry_id": "74f4c47e1cbd5f2fe90cb225f339b49a4e4b0b28",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wāzāragān",
+  "m": "wʾcʾrgʾn",
+  "entry_id": "74570b9dfff6b9d410f1fc0a1b51154a3794bab0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "weh",
+  "m": "why, wyh",
+  "entry_id": "c7b4351e2bb320ea7a0b30fa83db9127f2e864c0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wēhm",
+  "m": "wyhm",
+  "entry_id": "257b88b30f560295231fbf9d9266da00742f5d7d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wēmār",
+  "m": "wymʾr",
+  "entry_id": "769338043317a3714eaaa6965b2e80d68a53e83c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wēnāg",
+  "m": "wynʾg",
+  "entry_id": "6af53914c5645c8d0b1d07dc005216e1d6979040",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wēnīg",
+  "m": "wynyg",
+  "entry_id": "4c91ceb0961043dd8a9facae586966f676dc828a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "widarag",
+  "m": "wdr",
+  "entry_id": "608212bf08cc44e5f4e033c0705f55fb8af39474",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "widardan, wider-",
+  "m": "wd(y)r-",
+  "entry_id": "2cdf859b1e7e02e7b6def33f3e886dccf688407b",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "widārdan, widār-",
+  "m": "wydʾr-",
+  "entry_id": "2e7c5a83bd96cb35ea61d0b4af93ba39c872fb37",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "widimušt",
+  "m": "wd(y)mwšt",
+  "entry_id": "a1bd7aab84f3ac293d60f070aaefaf9aed9c858b",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wigrādan, wigrās-",
+  "m": "wygrʾd, wygrʾs-",
+  "entry_id": "b0babc79388711c6a4c1a58461fc4cf3af0b39bd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wihān",
+  "m": "whʾng",
+  "entry_id": "d6d01e220c425f80a5a54d0969006c9bf5d314e1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wihēz-",
+  "m": "whyz-",
+  "entry_id": "61d69013f4f0f0142055e0523b606209621af21a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wimēhgen",
+  "m": "wymyh-",
+  "entry_id": "f32319afe51287b4b59742b5c9c18a3f11be5974",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wimuštan",
+  "m": "wymrz-",
+  "entry_id": "386f2f5d2de54a5c1d39dc027937c186f2479422",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wināh",
+  "m": "wynʾh",
+  "entry_id": "e440cbc4e6ce458f6ae52a6d8173570ff8f53840",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wināhgār",
+  "m": "wnʾhgʾr",
+  "entry_id": "ad353319d9351df983fcc66d2c1710b4932e1c69",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wināhīdan, wināh-",
+  "m": "wynʾh-",
+  "entry_id": "1dc522b45963bff9c012cf13ca440d8bcba14655",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "windādan, wind-",
+  "m": "wyndʾd, wynd-",
+  "entry_id": "bfd29696a2d53475b7d0774c319cd7d7a7b328bc",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "winārdan, winār-",
+  "m": "wynʾr-dn",
+  "entry_id": "758bbc24cbee29ac1200f29d752889107d7ddbd1",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "winirdan",
+  "m": "wynyrdn",
+  "entry_id": "7dc28133c319fec748966804b20e21cb020c4517",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wīr",
+  "m": "wyyr",
+  "entry_id": "cee0555466880b629fd0a2fd018bae18bbee7f04",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wīr",
+  "m": "wyr-",
+  "entry_id": "960dfe336adf4e98103b28b684d4b2d69fce8b94",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wirāstan, wirāy-",
+  "m": "wyrʾst, wyrʾy-",
+  "entry_id": "f1a13cff79b2462d7ece800efc0ad13e0de70793",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wīrōmandīh",
+  "m": "wyrwmndyy",
+  "entry_id": "8862ac108d60148815fea51a76b6dfa320e7626c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wisāy-",
+  "m": "wysʾy-",
+  "entry_id": "1f1e54dc4ec2f208227ccf73accaef4c2eb16713",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wisbed",
+  "m": "wysbyd",
+  "entry_id": "45ac284b6e78f4729880326e9578f535806ca1ae",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wisp",
+  "m": "wysp",
+  "entry_id": "f1120a161914b05147d8fa66ed222e4d68882c4a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wistāx",
+  "m": "wystʾh",
+  "entry_id": "d13a587d872c35b2b7b84dd24f16ab6f1db0a884",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wiš",
+  "m": "wyš",
+  "entry_id": "03ab68c31d1fbebd5288827ca2ae45d2bca61100",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wišād",
+  "m": "wšʾd",
+  "entry_id": "df1db8cf4867646277cc42039157c453e6218035",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wišādan, wišāy-",
+  "m": "wyšʾdn, (wyšʾh-)",
+  "entry_id": "8cc11e085ecddeeed1df5887bdf1f291c11029c9",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wišuftan, wišōb-",
+  "m": "wšwb-",
+  "entry_id": "1eadc2bbc7cbf5f90cf1a8f1371e64adcde8e417",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wiyāftan, wiyāb-",
+  "m": "wyʾb-",
+  "entry_id": "fc2201583905d6c2385a8c4c7ed2ad867ba10123",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wiyān",
+  "m": "wyʾn",
+  "entry_id": "094e6050e03cf1b97b450d28caebccd9d0e66dcd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wizār",
+  "m": "wcʾr",
+  "entry_id": "26288a36a1bae72d93284548e0e5b5a2bac96eb8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wizārdan, wizār-",
+  "m": "wycʾrd, wycʾr-",
+  "entry_id": "4ba1d58f0e1ee247adc04e1c80ad92d067778c28",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wizāyīdan, wizāy-",
+  "m": "wyzʾy-",
+  "entry_id": "55a9c8a904c1d7dd2ccbd2bee3614a2dd57a6f99",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wizend",
+  "m": "wzynd",
+  "entry_id": "1c552334af5f8f8c0395119a2745325b0c6be9f2",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wizīdan, wizīn-",
+  "m": "wcyd",
+  "entry_id": "f9a64ed21dc1e8f4809cf4eb190bbc08961951ab",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wizistan",
+  "m": "wcyst",
+  "entry_id": "0cfe0b4243b7b4b184a2b1a1f14c5b674b4ec30f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wurrōyistan, wurrōy-",
+  "m": "wrwyst, (wrw-)",
+  "entry_id": "2c31c688951ff3725ec4a0c1153eeadfb9d854dc",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "wuzurg",
+  "m": "wzrg",
+  "entry_id": "e14da6d2eea1e6f86dcd15520277cdfffa502dcd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xānīg",
+  "m": "xʾnyg",
+  "entry_id": "d6b86cd3dea33459b30851f1e976e6d98ad7686d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xār",
+  "m": "xʾr",
+  "entry_id": "1f80fb5a4ebe4a37545f043c78fcb684aae6f6eb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xar-buz",
+  "m": "xrbwz",
+  "entry_id": "4dafa095b7c72186c02bad3e72d2a70e4a435987",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xastan",
+  "m": "xst",
+  "entry_id": "25b711a1b78ec6dfba43086fed4fd1b1c7220615",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xešm",
+  "m": "xyšm",
+  "entry_id": "4aedc8e582df2782cae3aa2379e84b4d329644f5",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "xīndag",
+  "m": "xyndg",
+  "entry_id": "e03134577697bb0948d2a382639dca5960f620f6",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xīr",
+  "m": "xyr",
+  "entry_id": "61b7623d2a42350b6ce16a010d85aca434acdd4e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xōn",
+  "m": "xwn",
+  "entry_id": "ae32e487ec56fd8660f9eb231fc3dcc41bf2db3e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xrad",
+  "m": "xrd",
+  "entry_id": "04922df1d3095c85d144db82f2322eab708cfa34",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xrīdan, xrīn-",
+  "m": "xryd, xryn-",
+  "entry_id": "3648fb390c79c2637a151d92e668b337f136ad83",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xrōstan",
+  "m": "xrwst",
+  "entry_id": "4288252bf00edc92fcdd9f8c9c868fa76becb535",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xūb",
+  "m": "xwb",
+  "entry_id": "056edad00ce6519ce3ae01e3323762ae4a271c95",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xuftan, xufs-",
+  "m": "xwpt",
+  "entry_id": "4cea1d10b293e4e8286f6af2eb23ae69d9bfd78f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xumb",
+  "m": "xwmb",
+  "entry_id": "abe26a42abc9b1bd5d510df7f91c5a72bfb218d7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xunak",
+  "m": "xwnk",
+  "entry_id": "82a7676a4e243f1fb71c273b2222a265a40b0d0e",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwābar",
+  "m": "xwʾbr",
+  "entry_id": "cb153aac9113a9a05abc1a0c7396591162be0cd3",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwad",
+  "m": "xwd",
+  "entry_id": "50c5f8d2699699dcc05c178a02d70f34d1d3b22b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwadāy",
+  "m": "xwdʾy",
+  "entry_id": "b9cf6869696bcf9a0c608b1a44fb238022d08640",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwārīh",
+  "m": "xwʾryy",
+  "entry_id": "fc8e48ee5fe1fcd777e99eeb39b38ad20f1c3b48",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwamn",
+  "m": "xwmn",
+  "entry_id": "f4aba1d6e3bd261c6c151d4710e82a956628c5f4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwān",
+  "m": "xwʾn",
+  "entry_id": "27c009b0ec189f0a722f7b9ce652e4143f672e02",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwandan, xwān-",
+  "m": "xwnd, xwʾn-",
+  "entry_id": "d94bc64920d0bcfc48a90a6518358a37d255d472",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwar",
+  "m": "xwr",
+  "entry_id": "7aaecf97d940f7b4d10d990538eda745f999e915",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwār",
+  "m": "xwʾr",
+  "entry_id": "3b8463368ba864ec3712dd9bac28afcec322e436",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwār",
+  "m": "xwʾr",
+  "entry_id": "15373b4d989c9995a8db153b5bfb1aa9c7bcd24c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwaran",
+  "m": "xwrn",
+  "entry_id": "ff2e9a4383455aa1bb584f04b475ff4f0d9dd0fd",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwarāsān",
+  "m": "xwrʾsʾn",
+  "entry_id": "478deb5dad3a75d340fdfd52898a288e6f9b216c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwār-bār",
+  "m": "xwʾr w bʾr",
+  "entry_id": "cbdd7663297e814cc542f38cd342e051889563c8",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwardan, xwar-",
+  "m": "xwrdn, xwr-",
+  "entry_id": "bf57c08023c6010f232fdbcb0bc97d3c67da172d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwardīg",
+  "m": "xwrdyg",
+  "entry_id": "06aba9898338f2c9a9255e8b5c2ad1608cfcb906",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwarōfrān",
+  "m": "xwrwprʾn",
+  "entry_id": "324d7aaec3794e1bee0ac173d18cac15eb3bb654",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwaršēd",
+  "m": "xwrxšyd",
+  "entry_id": "ba6df3493fd2088d8ec7b164709c1f3f6371edb7",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwāstag",
+  "m": "xwʾstg",
+  "entry_id": "7cbb56d6b4c648ace7c49ba7f87367ad38aaba5b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwāstan, 2 xwāh-",
+  "m": "xwʾstn, xwʾh-",
+  "entry_id": "c417318417322ab4f15fef3735bddd79b204ba33",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwaš",
+  "m": "xwš",
+  "entry_id": "635ffbc6eac0da23990be174cbcc08d44c59a25f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwēd",
+  "m": "xwyd",
+  "entry_id": "56a3ed9efe095c6df625d7bd33a6b5758f7912e4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "xwēš",
+  "m": "xwy(b)š",
+  "entry_id": "800da67ea6bb78dc741a5c478b1319931279b2ca",
+  "has_paren": true,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "yaštan, yaz-",
+  "m": "yz-",
+  "entry_id": "aa25b09328ee5da49b8be19f6ba397f5abad1feb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "yazad",
+  "m": "yzd",
+  "entry_id": "b4ffd892a0bd3134241b058bdc3369d0950e8055",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "yāzdah",
+  "m": "yʾzdh",
+  "entry_id": "396169302cf5ae7b68560380deca9ea9610a9f28",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "yōǰdahr",
+  "m": "ywjdhr",
+  "entry_id": "05d026aacec1926fccd71753ce9997aacaa11deb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zādag",
+  "m": "zʾdg",
+  "entry_id": "816f417d117b157ba5d9af8e517f4fcd11236000",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zadan, zan-",
+  "m": "zdn, zn-",
+  "entry_id": "abba548f25e21bbdf8fde90710dd7ab8ad7f4baa",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zādan, zāy-",
+  "m": "zʾd, zʾy-",
+  "entry_id": "f8d77cf477415be30e9d2e200aa9e216d2252057",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zahag",
+  "m": "zhg",
+  "entry_id": "a4b724a699ebcd9669e94ee445ce94723c007409",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zahr",
+  "m": "zhr",
+  "entry_id": "b7c4ca8902ca9fb1250ba53ff9fe0a1e5201aed5",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zamān",
+  "m": "zmʾn",
+  "entry_id": "b4ab6f045e30d63799f1c3075148a831947b738c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zāmēnīdan, zāmēn-",
+  "m": "zʾmyn-",
+  "entry_id": "7c4287196e7246857f6e8ba45a178f58663005d0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zamīg",
+  "m": "zmyg",
+  "entry_id": "fd9bc633bf2747232a2a34836e08940cc72f6f9d",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zāmyād",
+  "m": "zʾmyʾd",
+  "entry_id": "a6fca86f8df0b6505ba8f4d86def394d30b8c1c0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zandbed",
+  "m": "zndbyd",
+  "entry_id": "3db67840bc8b255ca299f623076bc9cb2475c72a",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zarīg",
+  "m": "zryg",
+  "entry_id": "2675377060cf01baacc55c286fcc14847e89573f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zarmān",
+  "m": "zrmʾn-",
+  "entry_id": "4461d72a885c53a2cc9672aee2435b45b4b9397c",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zarr",
+  "m": "zr-",
+  "entry_id": "41ec3d3120333dc4c53817b1f2e1ae85b1afdb97",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "zīndag",
+  "m": "zyndg",
+  "entry_id": "2dcb244d936d7730cc1efbdd18d538046fbe88a9",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zīndakkar",
+  "m": "zyndkr",
+  "entry_id": "9fbb86d4480734988ffe6cf0e1cc3f618976599f",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zīrak",
+  "m": "zyr",
+  "entry_id": "32336d49ae2e490d8e1ed5bd641b4f9dc452ec2b",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zīwēnīdan, zīwēn-",
+  "m": "zywyn-",
+  "entry_id": "3f62344c594a259fd9ab06a936b301b8a9403ed4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zīstan, zī-",
+  "m": "zywystn, zyw-",
+  "entry_id": "9d05627edf5924d705f83d306b99ab7944cfc249",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zīšn",
+  "m": "zyyšn",
+  "entry_id": "ce94fc5507dc0fab534500ac9d58f09783d8cdfb",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zofāy",
+  "m": "zwpʾy",
+  "entry_id": "936d397f7db7fb01c3e33e69fed47c81b4694ef4",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zofr",
+  "m": "zwwpr",
+  "entry_id": "6a6aa4ceeec9e6f2da5267e277fce99129d77b44",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zōhr",
+  "m": "zwhr",
+  "entry_id": "33557544e444a2ef2d5b148d238fd88d3db4a951",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zōr",
+  "m": "zwr",
+  "entry_id": "d9f4dd11b6ca29115d9ab902c4933c01deea0134",
+  "has_paren": false,
+  "n_M_forms": 2
+ },
+ {
+  "trc": "zūd",
+  "m": "zwd",
+  "entry_id": "84de9c64d1d6a8a4d315d942270dec9cc7fea271",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zūr",
+  "m": "zwr",
+  "entry_id": "e9a4abe9e236b42e5db3918c53e4be8e26a7a8d0",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zūr-gugāy",
+  "m": "zwrgwgʾy",
+  "entry_id": "297f847d2568087a320795c30cbf20de48dd96da",
+  "has_paren": false,
+  "n_M_forms": 1
+ },
+ {
+  "trc": "zyān",
+  "m": "zyyʾn",
+  "entry_id": "d4743aa4dd0a81cc8f4b983e5d05d3c9d94fbc36",
+  "has_paren": false,
+  "n_M_forms": 1
+ }
+]
