@@ -44,15 +44,6 @@ MAPPING = json.loads((HERE / "mapping.json").read_text(encoding="utf-8"))
 GAP = "?"                       # emitted for signs the font cannot encode
 VOWELS = set("aāeēiīoōuū")
 DIVIDER_ID = "DIVIDER"
-# Words whose attested Book Pahlavi spelling differs from the letter-by-letter
-# reading of their transliteration (historical spelling). Each entry needs
-# dictionary evidence -- do not guess. Applied before the letter loop, so
-# leading/trailing punctuation ([ud], ud,) does not block it.
-#   ud 'and' -> ʾwd: KOSH / MPCD dictionary, entry "ud",
-#   <trcEvid><lang>M</lang><mentioned>ʾwd,</mentioned> (Book Pahlavi spelling).
-WORD_SPELLINGS = {
-    "ud": "ʾwd",
-}
 # Letters that are folded to the canonical mapping keys before lookup.
 FOLD = {
     "\u02BC": "ʾ",   # modifier letter apostrophe -> ʾ
@@ -162,17 +153,6 @@ def _convert_word(word: str, target: str, mode: str, apostrophe_aleph: bool):
     """Return (text, diags, mode_used, approx_counter). Diags have no position yet."""
     used = _detect_mode(_normalize(word, apostrophe_aleph), mode)
     w = _normalize(word, apostrophe_aleph).lower()
-    # Attested historical spellings (see WORD_SPELLINGS): replace the letter
-    # core, keeping any leading/trailing punctuation.
-    pre, core, post = "", w, ""
-    while core and not core[0].isalpha():
-        pre += core[0]
-        core = core[1:]
-    while core and not core[-1].isalpha():
-        post = core[-1] + post
-        core = core[:-1]
-    if core in WORD_SPELLINGS:
-        w = pre + WORD_SPELLINGS[core] + post
     parts: list[str] = []
     diags: list[Diag] = []
     approx: Counter = Counter()

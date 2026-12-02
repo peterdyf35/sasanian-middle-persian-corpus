@@ -58,9 +58,8 @@ cannot be told apart afterwards.
 - **χ (x2)** has no font codepoint: `?` in the Mehraban target, `LIGATURE-X2` in the signs target.
 - **Approximations** (lossy): ṭ→t, f→p, v→w, j→c, δ→d-tooth. `--report` counts them.
 - **Transcription mode** is unverified against manuscripts. In particular word-initial
-  *u* is written with the bare waw sign here, except for *ud* 'and', which is
-  spelled **ʾwd** (KOSH/MPCD dictionary, entry "ud", trcEvid M: ʾwd — confirmed
-  2026-12-02) and is handled by a word-spelling exception. Medial ā is dropped,
+  *u* (e.g. *ud* 'and') is written with the bare waw sign here; the usual Pahlavi spelling
+  may be ʾ+w — **unconfirmed, check MacKenzie before relying on it.** Medial ā is dropped,
   although it is often written with ʾ.
 - **U+F0000** (x1) is a private-use codepoint; its bidi/joining behaviour was not checked visually.
 - Mehraban heh (U+0680) is unassigned and unused.
