@@ -58,9 +58,29 @@ emitted codepoint is in the cmap and that HarfBuzz shaping yields no `.notdef`.
 This is independent of `mapping.json`. (v1 emitted U+0626 for aleph; the font has
 only U+0627 — fixed.)
 
-## Punctuation
+## Punctuation marks (Book Pahlavi, Zoroastrian manuscripts)
 
-`.` and `,` both render as U+003A, whose Mehraban glyph is the two-dot divider.
+Zoroastrian scribes and mobeds used dot-and-line marks, in three strengths
+(see `mapping.json`, `divider_marks`):
+
+- **Sentence / short-section end — three dots in a triangle** (two above, one
+  below, petal-shaped). The most common end mark. Verified in the Madan 1911
+  print: three dividers in the Dēnkard VI opening, all three-dot triangles
+  (6x zoom: `../grading/dividers-madan-zoom.png`).
+- **Section / chapter (fragard) end — three dots plus a horizontal or diagonal
+  line.** A larger break: end of a section, change of topic, end of a fragard.
+- **Topic / Q&A end — a cluster of small hollow or filled circles.** End of a
+  topic or of a question-and-answer unit (e.g. Shayest Nashayest, Dēnkard),
+  drawn to make the boundary unmistakable.
+
+**Font limit (honest):** the Mehraban font has NO glyph for the three-dot
+triangle (no U+061E ؞, U+2234 ∴, U+205A ⁚, and no such glyph name) and no
+circle glyphs. So `.` and `,` currently render as U+003A (two vertically
+stacked dots) — a stand-in, not the real mark. U+2026 (…) has the right count
+(three dots) but the wrong layout (a horizontal row); the choice between them
+is the user's. The section-end and topic-end marks have no TITUS marker and no
+font glyph at all: a faithful rendering needs them marked explicitly in the
+input (marker not yet defined) and a font that carries them.
 Honest limits: printed texts carry more dividers than a transliteration encodes;
 and U+003A is a hack — in any other font it shows as an ASCII colon, and `.`/`,`
 cannot be told apart afterwards.

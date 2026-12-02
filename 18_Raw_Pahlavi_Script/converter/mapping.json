@@ -37,8 +37,14 @@
     "medial_and_final": []
   },
   "punctuation": {
-    ".": {"out": ["003A"], "note": "Sentence end. The printed Book Pahlavi text (e.g. Madan 1911) marks phrase/sentence ends with a two-dot divider, not a single baseline dot. Mehraban's U+003A colon renders as two vertically stacked dots, matching that mark (verified by rendering). TITUS's '.' is an editorial sentence-end mark; for display it is rendered as the divider."},
-    ",": {"out": ["003A"], "note": "Editorial comma (clause boundary) — rendered as the same two-dot divider, because in the printed text every divider is the same two-dot mark; the transliteration's '.' and ',' are both modern editorial marks."}
+    ".": {"out": ["003A"], "note": "Sentence end. The real mark in printed Book Pahlavi (Madan 1911, verified by 6x zoom of the Dēnkard VI opening: grading/dividers-madan-zoom.png) is a THREE-DOT TRIANGLE (two dots above, one below, petal-shaped) -- the most common sentence/short-section end marker in Zoroastrian manuscripts. Mehraban has NO three-dot glyph (no U+061E, U+2234, U+205A, and no such glyph name), so U+003A (two vertically stacked dots) is a font-limited APPROXIMATION, not the real mark. U+2026 (three dots, horizontal) has the right count but the wrong layout. TITUS's '.' is an editorial sentence-end mark; for display it is rendered as the divider."},
+    ",": {"out": ["003A"], "note": "Editorial comma (clause boundary) -- rendered as the same divider as '.', because the transliteration does not distinguish clause boundaries from sentence ends; both are modern editorial marks."}
+  },
+  "divider_marks": {
+    "_comment": "The three end-marks of Zoroastrian Book Pahlavi manuscripts. Only the first has a (approximate) rendering in Mehraban; the other two have no TITUS marker and no font glyph, so they are documented here, not mapped.",
+    "sentence_end": "THREE DOTS in a triangle/petal (two above, one below). The most common mark: end of a sentence or of a short semantic section. Verified in the Madan 1911 print (Dēnkard VI opening, 6x zoom: grading/dividers-madan-zoom.png). Rendered as U+003A in Mehraban (approximation).",
+    "section_end": "THREE DOTS PLUS a horizontal or diagonal line. End of a larger section, a change of topic, or the end of a fragard (chapter). Needs an explicit input marker (not yet defined); Mehraban has no glyph for it.",
+    "topic_end": "A CLUSTER of small hollow or filled circles. End of a topic or of a question-and-answer unit (e.g. in Shayest Nashayest, Dēnkard), drawn to make the boundary unmistakable. Needs an explicit input marker (not yet defined); Mehraban has no circle glyphs (U+25CB/U+25CF absent)."
   },
   "dropped": ["ˈ"],
   "gaps": {
@@ -48,5 +54,5 @@
   "aliases": {
     "ʼ": {"maps_to": "ʾ", "note": "U+02BC modifier letter apostrophe is sometimes used for aleph; treated as ʾ (U+02BE). ASCII apostrophe (') is left as punctuation."}
   },
-  "passthrough": "Spaces and other punctuation (including [ ] lacunae marks) pass through unchanged, so word breaks survive. The output is display text, not a new edition. NOTE: the printed text has MORE two-dot dividers than the transliteration encodes (TITUS marks only editorial '.' and ','); a fully faithful rendering needs the divider positions read from the print and marked in the input."
+  "passthrough": "Spaces and other punctuation (including [ ] lacunae marks) pass through unchanged, so word breaks survive. The output is display text, not a new edition. NOTE: the printed text has MORE dividers than the transliteration encodes (TITUS marks only editorial '.' and ','); a fully faithful rendering needs the divider positions read from the print and marked in the input. The real divider is a three-dot triangle (see punctuation notes); U+003A is only a font-limited stand-in."
 }
