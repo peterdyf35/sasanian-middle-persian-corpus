@@ -39,7 +39,9 @@ GOLDEN = [
     ("dādār", ["0639", "0639", "0631"], "medial vowels dropped (heuristic)"),
     ("ohrmazd", ["0627", "0631", "0645", "0631", "0631", "0645", "0636", "0639"], "initial o -> ʾw mater"),
     ("ī", ["0639"], "standalone ī -> yodh mater"),
-    ("ud", ["0631", "0639"], "initial u -> waw mater (DOUBTFUL, see README)"),
+    ("ud", ["0627", "0631", "0639"], "ud 'and' — lexicon spelling ʾwd (KOSH/MPCD, trcEvid M: ʾwd)"),
+    ("ud,", ["0627", "0631", "0639", "003A"], "ud + comma — lexicon applies with trailing punctuation"),
+    ("dād", ["0639", "0627", "0639"], "dād — lexicon spelling dʾd (KOSH/MPCD, trcEvid M: dʾd)"),
     ("x", ["F0000"], "ligature x1"),
     ("γ", ["0643"], "old kaph"), ("b", ["0628"], "beth"), ("k", ["06A9"], "kaph"),
     ("l", ["0644"], "lamedh"), ("t", ["062A"], "taw"), ("z", ["0636"], "zayin"),
@@ -48,7 +50,7 @@ GOLDEN = [
     ("q", ["0645"], "q = m"), ("ḥ", ["0627"], "ḥ = ʾ"), ("ṣ", ["0686"], "ṣ = c"),
     ("ṭ", ["062A"], "ṭ rendered as t (approximation)"),
     ("χ", ["003F"], "x2: no font codepoint -> '?'"),
-    ("dād.", ["0639", "0639", "003A"], "'.' -> two-dot divider"),
+    ("dād.", ["0639", "0627", "0639", "003A"], "'.' -> two-dot divider (dād via lexicon: dʾd)"),
     ("ohrmazd,", ["0627", "0631", "0645", "0631", "0631", "0645", "0636", "0639", "003A"], "',' -> divider"),
     # regressions for bugs fixed in v2
     ("[ohrmazd]", ["005B", "0627", "0631", "0645", "0631", "0631", "0645", "0636", "0639", "005D"],
@@ -98,6 +100,13 @@ def check_properties():
     yield convert_word("ohrmazd", target="signs").startswith("ALEPH-HETH+WAW-NUN-AYIN-RESH+HE"), "signs: mater + he", ""
     # d/g/y indistinguishable in both targets (reverse direction is ambiguous by design)
     yield convert_word("dgy", mode="translit") == convert_word("ddd", mode="translit"), "d/g/y identical output", ""
+    # lexicon: attested spellings win over the heuristic rules, but only in
+    # transcription mode (forced translit stays letter-for-letter)
+    yield convert_word("ud", mode="translit") != convert_word("ud"), "lexicon ignored in forced translit mode", ""
+    import json as _json
+    _lex = _json.loads((HERE / "lexicon.json").read_text(encoding="utf-8"))
+    yield all(v.get("spelling") and v.get("source") for v in _lex["entries"].values()), "every lexicon entry has a spelling and a source", ""
+    yield convert_text_ex("ud dād").lexicon == {"ud": 1, "dād": 1}, "lexicon hits are counted in the report", ""
 
 
 def _find_font():

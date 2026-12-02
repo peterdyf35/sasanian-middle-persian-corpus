@@ -95,6 +95,25 @@ def _load_tables(m: dict):
 CONSONANTS, INITIAL_VOWELS, PUNCTUATION, DROPPED = _load_tables(MAPPING)
 
 
+def _load_lexicon():
+    """lexicon.json: attested spellings for frequent words. Every entry needs
+    a dictionary source; a spelling is only a transliteration string, so it
+    must use letters the converter knows."""
+    path = HERE / "lexicon.json"
+    out = {}
+    if not path.is_file():
+        return out
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    for word, info in raw.get("entries", {}).items():
+        if not info.get("spelling") or not info.get("source"):
+            raise ValueError(f"lexicon.json: entry {word!r} needs 'spelling' and 'source'")
+        out[word] = info["spelling"]
+    return out
+
+
+LEXICON = _load_lexicon()
+
+
 # --------------------------------------------------------------------------
 # Conversion core
 # --------------------------------------------------------------------------
@@ -115,6 +134,7 @@ class Result:
     diags: list = field(default_factory=list)
     modes: Counter = field(default_factory=Counter)
     approx: Counter = field(default_factory=Counter)
+    lexicon: Counter = field(default_factory=Counter)
 
 
 class ConversionError(ValueError):
@@ -150,9 +170,25 @@ def _join_signs(parts):
 
 
 def _convert_word(word: str, target: str, mode: str, apostrophe_aleph: bool):
-    """Return (text, diags, mode_used, approx_counter). Diags have no position yet."""
+    """Return (text, diags, mode_used, approx_counter, lexicon_word_or_None).
+    Diags have no position yet."""
     used = _detect_mode(_normalize(word, apostrophe_aleph), mode)
     w = _normalize(word, apostrophe_aleph).lower()
+    lexicon_hit = None
+    if used == "transcription":
+        # Attested spellings first (lexicon.json), then the heuristic rules.
+        # The letter core is looked up; leading/trailing punctuation ([ud], ud,)
+        # does not block it.
+        pre, core, post = "", w, ""
+        while core and not core[0].isalpha():
+            pre += core[0]
+            core = core[1:]
+        while core and not core[-1].isalpha():
+            post = core[-1] + post
+            core = core[:-1]
+        if core in LEXICON:
+            w = pre + LEXICON[core] + post
+            lexicon_hit = core
     parts: list[str] = []
     diags: list[Diag] = []
     approx: Counter = Counter()
@@ -191,9 +227,9 @@ def _convert_word(word: str, target: str, mode: str, apostrophe_aleph: bool):
         else:
             parts.append(ch)             # digits, brackets, hyphen
     out = _join_signs(parts) if target == "signs" else "".join(parts)
-    if used == "transcription" and any(c.isalpha() for c in w):
+    if used == "transcription" and any(c.isalpha() for c in w) and not lexicon_hit:
         diags.append(Diag("heuristic", word))
-    return out, diags, used, approx
+    return out, diags, used, approx, lexicon_hit
 
 
 def convert_word(word: str, target: str = "mehraban", mode: str = "auto",
@@ -209,9 +245,11 @@ def convert_text_ex(text: str, target: str = "mehraban", mode: str = "auto",
     out_lines = []
     for ln, line in enumerate(text.splitlines(keepends=True), 1):
         def repl(m, ln=ln):
-            o, diags, used, approx = _convert_word(m.group(0), target, mode, apostrophe_aleph)
+            o, diags, used, approx, lexicon_hit = _convert_word(m.group(0), target, mode, apostrophe_aleph)
             res.modes[used] += 1
             res.approx.update(approx)
+            if lexicon_hit:
+                res.lexicon[lexicon_hit] += 1
             for d in diags:
                 d.line, d.col = ln, m.start() + 1
                 res.diags.append(d)
@@ -257,6 +295,8 @@ p {{ font-family: "Mehraban Book Pahlavi", serif; font-size: 2.2rem; line-height
 def _report(res: Result, stream):
     print("--- conversion report ---", file=stream)
     print("words by input mode:", dict(res.modes), file=stream)
+    if res.lexicon:
+        print("lexicon-resolved words (attested spelling, see lexicon.json):", dict(res.lexicon), file=stream)
     if res.approx:
         print("approximated letters (lossy, see mapping.json):", dict(res.approx), file=stream)
     for kind in ("unknown", "gap", "vowel-in-translit"):

@@ -33,6 +33,18 @@ See `REVIEW.md` (Persian) for the list of bugs found in v1 and what was fixed.
 (the Mehraban README says its Arabic-codepoint encoding will change then): keep
 sign names in your data, regenerate font text later.
 
+## Lexicon (attested spellings)
+
+`lexicon.json` maps frequent words to their **attested** Book Pahlavi spelling,
+with a dictionary source per entry (KOSH/MPCD entry id or MacKenzie). In
+transcription mode (`auto` included) a word is looked up in the lexicon **first**;
+only if it is not there do the heuristic vowel rules apply, and only then is the
+word flagged `heuristic` in `--report`. Forced `--mode translit` never uses the
+lexicon (it is strictly letter-for-letter). Current entries (all verified
+2026-12-02 against the KOSH/MPCD dictionary, `trcEvid M` = Middle Persian
+spelling): `ud` 'and' → `ʾwd`; `dād` 'law, justice / gave, created' → `dʾd`.
+Add a word only with a cited source — never guess a spelling.
+
 ## Input handling
 
 NFC-normalised (so `s` + U+030C works), `ʼ ʾ`/`ʻ ʿ` variants folded, UTF-8 BOM
@@ -57,9 +69,9 @@ cannot be told apart afterwards.
 
 - **χ (x2)** has no font codepoint: `?` in the Mehraban target, `LIGATURE-X2` in the signs target.
 - **Approximations** (lossy): ṭ→t, f→p, v→w, j→c, δ→d-tooth. `--report` counts them.
-- **Transcription mode** is unverified against manuscripts. In particular word-initial
-  *u* (e.g. *ud* 'and') is written with the bare waw sign here; the usual Pahlavi spelling
-  may be ʾ+w — **unconfirmed, check MacKenzie before relying on it.** Medial ā is dropped,
+- **Transcription mode** is unverified against manuscripts, except for words
+  resolved by the lexicon (see above). Word-initial *u* is written with the
+  bare waw sign here, except for lexicon entries. Medial ā is dropped,
   although it is often written with ʾ.
 - **U+F0000** (x1) is a private-use codepoint; its bidi/joining behaviour was not checked visually.
 - Mehraban heh (U+0680) is unassigned and unused.
