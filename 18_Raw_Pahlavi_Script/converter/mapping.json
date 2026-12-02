@@ -1,0 +1,48 @@
+{
+  "_comment": "MacKenzie transliteration -> Mehraban Book Pahlavi (Arabic codepoints). Display-only output; the transliteration is always the primary data. Each entry lists the Mehraban codepoint(s) and the scholarly basis. Reverse direction (script -> transliteration) is NOT solved by this table: d/g/y and w/r/n share one sign, so the script cannot be unambiguously read back.",
+  "consonants": {
+    "ʾ": {"out": ["0626"], "sign": "aleph-heth", "basis": "Pandey §6.1 shape (two teeth); Mehraban alef; BIL alef"},
+    "ḥ": {"out": ["0626"], "sign": "aleph-heth", "basis": "MacKenzie: ḥ merges with ʾ in Book Pahlavi (Wiktionary table)"},
+    "b": {"out": ["0628"], "sign": "beth", "basis": "Pandey 10BB6; BIL beth=beh; MPCD beth image"},
+    "d": {"out": ["0639"], "sign": "tooth (daleth-gimel-yodh)", "basis": "Pandey 10BB0 TOOTH; MPCD gimel image = diagonal hook; BIL tooth=ain"},
+    "g": {"out": ["0639"], "sign": "tooth (daleth-gimel-yodh)", "basis": "MacKenzie: d=g=y share one sign (Wiktionary table)"},
+    "y": {"out": ["0639"], "sign": "tooth (daleth-gimel-yodh)", "basis": "MacKenzie: d=g=y share one sign"},
+    "δ": {"out": ["0639"], "sign": "tooth (gimel variant)", "basis": "BIL: gimel-with-hat = δ, same tooth sign; approximation"},
+    "w": {"out": ["0631"], "sign": "waw-nun-ayin-resh", "basis": "Pandey 10BB8 WAW is right-joining (R); BIL waw=reh; MPCD waw image = short vertical stroke; Mehraban .fea: reh has only a final form"},
+    "r": {"out": ["0631"], "sign": "waw-nun-ayin-resh", "basis": "MacKenzie: w=r=n=ʿ share one sign (Wiktionary table)"},
+    "n": {"out": ["0631"], "sign": "waw-nun-ayin-resh", "basis": "MacKenzie: w=r=n=ʿ share one sign"},
+    "ʿ": {"out": ["0631"], "sign": "waw-nun-ayin-resh", "basis": "MacKenzie: w=r=n=ʿ share one sign"},
+    "z": {"out": ["0636"], "sign": "zayin", "basis": "Pandey 10BBB ZAYIN; MPCD zayn image = S-zigzag; BIL zayin=dad"},
+    "k": {"out": ["06A9"], "sign": "kaph", "basis": "Pandey 10BBE KAPH; MPCD koph image = loop+tail; BIL kaph=keheh"},
+    "l": {"out": ["0644"], "sign": "lamedh", "basis": "Pandey 10BC0 LAMEDH; BIL lamedh=lam"},
+    "m": {"out": ["0645"], "sign": "mem-qoph", "basis": "Pandey 10BCB MEM-QOPH; BIL mem-qoph=meem"},
+    "q": {"out": ["0645"], "sign": "mem-qoph", "basis": "MacKenzie: q merges with m (Wiktionary table)"},
+    "p": {"out": ["067E"], "sign": "pe", "basis": "Pandey §6.1 pe = <descending tooth, final pe-sadhe>; BIL pe=peh"},
+    "f": {"out": ["067E"], "sign": "pe", "basis": "Approximation: /f/ is written with the pe sign"},
+    "c": {"out": ["0686"], "sign": "sadhe", "basis": "Pandey 10BCF SADHE; BIL sadhe=tcheh"},
+    "ṣ": {"out": ["0686"], "sign": "sadhe", "basis": "MacKenzie: c and ṣ share one sign (Wiktionary table)"},
+    "j": {"out": ["0686"], "sign": "sadhe", "basis": "Approximation, needs a specialist check: /dʒ/ mapped to the sadhe sign"},
+    "s": {"out": ["062B"], "sign": "samekh (two curled teeth, precomposed)", "basis": "Pandey §6.1: samekh = <curled tooth, curled tooth>; rendered theh matches that shape; BIL samekh=theh"},
+    "t": {"out": ["062A"], "sign": "taw", "basis": "Pandey 10BD0 TAW; BIL taw=teh; MPCD taw image = loop+tail"},
+    "ṭ": {"out": ["062A"], "sign": "taw", "basis": "Approximation: ṭ has no Book Pahlavi sign of its own (Wiktionary); rendered as t"},
+    "γ": {"out": ["0643"], "sign": "old kaph", "basis": "Pandey 10BBF OLD KAPH; BIL old kaph=kaf, γ"},
+    "h": {"out": ["0645", "0631"], "sign": "he = <mem-qoph, short waw>", "basis": "Pandey §6.1: he = <MEM-QOPH, SHORT WAW>; rendered meem+reh matches that shape"},
+    "š": {"out": ["0633", "0639", "0639"], "sign": "shin = <belly, tooth, tooth>", "basis": "Pandey §6.1: shin = <BELLY, TOOTH, TOOTH>; rendered seen+ain+ain matches that shape"},
+    "x": {"out": ["F0000"], "sign": "ligature x1", "basis": "Pandey 10BD1 LIGATURE X1; Mehraban huzwaresh-x1 = U+F0000"},
+    "v": {"out": ["0631"], "sign": "waw-nun-ayin-resh", "basis": "Approximation: /v/ = /w/ written with the waw sign"}
+  },
+  "vowels": {
+    "_note": "Vowels are not written in Book Pahlavi except as matres lectionis. Word-initial long vowels take a mater (approximation, flagged in the README); all other vowels are dropped. This is the weakest part of the converter.",
+    "initial": {"a": ["0626"], "ā": ["0626"], "e": ["0639"], "ē": ["0639"], "i": ["0639"], "ī": ["0639"], "o": ["0626", "0631"], "ō": ["0626", "0631"], "u": ["0631"], "ū": ["0631"]},
+    "medial_and_final": []
+  },
+  "dropped": ["ˈ"],
+  "gaps": {
+    "χ": "Ligature x2 (Pandey 10BD2). Mehraban has the glyph but assigns it no codepoint in the production font, so it cannot be typed. Left as a gap (emitted as '?').",
+    "heh_0680": "Mehraban glyph heh (U+0680, bowl+4 dots) is unassigned: it matches neither Pandey's he (<mem-qoph, short waw>) nor the belly. Not used by the converter."
+  },
+  "aliases": {
+    "ʼ": {"maps_to": "ʾ", "note": "U+02BC modifier letter apostrophe is sometimes used for aleph; treated as ʾ (U+02BE). ASCII apostrophe (') is left as punctuation."}
+  },
+  "passthrough": "Spaces and punctuation (including [ ] lacunae marks) pass through unchanged, so word breaks survive. The output is display text, not a new edition."
+}

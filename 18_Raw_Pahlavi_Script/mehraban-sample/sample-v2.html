@@ -1,0 +1,32 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><style>
+@font-face { font-family: Mehraban; src: url('MehrabanBookPahlavi-Rg.ttf'); }
+body { background:#fdf6e3; color:#2b2118; font-family: Vazirmatn, sans-serif; margin:0; padding:40px; }
+h1 { font-size:26px; } .sub { color:#6b5b45; font-size:15px; margin-bottom:28px; }
+.card { background:#fffdf6; border:1px solid #d8c9a3; border-radius:12px; padding:24px 28px; margin-bottom:20px; }
+.word { font-family: Mehraban; font-size: 84px; line-height: 1.6; direction: rtl; }
+.tr { font-size: 19px; margin-top: 6px; } .gl { color:#6b5b45; font-size: 15px; }
+.note { font-size:14px; color:#6b5b45; line-height:1.9; }
+table { border-collapse: collapse; font-size: 15px; margin-top: 10px; }
+td, th { border:1px solid #d8c9a3; padding: 6px 12px; text-align: right; }
+.sig { font-family: Mehraban; font-size: 30px; }
+</style></head><body>
+<h1>نمونهٔ اصلاح‌شده — خط پهلوی کتابی (Mehraban)</h1>
+<div class="sub">خروجی مبدل <code>converter/</code> — نویسه‌گردانی دادهٔ اصلی است، خط کتابی فقط نمایش است.</div>
+<div class="card"><div class="word">سععرعسععر ع ععر ئرمررمضع</div>
+<div class="tr">šnāyišn ī dādār ohrmazd — «ستایشِ دادار اورمزد»</div>
+<div class="gl">سرآغاز دینکرد، کتاب ششم (TITUS، dk6_dk6001.htm)</div></div>
+<div class="card"><div class="word">عررع</div>
+<div class="tr">drwd — drōd «درود»</div>
+<div class="gl">توجه: waw فقط به راست می‌چسبد (Pandey: WAW = R) — واژه دو گروه [d-w][w-d] است، نه یک واژهٔ کاملاً پیوسته. نسخهٔ قبلی (jeem) بیش‌ازحد پیوسته بود و اصلاح شد.</div></div>
+<div class="card"><div class="word">ضععئر</div>
+<div class="tr">zydʼn — ziyān «زیان» — واژهٔ مثال خودِ پیشنهاد Pandey</div></div>
+<div class="card"><h3 style="margin:0 0 8px">نگاشتِ وارسی‌شده (۴ حرفِ نمونه + اصلاح waw)</h3>
+<table><tr><th>حرف پهلوی</th><th>نویسه‌گردانی</th><th>Mehraban</th><th>مرجع</th></tr>
+<tr><td>gimel / daleth / yodh</td><td>d, g, y</td><td class="sig">ع</td><td>Pandey TOOTH + تصویر MPCD</td></tr>
+<tr><td>waw / nun / ayin / resh</td><td>w, r, n, ʿ</td><td class="sig">ر</td><td>Pandey WAW (R) + تصویر MPCD + ‎.fea فونت</td></tr>
+<tr><td>zayin</td><td>z</td><td class="sig">ض</td><td>Pandey ZAYIN + تصویر MPCD</td></tr>
+<tr><td>aleph-heth</td><td>ʾ, ḥ</td><td class="sig">ئ</td><td>Pandey §6.1 (دو tooth)</td></tr>
+</table>
+<div class="note" style="margin-top:12px">جدول کامل ۱۸ حرفی با مبنای هر حرف در <code>converter/mapping.json</code> است؛ تست‌ها: <code>converter/test_converter.py</code> ‏۲۴/۲۴. جهت برعکس (خط ← نویسه‌گردانی) با جدول حل نمی‌شود: d/g/y یک نشانه‌اند و w/r/n یک نشانه.</div></div>
+<div class="note">فونت: Mehraban Book Pahlavi ‏(GPL-3.0) — منابع: پیشنهاد یونیکد Pandey (L2/24-040)، هندبوک MPCD ‏(Rezania 2020)، جدول MacKenzie ‏(Wiktionary).</div>
+</body></html>
