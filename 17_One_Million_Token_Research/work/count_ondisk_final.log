@@ -1,0 +1,34 @@
+OpenAMPD: docs=152 trl_words=7521 trc_words=7003 trans_words=9273 canonical=7713 dup_render=6811 missing trl/trc/trans=1/23/27
+TITUS: files=2355 text_chunks=2111 frame/index=216 lexicon=28
+  andoshn   zoroastrian        files=  16 canonical=   1778 dup=  1650 var=    0
+  arda      zoroastrian        files= 101 canonical=  10477 dup=     0 var=    0
+  bundahis  zoroastrian        files=  29 canonical=  15331 dup=     0 var=    0
+  dadden    zoroastrian        files=  93 canonical=  33035 dup=     0 var=    0
+  dk4       zoroastrian        files= 111 canonical=   4665 dup=     0 var=    0
+  dk5       zoroastrian        files=  24 canonical=   8215 dup=     0 var=    0
+  dk6       zoroastrian        files= 613 canonical=  25447 dup=     0 var=    0
+  dk7       zoroastrian        files=  12 canonical=  18519 dup=     0 var=    0
+  jamas     zoroastrian        files=  37 canonical=  24690 dup=     0 var=    0
+  kap       zoroastrian        files=  19 canonical=   6598 dup=     0 var=    0
+  manre     manichaean_mixed   files= 134 canonical=  23724 dup= 23634 var=    0
+  mhd       zoroastrian        files=  42 canonical=  26450 dup=     0 var=  310
+  mirma     manichaean_mixed   files= 364 canonical=  61316 dup=     0 var=    0
+  mpt       zoroastrian        files=   7 canonical=   4895 dup=     0 var=    0
+  mx        zoroastrian        files=  63 canonical=  13596 dup=     0 var=    0
+  oavpt     zand               files=  23 canonical=  16604 dup=     0 var=    0
+  pahlriv   zoroastrian        files=  65 canonical=  27094 dup=     0 var=    0
+  psalter   psalter            files=  26 canonical=   2173 dup=     0 var=    0
+  purs      zand               files=  59 canonical=   4992 dup=     0 var=    0
+  serms     parthian_sogdian   files=  14 canonical=   1858 dup=     0 var= 2894
+  snstr     zoroastrian        files=  46 canonical=  15847 dup= 15517 var=    0
+  vd19      zand               files=  50 canonical=   2687 dup=  2332 var=  864
+  vdp       zand               files=   9 canonical=  18513 dup= 16680 var=    0
+  yavpt     zand               files=  11 canonical=   9462 dup=     0 var=    0
+  yvrpt     zand               files=  96 canonical=  46154 dup=     0 var=    0
+  zadspram  zoroastrian        files=  36 canonical=  17062 dup=     0 var=    0
+  zwy       zoroastrian        files=  11 canonical=   5449 dup=     0 var=    0
+Sasanika: pages=65 with_text=28 canonical_words=1221 translation_words=3990
+  Sasanian           pages=14 words=886
+  undated            pages=5 words=189
+  Early Islamic      pages=8 words=146
+  Later Middle Persian pages=1 words=0

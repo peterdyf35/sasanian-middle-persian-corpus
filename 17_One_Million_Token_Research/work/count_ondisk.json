@@ -1,0 +1,1973 @@
+{
+ "openampd": {
+  "totals": {
+   "docs": 152,
+   "trl_words": 7521,
+   "trc_words": 7003,
+   "trans_words": 9273,
+   "trl_chars": 33459,
+   "trc_chars": 29733,
+   "missing_trl": 1,
+   "missing_trc": 23,
+   "missing_trans": 27,
+   "canonical_mp_words": 7713,
+   "duplicate_rendering_words": 6811
+  },
+  "per_doc": [
+   {
+    "doc": "MP0003",
+    "trl_words": 39,
+    "trl_chars": 158,
+    "trc_words": 39,
+    "trc_chars": 133,
+    "trans_words": 68,
+    "trans_chars": 299
+   },
+   {
+    "doc": "MP0004",
+    "trl_words": 27,
+    "trl_chars": 109,
+    "trc_words": 27,
+    "trc_chars": 98,
+    "trans_words": 32,
+    "trans_chars": 153
+   },
+   {
+    "doc": "MP0005",
+    "trl_words": 32,
+    "trl_chars": 131,
+    "trc_words": 33,
+    "trc_chars": 117,
+    "trans_words": 39,
+    "trans_chars": 208
+   },
+   {
+    "doc": "MP0008",
+    "trl_words": 24,
+    "trl_chars": 95,
+    "trc_words": 25,
+    "trc_chars": 87,
+    "trans_words": 34,
+    "trans_chars": 144
+   },
+   {
+    "doc": "MP0009",
+    "trl_words": 33,
+    "trl_chars": 118,
+    "trc_words": 31,
+    "trc_chars": 98,
+    "trans_words": 45,
+    "trans_chars": 193
+   },
+   {
+    "doc": "MP0013",
+    "trl_words": 40,
+    "trl_chars": 174,
+    "trc_words": 36,
+    "trc_chars": 164,
+    "trans_words": 47,
+    "trans_chars": 225
+   },
+   {
+    "doc": "MP0022",
+    "trl_words": 48,
+    "trl_chars": 177,
+    "trc_words": 51,
+    "trc_chars": 185,
+    "trans_words": 74,
+    "trans_chars": 289
+   },
+   {
+    "doc": "MP0023",
+    "trl_words": 39,
+    "trl_chars": 155,
+    "trc_words": 41,
+    "trc_chars": 162,
+    "trans_words": 58,
+    "trans_chars": 271
+   },
+   {
+    "doc": "MP0024",
+    "trl_words": 36,
+    "trl_chars": 161,
+    "trc_words": 38,
+    "trc_chars": 144,
+    "trans_words": 60,
+    "trans_chars": 255
+   },
+   {
+    "doc": "MP0026",
+    "trl_words": 40,
+    "trl_chars": 170,
+    "trc_words": 38,
+    "trc_chars": 164,
+    "trans_words": 57,
+    "trans_chars": 251
+   },
+   {
+    "doc": "MP0028",
+    "trl_words": 52,
+    "trl_chars": 176,
+    "trc_words": 56,
+    "trc_chars": 179,
+    "trans_words": 68,
+    "trans_chars": 259
+   },
+   {
+    "doc": "MP0030",
+    "trl_words": 24,
+    "trl_chars": 90,
+    "trc_words": 24,
+    "trc_chars": 83,
+    "trans_words": 33,
+    "trans_chars": 140
+   },
+   {
+    "doc": "MP0032",
+    "trl_words": 34,
+    "trl_chars": 163,
+    "trc_words": 37,
+    "trc_chars": 154,
+    "trans_words": 50,
+    "trans_chars": 231
+   },
+   {
+    "doc": "MP0035",
+    "trl_words": 89,
+    "trl_chars": 449,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 145,
+    "trans_chars": 730
+   },
+   {
+    "doc": "MP0038",
+    "trl_words": 85,
+    "trl_chars": 417,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 72,
+    "trans_chars": 362
+   },
+   {
+    "doc": "MP0044",
+    "trl_words": 35,
+    "trl_chars": 218,
+    "trc_words": 35,
+    "trc_chars": 193,
+    "trans_words": 46,
+    "trans_chars": 244
+   },
+   {
+    "doc": "MP0045",
+    "trl_words": 37,
+    "trl_chars": 217,
+    "trc_words": 39,
+    "trc_chars": 179,
+    "trans_words": 52,
+    "trans_chars": 221
+   },
+   {
+    "doc": "MP0046",
+    "trl_words": 55,
+    "trl_chars": 340,
+    "trc_words": 56,
+    "trc_chars": 307,
+    "trans_words": 84,
+    "trans_chars": 422
+   },
+   {
+    "doc": "MP0047",
+    "trl_words": 34,
+    "trl_chars": 161,
+    "trc_words": 35,
+    "trc_chars": 146,
+    "trans_words": 40,
+    "trans_chars": 172
+   },
+   {
+    "doc": "MP0048",
+    "trl_words": 28,
+    "trl_chars": 154,
+    "trc_words": 28,
+    "trc_chars": 127,
+    "trans_words": 39,
+    "trans_chars": 188
+   },
+   {
+    "doc": "MP0067",
+    "trl_words": 141,
+    "trl_chars": 594,
+    "trc_words": 146,
+    "trc_chars": 562,
+    "trans_words": 146,
+    "trans_chars": 638
+   },
+   {
+    "doc": "MP0068",
+    "trl_words": 67,
+    "trl_chars": 250,
+    "trc_words": 72,
+    "trc_chars": 265,
+    "trans_words": 90,
+    "trans_chars": 389
+   },
+   {
+    "doc": "MP0069",
+    "trl_words": 54,
+    "trl_chars": 244,
+    "trc_words": 57,
+    "trc_chars": 242,
+    "trans_words": 76,
+    "trans_chars": 327
+   },
+   {
+    "doc": "MP0070",
+    "trl_words": 31,
+    "trl_chars": 171,
+    "trc_words": 32,
+    "trc_chars": 160,
+    "trans_words": 47,
+    "trans_chars": 230
+   },
+   {
+    "doc": "MP0071",
+    "trl_words": 26,
+    "trl_chars": 105,
+    "trc_words": 27,
+    "trc_chars": 92,
+    "trans_words": 26,
+    "trans_chars": 119
+   },
+   {
+    "doc": "MP0072",
+    "trl_words": 25,
+    "trl_chars": 126,
+    "trc_words": 23,
+    "trc_chars": 119,
+    "trans_words": 44,
+    "trans_chars": 216
+   },
+   {
+    "doc": "MP0073",
+    "trl_words": 33,
+    "trl_chars": 177,
+    "trc_words": 33,
+    "trc_chars": 163,
+    "trans_words": 53,
+    "trans_chars": 232
+   },
+   {
+    "doc": "MP0074",
+    "trl_words": 34,
+    "trl_chars": 160,
+    "trc_words": 34,
+    "trc_chars": 140,
+    "trans_words": 51,
+    "trans_chars": 206
+   },
+   {
+    "doc": "MP0075",
+    "trl_words": 29,
+    "trl_chars": 150,
+    "trc_words": 29,
+    "trc_chars": 127,
+    "trans_words": 42,
+    "trans_chars": 180
+   },
+   {
+    "doc": "MP0076",
+    "trl_words": 36,
+    "trl_chars": 180,
+    "trc_words": 33,
+    "trc_chars": 147,
+    "trans_words": 51,
+    "trans_chars": 227
+   },
+   {
+    "doc": "MP0085",
+    "trl_words": 44,
+    "trl_chars": 204,
+    "trc_words": 45,
+    "trc_chars": 176,
+    "trans_words": 64,
+    "trans_chars": 311
+   },
+   {
+    "doc": "MP0093",
+    "trl_words": 30,
+    "trl_chars": 149,
+    "trc_words": 29,
+    "trc_chars": 137,
+    "trans_words": 42,
+    "trans_chars": 201
+   },
+   {
+    "doc": "MP0147",
+    "trl_words": 43,
+    "trl_chars": 190,
+    "trc_words": 45,
+    "trc_chars": 181,
+    "trans_words": 71,
+    "trans_chars": 319
+   },
+   {
+    "doc": "MP0286",
+    "trl_words": 23,
+    "trl_chars": 88,
+    "trc_words": 23,
+    "trc_chars": 71,
+    "trans_words": 34,
+    "trans_chars": 126
+   },
+   {
+    "doc": "MP0401",
+    "trl_words": 37,
+    "trl_chars": 180,
+    "trc_words": 44,
+    "trc_chars": 170,
+    "trans_words": 58,
+    "trans_chars": 276
+   },
+   {
+    "doc": "MP0402",
+    "trl_words": 43,
+    "trl_chars": 174,
+    "trc_words": 43,
+    "trc_chars": 169,
+    "trans_words": 59,
+    "trans_chars": 322
+   },
+   {
+    "doc": "MP0403",
+    "trl_words": 60,
+    "trl_chars": 234,
+    "trc_words": 59,
+    "trc_chars": 237,
+    "trans_words": 68,
+    "trans_chars": 341
+   },
+   {
+    "doc": "MP0404",
+    "trl_words": 28,
+    "trl_chars": 153,
+    "trc_words": 29,
+    "trc_chars": 147,
+    "trans_words": 40,
+    "trans_chars": 212
+   },
+   {
+    "doc": "MP0405",
+    "trl_words": 42,
+    "trl_chars": 185,
+    "trc_words": 42,
+    "trc_chars": 187,
+    "trans_words": 62,
+    "trans_chars": 286
+   },
+   {
+    "doc": "MP0406",
+    "trl_words": 27,
+    "trl_chars": 128,
+    "trc_words": 28,
+    "trc_chars": 111,
+    "trans_words": 38,
+    "trans_chars": 181
+   },
+   {
+    "doc": "MP0407",
+    "trl_words": 32,
+    "trl_chars": 133,
+    "trc_words": 32,
+    "trc_chars": 127,
+    "trans_words": 44,
+    "trans_chars": 199
+   },
+   {
+    "doc": "MP0408",
+    "trl_words": 37,
+    "trl_chars": 146,
+    "trc_words": 40,
+    "trc_chars": 127,
+    "trans_words": 50,
+    "trans_chars": 224
+   },
+   {
+    "doc": "MP0409",
+    "trl_words": 44,
+    "trl_chars": 202,
+    "trc_words": 45,
+    "trc_chars": 185,
+    "trans_words": 67,
+    "trans_chars": 315
+   },
+   {
+    "doc": "MP0410",
+    "trl_words": 91,
+    "trl_chars": 379,
+    "trc_words": 101,
+    "trc_chars": 383,
+    "trans_words": 122,
+    "trans_chars": 508
+   },
+   {
+    "doc": "MP0411",
+    "trl_words": 79,
+    "trl_chars": 354,
+    "trc_words": 76,
+    "trc_chars": 348,
+    "trans_words": 66,
+    "trans_chars": 427
+   },
+   {
+    "doc": "MP0412",
+    "trl_words": 27,
+    "trl_chars": 139,
+    "trc_words": 28,
+    "trc_chars": 117,
+    "trans_words": 41,
+    "trans_chars": 187
+   },
+   {
+    "doc": "MP0413",
+    "trl_words": 43,
+    "trl_chars": 181,
+    "trc_words": 43,
+    "trc_chars": 184,
+    "trans_words": 64,
+    "trans_chars": 331
+   },
+   {
+    "doc": "MP0414",
+    "trl_words": 28,
+    "trl_chars": 126,
+    "trc_words": 30,
+    "trc_chars": 117,
+    "trans_words": 43,
+    "trans_chars": 200
+   },
+   {
+    "doc": "MP0415",
+    "trl_words": 31,
+    "trl_chars": 146,
+    "trc_words": 31,
+    "trc_chars": 130,
+    "trans_words": 40,
+    "trans_chars": 239
+   },
+   {
+    "doc": "MP0416",
+    "trl_words": 42,
+    "trl_chars": 184,
+    "trc_words": 44,
+    "trc_chars": 174,
+    "trans_words": 70,
+    "trans_chars": 304
+   },
+   {
+    "doc": "MP0417",
+    "trl_words": 25,
+    "trl_chars": 122,
+    "trc_words": 26,
+    "trc_chars": 94,
+    "trans_words": 28,
+    "trans_chars": 137
+   },
+   {
+    "doc": "MP0418",
+    "trl_words": 95,
+    "trl_chars": 414,
+    "trc_words": 96,
+    "trc_chars": 434,
+    "trans_words": 100,
+    "trans_chars": 591
+   },
+   {
+    "doc": "MP0419",
+    "trl_words": 37,
+    "trl_chars": 150,
+    "trc_words": 37,
+    "trc_chars": 137,
+    "trans_words": 48,
+    "trans_chars": 265
+   },
+   {
+    "doc": "MP0420",
+    "trl_words": 30,
+    "trl_chars": 147,
+    "trc_words": 30,
+    "trc_chars": 152,
+    "trans_words": 40,
+    "trans_chars": 198
+   },
+   {
+    "doc": "MP0421",
+    "trl_words": 33,
+    "trl_chars": 182,
+    "trc_words": 33,
+    "trc_chars": 199,
+    "trans_words": 26,
+    "trans_chars": 202
+   },
+   {
+    "doc": "MP0422",
+    "trl_words": 66,
+    "trl_chars": 292,
+    "trc_words": 66,
+    "trc_chars": 291,
+    "trans_words": 52,
+    "trans_chars": 331
+   },
+   {
+    "doc": "MP0423",
+    "trl_words": 36,
+    "trl_chars": 202,
+    "trc_words": 36,
+    "trc_chars": 188,
+    "trans_words": 54,
+    "trans_chars": 324
+   },
+   {
+    "doc": "MP0424",
+    "trl_words": 0,
+    "trl_chars": 0,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP0425",
+    "trl_words": 45,
+    "trl_chars": 208,
+    "trc_words": 45,
+    "trc_chars": 205,
+    "trans_words": 50,
+    "trans_chars": 323
+   },
+   {
+    "doc": "MP0426",
+    "trl_words": 50,
+    "trl_chars": 201,
+    "trc_words": 50,
+    "trc_chars": 202,
+    "trans_words": 68,
+    "trans_chars": 364
+   },
+   {
+    "doc": "MP0427",
+    "trl_words": 111,
+    "trl_chars": 438,
+    "trc_words": 109,
+    "trc_chars": 424,
+    "trans_words": 156,
+    "trans_chars": 798
+   },
+   {
+    "doc": "MP0428",
+    "trl_words": 32,
+    "trl_chars": 168,
+    "trc_words": 32,
+    "trc_chars": 161,
+    "trans_words": 40,
+    "trans_chars": 260
+   },
+   {
+    "doc": "MP0429",
+    "trl_words": 15,
+    "trl_chars": 90,
+    "trc_words": 14,
+    "trc_chars": 91,
+    "trans_words": 3,
+    "trans_chars": 23
+   },
+   {
+    "doc": "MP0430",
+    "trl_words": 98,
+    "trl_chars": 452,
+    "trc_words": 18,
+    "trc_chars": 82,
+    "trans_words": 6,
+    "trans_chars": 46
+   },
+   {
+    "doc": "MP0431",
+    "trl_words": 18,
+    "trl_chars": 86,
+    "trc_words": 16,
+    "trc_chars": 63,
+    "trans_words": 15,
+    "trans_chars": 99
+   },
+   {
+    "doc": "MP0432",
+    "trl_words": 36,
+    "trl_chars": 202,
+    "trc_words": 38,
+    "trc_chars": 212,
+    "trans_words": 3,
+    "trans_chars": 23
+   },
+   {
+    "doc": "MP0434",
+    "trl_words": 36,
+    "trl_chars": 196,
+    "trc_words": 34,
+    "trc_chars": 169,
+    "trans_words": 49,
+    "trans_chars": 239
+   },
+   {
+    "doc": "MP0435",
+    "trl_words": 44,
+    "trl_chars": 226,
+    "trc_words": 45,
+    "trc_chars": 194,
+    "trans_words": 63,
+    "trans_chars": 300
+   },
+   {
+    "doc": "MP0436",
+    "trl_words": 21,
+    "trl_chars": 109,
+    "trc_words": 21,
+    "trc_chars": 94,
+    "trans_words": 27,
+    "trans_chars": 157
+   },
+   {
+    "doc": "MP0437",
+    "trl_words": 61,
+    "trl_chars": 328,
+    "trc_words": 65,
+    "trc_chars": 339,
+    "trans_words": 98,
+    "trans_chars": 454
+   },
+   {
+    "doc": "MP0438",
+    "trl_words": 39,
+    "trl_chars": 178,
+    "trc_words": 39,
+    "trc_chars": 173,
+    "trans_words": 51,
+    "trans_chars": 299
+   },
+   {
+    "doc": "MP0439",
+    "trl_words": 73,
+    "trl_chars": 325,
+    "trc_words": 73,
+    "trc_chars": 299,
+    "trans_words": 114,
+    "trans_chars": 545
+   },
+   {
+    "doc": "MP0440",
+    "trl_words": 3,
+    "trl_chars": 27,
+    "trc_words": 3,
+    "trc_chars": 25,
+    "trans_words": 3,
+    "trans_chars": 23
+   },
+   {
+    "doc": "MP0441",
+    "trl_words": 28,
+    "trl_chars": 131,
+    "trc_words": 29,
+    "trc_chars": 102,
+    "trans_words": 32,
+    "trans_chars": 196
+   },
+   {
+    "doc": "MP0450",
+    "trl_words": 19,
+    "trl_chars": 74,
+    "trc_words": 18,
+    "trc_chars": 66,
+    "trans_words": 22,
+    "trans_chars": 109
+   },
+   {
+    "doc": "MP0451",
+    "trl_words": 62,
+    "trl_chars": 280,
+    "trc_words": 62,
+    "trc_chars": 267,
+    "trans_words": 72,
+    "trans_chars": 390
+   },
+   {
+    "doc": "MP0452",
+    "trl_words": 60,
+    "trl_chars": 236,
+    "trc_words": 53,
+    "trc_chars": 249,
+    "trans_words": 66,
+    "trans_chars": 383
+   },
+   {
+    "doc": "MP0453",
+    "trl_words": 44,
+    "trl_chars": 206,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 44,
+    "trans_chars": 226
+   },
+   {
+    "doc": "MP0454",
+    "trl_words": 19,
+    "trl_chars": 89,
+    "trc_words": 20,
+    "trc_chars": 83,
+    "trans_words": 28,
+    "trans_chars": 132
+   },
+   {
+    "doc": "MP0455",
+    "trl_words": 67,
+    "trl_chars": 377,
+    "trc_words": 64,
+    "trc_chars": 356,
+    "trans_words": 49,
+    "trans_chars": 235
+   },
+   {
+    "doc": "MP0500",
+    "trl_words": 38,
+    "trl_chars": 184,
+    "trc_words": 38,
+    "trc_chars": 162,
+    "trans_words": 49,
+    "trans_chars": 279
+   },
+   {
+    "doc": "MP0501",
+    "trl_words": 21,
+    "trl_chars": 101,
+    "trc_words": 18,
+    "trc_chars": 64,
+    "trans_words": 26,
+    "trans_chars": 130
+   },
+   {
+    "doc": "MP0502",
+    "trl_words": 30,
+    "trl_chars": 132,
+    "trc_words": 33,
+    "trc_chars": 125,
+    "trans_words": 36,
+    "trans_chars": 203
+   },
+   {
+    "doc": "MP0503",
+    "trl_words": 8,
+    "trl_chars": 44,
+    "trc_words": 8,
+    "trc_chars": 33,
+    "trans_words": 14,
+    "trans_chars": 70
+   },
+   {
+    "doc": "MP0504",
+    "trl_words": 0,
+    "trl_chars": 0,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP0505",
+    "trl_words": 28,
+    "trl_chars": 115,
+    "trc_words": 28,
+    "trc_chars": 118,
+    "trans_words": 33,
+    "trans_chars": 203
+   },
+   {
+    "doc": "MP0506",
+    "trl_words": 18,
+    "trl_chars": 118,
+    "trc_words": 17,
+    "trc_chars": 117,
+    "trans_words": 24,
+    "trans_chars": 151
+   },
+   {
+    "doc": "MP0600",
+    "trl_words": 30,
+    "trl_chars": 159,
+    "trc_words": 30,
+    "trc_chars": 152,
+    "trans_words": 55,
+    "trans_chars": 260
+   },
+   {
+    "doc": "MP0602",
+    "trl_words": 45,
+    "trl_chars": 217,
+    "trc_words": 45,
+    "trc_chars": 203,
+    "trans_words": 71,
+    "trans_chars": 337
+   },
+   {
+    "doc": "MP0603",
+    "trl_words": 36,
+    "trl_chars": 145,
+    "trc_words": 38,
+    "trc_chars": 136,
+    "trans_words": 40,
+    "trans_chars": 181
+   },
+   {
+    "doc": "MP1019",
+    "trl_words": 251,
+    "trl_chars": 1025,
+    "trc_words": 274,
+    "trc_chars": 1005,
+    "trans_words": 183,
+    "trans_chars": 772
+   },
+   {
+    "doc": "MP1022",
+    "trl_words": 146,
+    "trl_chars": 691,
+    "trc_words": 160,
+    "trc_chars": 771,
+    "trans_words": 157,
+    "trans_chars": 815
+   },
+   {
+    "doc": "MP1023",
+    "trl_words": 74,
+    "trl_chars": 304,
+    "trc_words": 78,
+    "trc_chars": 317,
+    "trans_words": 122,
+    "trans_chars": 554
+   },
+   {
+    "doc": "MP1024",
+    "trl_words": 195,
+    "trl_chars": 884,
+    "trc_words": 201,
+    "trc_chars": 912,
+    "trans_words": 292,
+    "trans_chars": 1481
+   },
+   {
+    "doc": "MP1025",
+    "trl_words": 310,
+    "trl_chars": 1463,
+    "trc_words": 320,
+    "trc_chars": 1468,
+    "trans_words": 436,
+    "trans_chars": 2187
+   },
+   {
+    "doc": "MP1026",
+    "trl_words": 231,
+    "trl_chars": 970,
+    "trc_words": 227,
+    "trc_chars": 997,
+    "trans_words": 337,
+    "trans_chars": 1598
+   },
+   {
+    "doc": "MP1027",
+    "trl_words": 1062,
+    "trl_chars": 4096,
+    "trc_words": 1079,
+    "trc_chars": 4369,
+    "trans_words": 1419,
+    "trans_chars": 6422
+   },
+   {
+    "doc": "MP1029",
+    "trl_words": 311,
+    "trl_chars": 1275,
+    "trc_words": 311,
+    "trc_chars": 1304,
+    "trans_words": 471,
+    "trans_chars": 2134
+   },
+   {
+    "doc": "MP2012",
+    "trl_words": 9,
+    "trl_chars": 27,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2050",
+    "trl_words": 9,
+    "trl_chars": 52,
+    "trc_words": 9,
+    "trc_chars": 54,
+    "trans_words": 15,
+    "trans_chars": 96
+   },
+   {
+    "doc": "MP2051",
+    "trl_words": 40,
+    "trl_chars": 141,
+    "trc_words": 38,
+    "trc_chars": 125,
+    "trans_words": 40,
+    "trans_chars": 176
+   },
+   {
+    "doc": "MP2060",
+    "trl_words": 13,
+    "trl_chars": 42,
+    "trc_words": 11,
+    "trc_chars": 35,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2063",
+    "trl_words": 18,
+    "trl_chars": 77,
+    "trc_words": 18,
+    "trc_chars": 65,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2064",
+    "trl_words": 11,
+    "trl_chars": 52,
+    "trc_words": 11,
+    "trc_chars": 44,
+    "trans_words": 11,
+    "trans_chars": 50
+   },
+   {
+    "doc": "MP2065",
+    "trl_words": 4,
+    "trl_chars": 44,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2066",
+    "trl_words": 8,
+    "trl_chars": 22,
+    "trc_words": 8,
+    "trc_chars": 23,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2068",
+    "trl_words": 2,
+    "trl_chars": 16,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2074",
+    "trl_words": 3,
+    "trl_chars": 11,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2100",
+    "trl_words": 175,
+    "trl_chars": 890,
+    "trc_words": 182,
+    "trc_chars": 800,
+    "trans_words": 213,
+    "trans_chars": 910
+   },
+   {
+    "doc": "MP2101",
+    "trl_words": 49,
+    "trl_chars": 236,
+    "trc_words": 54,
+    "trc_chars": 249,
+    "trans_words": 56,
+    "trans_chars": 299
+   },
+   {
+    "doc": "MP2102",
+    "trl_words": 22,
+    "trl_chars": 110,
+    "trc_words": 22,
+    "trc_chars": 110,
+    "trans_words": 32,
+    "trans_chars": 157
+   },
+   {
+    "doc": "MP2103",
+    "trl_words": 9,
+    "trl_chars": 40,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2150",
+    "trl_words": 22,
+    "trl_chars": 103,
+    "trc_words": 21,
+    "trc_chars": 98,
+    "trans_words": 27,
+    "trans_chars": 130
+   },
+   {
+    "doc": "MP2151",
+    "trl_words": 26,
+    "trl_chars": 113,
+    "trc_words": 26,
+    "trc_chars": 103,
+    "trans_words": 28,
+    "trans_chars": 131
+   },
+   {
+    "doc": "MP2152",
+    "trl_words": 6,
+    "trl_chars": 28,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2153",
+    "trl_words": 25,
+    "trl_chars": 94,
+    "trc_words": 19,
+    "trc_chars": 69,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2154",
+    "trl_words": 23,
+    "trl_chars": 121,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2155",
+    "trl_words": 6,
+    "trl_chars": 30,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2201",
+    "trl_words": 9,
+    "trl_chars": 35,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2300",
+    "trl_words": 50,
+    "trl_chars": 167,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 50,
+    "trans_chars": 263
+   },
+   {
+    "doc": "MP2350",
+    "trl_words": 3,
+    "trl_chars": 9,
+    "trc_words": 3,
+    "trc_chars": 9,
+    "trans_words": 2,
+    "trans_chars": 12
+   },
+   {
+    "doc": "MP2351",
+    "trl_words": 9,
+    "trl_chars": 30,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP2352",
+    "trl_words": 34,
+    "trl_chars": 164,
+    "trc_words": 34,
+    "trc_chars": 156,
+    "trans_words": 32,
+    "trans_chars": 178
+   },
+   {
+    "doc": "MP2400",
+    "trl_words": 9,
+    "trl_chars": 59,
+    "trc_words": 8,
+    "trc_chars": 55,
+    "trans_words": 12,
+    "trans_chars": 74
+   },
+   {
+    "doc": "MP2500",
+    "trl_words": 34,
+    "trl_chars": 150,
+    "trc_words": 28,
+    "trc_chars": 124,
+    "trans_words": 27,
+    "trans_chars": 126
+   },
+   {
+    "doc": "MP2525",
+    "trl_words": 43,
+    "trl_chars": 165,
+    "trc_words": 37,
+    "trc_chars": 160,
+    "trans_words": 62,
+    "trans_chars": 274
+   },
+   {
+    "doc": "MP2561",
+    "trl_words": 20,
+    "trl_chars": 91,
+    "trc_words": 20,
+    "trc_chars": 85,
+    "trans_words": 33,
+    "trans_chars": 135
+   },
+   {
+    "doc": "MP3000",
+    "trl_words": 11,
+    "trl_chars": 41,
+    "trc_words": 11,
+    "trc_chars": 38,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP3001",
+    "trl_words": 18,
+    "trl_chars": 98,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP3002",
+    "trl_words": 10,
+    "trl_chars": 53,
+    "trc_words": 13,
+    "trc_chars": 51,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP3004",
+    "trl_words": 20,
+    "trl_chars": 93,
+    "trc_words": 20,
+    "trc_chars": 74,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP3007",
+    "trl_words": 8,
+    "trl_chars": 28,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP3024",
+    "trl_words": 19,
+    "trl_chars": 92,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP3026",
+    "trl_words": 4,
+    "trl_chars": 14,
+    "trc_words": 4,
+    "trc_chars": 12,
+    "trans_words": 4,
+    "trans_chars": 14
+   },
+   {
+    "doc": "MP3077",
+    "trl_words": 9,
+    "trl_chars": 26,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP3257",
+    "trl_words": 5,
+    "trl_chars": 22,
+    "trc_words": 6,
+    "trc_chars": 18,
+    "trans_words": 6,
+    "trans_chars": 20
+   },
+   {
+    "doc": "MP3258",
+    "trl_words": 0,
+    "trl_chars": 0,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP3584",
+    "trl_words": 52,
+    "trl_chars": 337,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 103,
+    "trans_chars": 439
+   },
+   {
+    "doc": "MP3589",
+    "trl_words": 50,
+    "trl_chars": 249,
+    "trc_words": 51,
+    "trc_chars": 280,
+    "trans_words": 72,
+    "trans_chars": 405
+   },
+   {
+    "doc": "MP3591",
+    "trl_words": 24,
+    "trl_chars": 105,
+    "trc_words": 23,
+    "trc_chars": 102,
+    "trans_words": 28,
+    "trans_chars": 123
+   },
+   {
+    "doc": "MP3593",
+    "trl_words": 12,
+    "trl_chars": 70,
+    "trc_words": 13,
+    "trc_chars": 41,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP3594",
+    "trl_words": 33,
+    "trl_chars": 161,
+    "trc_words": 32,
+    "trc_chars": 126,
+    "trans_words": 37,
+    "trans_chars": 182
+   },
+   {
+    "doc": "MP3595",
+    "trl_words": 5,
+    "trl_chars": 32,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP5250",
+    "trl_words": 11,
+    "trl_chars": 53,
+    "trc_words": 12,
+    "trc_chars": 41,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP5252",
+    "trl_words": 1,
+    "trl_chars": 8,
+    "trc_words": 1,
+    "trc_chars": 8,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP5253",
+    "trl_words": 14,
+    "trl_chars": 67,
+    "trc_words": 13,
+    "trc_chars": 62,
+    "trans_words": 16,
+    "trans_chars": 87
+   },
+   {
+    "doc": "MP5254",
+    "trl_words": 11,
+    "trl_chars": 51,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 0,
+    "trans_chars": 0
+   },
+   {
+    "doc": "MP5650",
+    "trl_words": 59,
+    "trl_chars": 346,
+    "trc_words": 76,
+    "trc_chars": 333,
+    "trans_words": 79,
+    "trans_chars": 349
+   },
+   {
+    "doc": "MP5651",
+    "trl_words": 10,
+    "trl_chars": 59,
+    "trc_words": 10,
+    "trc_chars": 46,
+    "trans_words": 10,
+    "trans_chars": 51
+   },
+   {
+    "doc": "MP5652",
+    "trl_words": 70,
+    "trl_chars": 186,
+    "trc_words": 43,
+    "trc_chars": 170,
+    "trans_words": 45,
+    "trans_chars": 191
+   },
+   {
+    "doc": "MP6000",
+    "trl_words": 62,
+    "trl_chars": 277,
+    "trc_words": 0,
+    "trc_chars": 0,
+    "trans_words": 81,
+    "trans_chars": 403
+   },
+   {
+    "doc": "MP6003",
+    "trl_words": 37,
+    "trl_chars": 148,
+    "trc_words": 37,
+    "trc_chars": 148,
+    "trans_words": 68,
+    "trans_chars": 346
+   }
+  ]
+ },
+ "titus": {
+  "n_files_total": 2355,
+  "n_text_chunks": 2111,
+  "n_frame_index": 216,
+  "n_lexicon": 28,
+  "groups": {
+   "andoshn": {
+    "files": 16,
+    "canonical_words": 1778,
+    "duplicate_rendering_words": 1650,
+    "variant_words": 0,
+    "trl_words": 1778,
+    "trc_words": 1650,
+    "subcorpus": "zoroastrian",
+    "work": "Handarz ī Ōšnar ī Dānāg"
+   },
+   "arda": {
+    "files": 101,
+    "canonical_words": 10477,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 10477,
+    "subcorpus": "zoroastrian",
+    "work": "Ardā Wīrāz Nāmag"
+   },
+   "bundahis": {
+    "files": 29,
+    "canonical_words": 15331,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 15331,
+    "subcorpus": "zoroastrian",
+    "work": "Bundahišn (Indian)"
+   },
+   "dadden": {
+    "files": 93,
+    "canonical_words": 33035,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 33035,
+    "subcorpus": "zoroastrian",
+    "work": "Dādestān ī Dēnīg"
+   },
+   "dk4": {
+    "files": 111,
+    "canonical_words": 4665,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 4665,
+    "subcorpus": "zoroastrian",
+    "work": "Dēnkard Book 4"
+   },
+   "dk5": {
+    "files": 24,
+    "canonical_words": 8215,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 14,
+    "trc_words": 8201,
+    "subcorpus": "zoroastrian",
+    "work": "Dēnkard Book 5"
+   },
+   "dk6": {
+    "files": 613,
+    "canonical_words": 25447,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 25447,
+    "subcorpus": "zoroastrian",
+    "work": "Dēnkard Book 6"
+   },
+   "dk7": {
+    "files": 12,
+    "canonical_words": 18519,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 18519,
+    "subcorpus": "zoroastrian",
+    "work": "Dēnkard Book 7"
+   },
+   "jamas": {
+    "files": 37,
+    "canonical_words": 24690,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 24690,
+    "subcorpus": "zoroastrian",
+    "work": "Minor texts (Jamasp-Asana)"
+   },
+   "kap": {
+    "files": 19,
+    "canonical_words": 6598,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 6598,
+    "subcorpus": "zoroastrian",
+    "work": "Kārnāmag ī Ardašīr"
+   },
+   "manre": {
+    "files": 134,
+    "canonical_words": 23724,
+    "duplicate_rendering_words": 23634,
+    "variant_words": 0,
+    "trl_words": 23724,
+    "trc_words": 23634,
+    "subcorpus": "manichaean_mixed",
+    "work": "Manichaean Reader (MP+Parthian+Sogdian)"
+   },
+   "mhd": {
+    "files": 42,
+    "canonical_words": 26450,
+    "duplicate_rendering_words": 0,
+    "variant_words": 310,
+    "trl_words": 26450,
+    "trc_words": 0,
+    "subcorpus": "zoroastrian",
+    "work": "Mādayān ī Hazār Dādestān"
+   },
+   "mirma": {
+    "files": 364,
+    "canonical_words": 61316,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 61316,
+    "trc_words": 0,
+    "subcorpus": "manichaean_mixed",
+    "work": "Corpus of Manichaean Texts (MP+Parthian+Sogdian)"
+   },
+   "mpt": {
+    "files": 7,
+    "canonical_words": 4895,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 4895,
+    "subcorpus": "zoroastrian",
+    "work": "Other minor texts"
+   },
+   "mx": {
+    "files": 63,
+    "canonical_words": 13596,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 13596,
+    "subcorpus": "zoroastrian",
+    "work": "Mēnōg ī Xrad"
+   },
+   "oavpt": {
+    "files": 23,
+    "canonical_words": 16604,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 16604,
+    "subcorpus": "zand",
+    "work": "Pahlavi Zand of Old Avestan Yasna"
+   },
+   "pahlriv": {
+    "files": 65,
+    "canonical_words": 27094,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 27094,
+    "subcorpus": "zoroastrian",
+    "work": "Pahlavi Rivāyat"
+   },
+   "psalter": {
+    "files": 26,
+    "canonical_words": 2173,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 2173,
+    "trc_words": 0,
+    "subcorpus": "psalter",
+    "work": "Middle Persian Psalter"
+   },
+   "purs": {
+    "files": 59,
+    "canonical_words": 4992,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 4992,
+    "subcorpus": "zand",
+    "work": "Pursišnīhā (Pahlavi Zand)"
+   },
+   "serms": {
+    "files": 14,
+    "canonical_words": 1858,
+    "duplicate_rendering_words": 0,
+    "variant_words": 2894,
+    "trl_words": 1858,
+    "trc_words": 0,
+    "subcorpus": "parthian_sogdian",
+    "work": "Sermon of the Soul (Parthian+Sogdian, NOT MP)"
+   },
+   "vd19": {
+    "files": 50,
+    "canonical_words": 2687,
+    "duplicate_rendering_words": 2332,
+    "variant_words": 864,
+    "trl_words": 2645,
+    "trc_words": 2374,
+    "subcorpus": "zand",
+    "work": "Pahlavi Zand of Videvdad ch.19"
+   },
+   "vdp": {
+    "files": 9,
+    "canonical_words": 18513,
+    "duplicate_rendering_words": 16680,
+    "variant_words": 0,
+    "trl_words": 18396,
+    "trc_words": 16797,
+    "subcorpus": "zand",
+    "work": "Pahlavi Zand of Videvdad"
+   },
+   "yavpt": {
+    "files": 11,
+    "canonical_words": 9462,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 0,
+    "trc_words": 9462,
+    "subcorpus": "zand",
+    "work": "Pahlavi Zand of Young Avestan Yasna"
+   },
+   "yvrpt": {
+    "files": 96,
+    "canonical_words": 46154,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 82,
+    "trc_words": 46072,
+    "subcorpus": "zand",
+    "work": "Pahlavi Zand of Yasna + Visperad"
+   },
+   "zadspram": {
+    "files": 36,
+    "canonical_words": 17062,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 17062,
+    "trc_words": 0,
+    "subcorpus": "zoroastrian",
+    "work": "Vizīdagīhā ī Zādspram"
+   },
+   "zwy": {
+    "files": 11,
+    "canonical_words": 5449,
+    "duplicate_rendering_words": 0,
+    "variant_words": 0,
+    "trl_words": 5449,
+    "trc_words": 0,
+    "subcorpus": "zoroastrian",
+    "work": "Zand ī Vohuman Yasn"
+   },
+   "snstr": {
+    "files": 46,
+    "canonical_words": 15847,
+    "duplicate_rendering_words": 15517,
+    "variant_words": 0,
+    "trl_words": 15517,
+    "trc_words": 15837,
+    "subcorpus": "zoroastrian",
+    "work": "Šāyast-nē-šāyast (trl+trc counted once)"
+   }
+  }
+ },
+ "sasanika": {
+  "totals": {
+   "pages": 65,
+   "pages_with_text": 28,
+   "canonical_words": 1221,
+   "translation_words": 3990,
+   "by_period": {
+    "Sasanian": {
+     "pages": 14,
+     "words": 886
+    },
+    "undated": {
+     "pages": 5,
+     "words": 189
+    },
+    "Early Islamic": {
+     "pages": 8,
+     "words": 146
+    },
+    "Later Middle Persian": {
+     "pages": 1,
+     "words": 0
+    }
+   }
+  },
+  "per_page": [
+   {
+    "id": "ardaxsir-ohrmazd-naqs-e-rostam-anrm-ab",
+    "period": "Sasanian",
+    "trl_words": 17,
+    "trc_words": 17,
+    "canonical_words": 17,
+    "translation_words": 28,
+    "inv_trl_chars": 88,
+    "inv_trc_chars": 88
+   },
+   {
+    "id": "sapur-is-inscription-kaba-ye-zartost-skz",
+    "period": "Sasanian",
+    "trl_words": 2,
+    "trc_words": 196,
+    "canonical_words": 198,
+    "translation_words": 521,
+    "inv_trl_chars": 0,
+    "inv_trc_chars": 856
+   },
+   {
+    "id": "sapur-is-inscription-hajjiabad-sh",
+    "period": "Sasanian",
+    "trl_words": 116,
+    "trc_words": 114,
+    "canonical_words": 116,
+    "translation_words": 255,
+    "inv_trl_chars": 440,
+    "inv_trc_chars": 423
+   },
+   {
+    "id": "sapur-is-inscription-naqs-e-rajab-snrb",
+    "period": "Sasanian",
+    "trl_words": 29,
+    "trc_words": 29,
+    "canonical_words": 29,
+    "translation_words": 45,
+    "inv_trl_chars": 118,
+    "inv_trc_chars": 117
+   },
+   {
+    "id": "sapur-ii-sapur-iiis-inscription-ṭaq-e-bustan-stbn-i-ii",
+    "period": "Sasanian",
+    "trl_words": 33,
+    "trc_words": 33,
+    "canonical_words": 33,
+    "translation_words": 267,
+    "inv_trl_chars": 271,
+    "inv_trc_chars": 266
+   },
+   {
+    "id": "sapur-ii-inscription-bisapur-bsm",
+    "period": "Sasanian",
+    "trl_words": 7,
+    "trc_words": 8,
+    "canonical_words": 8,
+    "translation_words": 98,
+    "inv_trl_chars": 40,
+    "inv_trc_chars": 40
+   },
+   {
+    "id": "sabuhr-sakansah-inscription-persepolis-sps-i",
+    "period": "Sasanian",
+    "trl_words": 151,
+    "trc_words": 148,
+    "canonical_words": 151,
+    "translation_words": 272,
+    "inv_trl_chars": 604,
+    "inv_trc_chars": 620
+   },
+   {
+    "id": "wahram-narseh-inscripiton-at-besapur-nvs",
+    "period": "Sasanian",
+    "trl_words": 34,
+    "trc_words": 35,
+    "canonical_words": 35,
+    "translation_words": 133,
+    "inv_trl_chars": 139,
+    "inv_trc_chars": 142
+   },
+   {
+    "id": "abnun-inscription",
+    "period": "Sasanian",
+    "trl_words": 18,
+    "trc_words": 18,
+    "canonical_words": 18,
+    "translation_words": 475,
+    "inv_trl_chars": 558,
+    "inv_trc_chars": 560
+   },
+   {
+    "id": "laḵ-mazar",
+    "period": "undated",
+    "trl_words": 3,
+    "trc_words": 3,
+    "canonical_words": 3,
+    "translation_words": 146,
+    "inv_trl_chars": 80,
+    "inv_trc_chars": 44
+   },
+   {
+    "id": "mehr-narseh-inscription-at-firuzabad-mnfd",
+    "period": "Sasanian",
+    "trl_words": 42,
+    "trc_words": 42,
+    "canonical_words": 42,
+    "translation_words": 147,
+    "inv_trl_chars": 166,
+    "inv_trc_chars": 161
+   },
+   {
+    "id": "meshginshahr-inscription",
+    "period": "Sasanian",
+    "trl_words": 107,
+    "trc_words": 0,
+    "canonical_words": 107,
+    "translation_words": 178,
+    "inv_trl_chars": 332,
+    "inv_trc_chars": 0
+   },
+   {
+    "id": "qala-bahman",
+    "period": "Early Islamic",
+    "trl_words": 15,
+    "trc_words": 0,
+    "canonical_words": 15,
+    "translation_words": 101,
+    "inv_trl_chars": 48,
+    "inv_trc_chars": 0
+   },
+   {
+    "id": "qalayi-istakhr-fars-graffiti",
+    "period": "Early Islamic",
+    "trl_words": 50,
+    "trc_words": 79,
+    "canonical_words": 79,
+    "translation_words": 146,
+    "inv_trl_chars": 144,
+    "inv_trc_chars": 184
+   },
+   {
+    "id": "bahmandiz-inscription",
+    "period": "undated",
+    "trl_words": 19,
+    "trc_words": 15,
+    "canonical_words": 19,
+    "translation_words": 95,
+    "inv_trl_chars": 44,
+    "inv_trc_chars": 53
+   },
+   {
+    "id": "cheshmeh-naz",
+    "period": "undated",
+    "trl_words": 32,
+    "trc_words": 31,
+    "canonical_words": 32,
+    "translation_words": 102,
+    "inv_trl_chars": 105,
+    "inv_trc_chars": 113
+   },
+   {
+    "id": "eqlid-inscription",
+    "period": "Sasanian",
+    "trl_words": 79,
+    "trc_words": 81,
+    "canonical_words": 81,
+    "translation_words": 211,
+    "inv_trl_chars": 214,
+    "inv_trc_chars": 238
+   },
+   {
+    "id": "kamfiruz",
+    "period": "Early Islamic",
+    "trl_words": 34,
+    "trc_words": 43,
+    "canonical_words": 43,
+    "translation_words": 134,
+    "inv_trl_chars": 120,
+    "inv_trc_chars": 126
+   },
+   {
+    "id": "tang-e-bulaghi-inscription",
+    "period": "undated",
+    "trl_words": 122,
+    "trc_words": 0,
+    "canonical_words": 122,
+    "translation_words": 135,
+    "inv_trl_chars": 405,
+    "inv_trc_chars": 0
+   },
+   {
+    "id": "darband-wall-inscription",
+    "period": "Sasanian",
+    "trl_words": 0,
+    "trc_words": 0,
+    "canonical_words": 0,
+    "translation_words": 0,
+    "inv_trl_chars": 0,
+    "inv_trc_chars": 0
+   },
+   {
+    "id": "kaṇheri-caves",
+    "period": "Early Islamic",
+    "trl_words": 0,
+    "trc_words": 0,
+    "canonical_words": 0,
+    "translation_words": 0,
+    "inv_trl_chars": 0,
+    "inv_trc_chars": 0
+   },
+   {
+    "id": "istanbul-sarcophagus",
+    "period": "undated",
+    "trl_words": 13,
+    "trc_words": 12,
+    "canonical_words": 13,
+    "translation_words": 132,
+    "inv_trl_chars": 29,
+    "inv_trc_chars": 33
+   },
+   {
+    "id": "processional-cross-of-herat",
+    "period": "Sasanian",
+    "trl_words": 0,
+    "trc_words": 51,
+    "canonical_words": 51,
+    "translation_words": 178,
+    "inv_trl_chars": 0,
+    "inv_trc_chars": 324
+   },
+   {
+    "id": "quilon-copper-plates",
+    "period": "Early Islamic",
+    "trl_words": 0,
+    "trc_words": 0,
+    "canonical_words": 0,
+    "translation_words": 0,
+    "inv_trl_chars": 0,
+    "inv_trc_chars": 0
+   },
+   {
+    "id": "towers-of-lajim-inscription",
+    "period": "Later Middle Persian",
+    "trl_words": 0,
+    "trc_words": 0,
+    "canonical_words": 0,
+    "translation_words": 0,
+    "inv_trl_chars": 0,
+    "inv_trc_chars": 0
+   },
+   {
+    "id": "mil-i-radkan-inscription",
+    "period": "Early Islamic",
+    "trl_words": 0,
+    "trc_words": 0,
+    "canonical_words": 0,
+    "translation_words": 0,
+    "inv_trl_chars": 0,
+    "inv_trc_chars": 0
+   },
+   {
+    "id": "phanom-surin-shipwreck-shards",
+    "period": "Early Islamic",
+    "trl_words": 7,
+    "trc_words": 2,
+    "canonical_words": 9,
+    "translation_words": 94,
+    "inv_trl_chars": 6,
+    "inv_trc_chars": 22
+   },
+   {
+    "id": "reshui",
+    "period": "Early Islamic",
+    "trl_words": 0,
+    "trc_words": 0,
+    "canonical_words": 0,
+    "translation_words": 97,
+    "inv_trl_chars": 0,
+    "inv_trc_chars": 0
+   }
+  ]
+ }
+}
