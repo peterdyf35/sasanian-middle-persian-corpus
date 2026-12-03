@@ -276,8 +276,8 @@ for the full labelling instructions.
 ## 11. Branch, commits, verification
 
 - Branch: `mpcd-data-sourcing` (from main `dc668a4`).
-- Commits: `041ed0b` (email draft, NOT SENT) + the report/pack commit
-  (see git log).
+- Commits: `041ed0b` (email draft, NOT SENT) + `fd9f11a` (this report +
+  labeling pack). Both pushed to `origin/mpcd-data-sourcing`.
 - `main` still at `dc668a4`; `git diff main` is empty for `converter/`,
   `mapping.json`, `unified/`, `toolkit/`, and all of `ml-spelling/`.
   Only `18_Raw_Pahlavi_Script/mpcd-sourcing/` is new.
