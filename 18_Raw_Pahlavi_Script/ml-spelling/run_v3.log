@@ -1,0 +1,417 @@
+=== e1_baseline START 2026-12-02T22:55:53Z ===
+/home/hatch/workspace/venvs/mp-lm/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+train=779 dev=75 test=90 pretrain=0 in_vocab=48 out_vocab=28 copy=False
+params=243228
+  [gold] epoch 1/400 loss=2.4946 (6s)
+  [gold] epoch 25/400 loss=0.1049 (83s)
+  [gold] eval ep25: dev string 33/75 sign 34/75 | test(ref) string 36/90 sign 38/90
+  [gold] epoch 50/400 loss=0.0408 (173s)
+  [gold] eval ep50: dev string 31/75 sign 31/75 | test(ref) string 30/90 sign 33/90
+  [gold] epoch 75/400 loss=0.0032 (254s)
+  [gold] eval ep75: dev string 31/75 sign 31/75 | test(ref) string 31/90 sign 33/90
+  [gold] epoch 100/400 loss=0.0045 (331s)
+  [gold] eval ep100: dev string 23/75 sign 24/75 | test(ref) string 35/90 sign 37/90
+  [gold] epoch 125/400 loss=0.0923 (430s)
+  [gold] eval ep125: dev string 25/75 sign 25/75 | test(ref) string 27/90 sign 30/90
+  [gold] early stop at epoch 125
+training done in 433s (stopped at epoch 125); best dev epoch 25: dev string 33/75, sign 34/75; test at that epoch: string 36/90, sign 38/90
+saved seq2seq_v3_e1_baseline_checkpoint.pt and seq2seq_v3_e1_baseline_results.json
+{
+ "dev": {
+  "greedy": {
+   "string_exact": {
+    "correct": 33,
+    "total": 75,
+    "accuracy": 0.44
+   },
+   "sign_exact": {
+    "correct": 34,
+    "total": 75,
+    "accuracy": 0.4533
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 35,
+    "total": 75,
+    "accuracy": 0.4667
+   },
+   "sign_exact": {
+    "correct": 36,
+    "total": 75,
+    "accuracy": 0.48
+   }
+  },
+  "hybrid": {
+   "threshold_dev_selected": -0.3,
+   "scores_by_threshold": {
+    "-99.0": 37,
+    "-3.0": 37,
+    "-2.0": 37,
+    "-1.5": 37,
+    "-1.0": 37,
+    "-0.7": 37,
+    "-0.5": 37,
+    "-0.3": 39
+   },
+   "correct": 39,
+   "total": 75,
+   "oracle": 44
+  }
+ },
+ "test": {
+  "greedy": {
+   "string_exact": {
+    "correct": 36,
+    "total": 90,
+    "accuracy": 0.4
+   },
+   "sign_exact": {
+    "correct": 38,
+    "total": 90,
+    "accuracy": 0.4222
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 36,
+    "total": 90,
+    "accuracy": 0.4
+   },
+   "sign_exact": {
+    "correct": 38,
+    "total": 90,
+    "accuracy": 0.4222
+   }
+  },
+  "hybrid": {
+   "threshold": -0.3,
+   "correct": 38,
+   "total": 90,
+   "oracle": 45
+  }
+ }
+}
+=== e1_baseline EXIT 0 2026-12-02T23:03:53Z ===
+[e1_baseline] dev beam sign 36/75 hybrid 39/75 (thr -0.3) | test beam sign 38/90 greedy 38/90 hybrid 38/90 oracle 45/90 | best epoch 25
+=== e2_copy START 2026-12-02T23:03:53Z ===
+/home/hatch/workspace/venvs/mp-lm/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+train=779 dev=75 test=90 pretrain=0 in_vocab=48 out_vocab=28 copy=True
+params=243549
+  [gold] epoch 1/400 loss=1.9308 (7s)
+  [gold] epoch 25/400 loss=0.2536 (97s)
+  [gold] eval ep25: dev string 40/75 sign 40/75 | test(ref) string 47/90 sign 48/90
+  [gold] epoch 50/400 loss=0.0827 (195s)
+  [gold] eval ep50: dev string 41/75 sign 41/75 | test(ref) string 45/90 sign 47/90
+  [gold] epoch 75/400 loss=0.0654 (287s)
+  [gold] eval ep75: dev string 36/75 sign 36/75 | test(ref) string 42/90 sign 43/90
+  [gold] epoch 100/400 loss=0.0160 (377s)
+  [gold] eval ep100: dev string 37/75 sign 37/75 | test(ref) string 43/90 sign 45/90
+  [gold] epoch 125/400 loss=0.0349 (466s)
+  [gold] eval ep125: dev string 39/75 sign 41/75 | test(ref) string 47/90 sign 47/90
+  [gold] epoch 150/400 loss=0.0179 (555s)
+  [gold] eval ep150: dev string 37/75 sign 38/75 | test(ref) string 44/90 sign 45/90
+  [gold] early stop at epoch 150
+training done in 557s (stopped at epoch 150); best dev epoch 50: dev string 41/75, sign 41/75; test at that epoch: string 45/90, sign 47/90
+saved seq2seq_v3_e2_copy_checkpoint.pt and seq2seq_v3_e2_copy_results.json
+{
+ "dev": {
+  "greedy": {
+   "string_exact": {
+    "correct": 41,
+    "total": 75,
+    "accuracy": 0.5467
+   },
+   "sign_exact": {
+    "correct": 41,
+    "total": 75,
+    "accuracy": 0.5467
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 42,
+    "total": 75,
+    "accuracy": 0.56
+   },
+   "sign_exact": {
+    "correct": 42,
+    "total": 75,
+    "accuracy": 0.56
+   }
+  },
+  "hybrid": {
+   "threshold_dev_selected": -0.3,
+   "scores_by_threshold": {
+    "-99.0": 43,
+    "-3.0": 43,
+    "-2.0": 43,
+    "-1.5": 43,
+    "-1.0": 43,
+    "-0.7": 43,
+    "-0.5": 43,
+    "-0.3": 44
+   },
+   "correct": 44,
+   "total": 75,
+   "oracle": 47
+  }
+ },
+ "test": {
+  "greedy": {
+   "string_exact": {
+    "correct": 45,
+    "total": 90,
+    "accuracy": 0.5
+   },
+   "sign_exact": {
+    "correct": 47,
+    "total": 90,
+    "accuracy": 0.5222
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 46,
+    "total": 90,
+    "accuracy": 0.5111
+   },
+   "sign_exact": {
+    "correct": 48,
+    "total": 90,
+    "accuracy": 0.5333
+   }
+  },
+  "hybrid": {
+   "threshold": -0.3,
+   "correct": 48,
+   "total": 90,
+   "oracle": 52
+  }
+ }
+}
+=== e2_copy EXIT 0 2026-12-02T23:14:08Z ===
+[e2_copy] dev beam sign 42/75 hybrid 44/75 (thr -0.3) | test beam sign 48/90 greedy 47/90 hybrid 48/90 oracle 52/90 | best epoch 50
+=== e3_pretrain START 2026-12-02T23:14:08Z ===
+/home/hatch/workspace/venvs/mp-lm/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+train=779 dev=75 test=90 pretrain=540 in_vocab=57 out_vocab=28 copy=False
+params=243804
+phase 1: pre-training on 540 pairs for 60 epochs
+  [pretrain] epoch 1/60 loss=2.5674 (7s)
+  [pretrain] epoch 25/60 loss=0.1480 (79s)
+  [pretrain] eval ep25: dev string 8/75 sign 9/75 | test(ref) string 8/90 sign 10/90
+  [pretrain] epoch 50/60 loss=0.0965 (156s)
+  [pretrain] eval ep50: dev string 3/75 sign 3/75 | test(ref) string 5/90 sign 5/90
+  [pretrain] eval ep60: dev string 4/75 sign 4/75 | test(ref) string 4/90 sign 4/90
+phase 1 done (best dev epoch 25: dev 8/75); re-init optimiser for fine-tuning
+  [gold] epoch 1/400 loss=1.5654 (191s)
+  [gold] epoch 25/400 loss=0.0608 (263s)
+  [gold] eval ep25: dev string 25/75 sign 25/75 | test(ref) string 31/90 sign 32/90
+  [gold] epoch 50/400 loss=0.0297 (363s)
+  [gold] eval ep50: dev string 27/75 sign 27/75 | test(ref) string 32/90 sign 34/90
+  [gold] epoch 75/400 loss=0.0817 (443s)
+  [gold] eval ep75: dev string 22/75 sign 23/75 | test(ref) string 29/90 sign 31/90
+  [gold] epoch 100/400 loss=0.0014 (524s)
+  [gold] eval ep100: dev string 29/75 sign 29/75 | test(ref) string 30/90 sign 31/90
+  [gold] epoch 125/400 loss=0.0053 (600s)
+  [gold] eval ep125: dev string 24/75 sign 24/75 | test(ref) string 37/90 sign 38/90
+  [gold] epoch 150/400 loss=0.0007 (671s)
+  [gold] eval ep150: dev string 25/75 sign 25/75 | test(ref) string 36/90 sign 37/90
+  [gold] epoch 175/400 loss=0.2609 (746s)
+  [gold] eval ep175: dev string 15/75 sign 16/75 | test(ref) string 27/90 sign 28/90
+  [gold] epoch 200/400 loss=0.0015 (820s)
+  [gold] eval ep200: dev string 23/75 sign 24/75 | test(ref) string 34/90 sign 35/90
+  [gold] early stop at epoch 200
+training done in 821s (stopped at epoch 200); best dev epoch 100: dev string 29/75, sign 29/75; test at that epoch: string 30/90, sign 31/90
+saved seq2seq_v3_e3_pretrain_checkpoint.pt and seq2seq_v3_e3_pretrain_results.json
+{
+ "dev": {
+  "greedy": {
+   "string_exact": {
+    "correct": 29,
+    "total": 75,
+    "accuracy": 0.3867
+   },
+   "sign_exact": {
+    "correct": 29,
+    "total": 75,
+    "accuracy": 0.3867
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 28,
+    "total": 75,
+    "accuracy": 0.3733
+   },
+   "sign_exact": {
+    "correct": 28,
+    "total": 75,
+    "accuracy": 0.3733
+   }
+  },
+  "hybrid": {
+   "threshold_dev_selected": -0.3,
+   "scores_by_threshold": {
+    "-99.0": 29,
+    "-3.0": 29,
+    "-2.0": 29,
+    "-1.5": 29,
+    "-1.0": 29,
+    "-0.7": 29,
+    "-0.5": 30,
+    "-0.3": 30
+   },
+   "correct": 30,
+   "total": 75,
+   "oracle": 38
+  }
+ },
+ "test": {
+  "greedy": {
+   "string_exact": {
+    "correct": 30,
+    "total": 90,
+    "accuracy": 0.3333
+   },
+   "sign_exact": {
+    "correct": 31,
+    "total": 90,
+    "accuracy": 0.3444
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 31,
+    "total": 90,
+    "accuracy": 0.3444
+   },
+   "sign_exact": {
+    "correct": 32,
+    "total": 90,
+    "accuracy": 0.3556
+   }
+  },
+  "hybrid": {
+   "threshold": -0.3,
+   "correct": 35,
+   "total": 90,
+   "oracle": 45
+  }
+ }
+}
+=== e3_pretrain EXIT 0 2026-12-02T23:28:22Z ===
+[e3_pretrain] dev beam sign 28/75 hybrid 30/75 (thr -0.3) | test beam sign 32/90 greedy 31/90 hybrid 35/90 oracle 45/90 | best epoch 100
+=== e4_copy_pretrain START 2026-12-02T23:28:22Z ===
+/home/hatch/workspace/venvs/mp-lm/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+train=779 dev=75 test=90 pretrain=540 in_vocab=57 out_vocab=28 copy=True
+params=244125
+phase 1: pre-training on 540 pairs for 60 epochs
+  [pretrain] epoch 1/60 loss=2.2587 (7s)
+=== e4_copy_pretrain RESTART (after runtime restart killed it) 2026-12-02T23:38:40Z ===
+/home/hatch/workspace/venvs/mp-lm/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+train=779 dev=75 test=90 pretrain=540 in_vocab=57 out_vocab=28 copy=True
+params=244125
+phase 1: pre-training on 540 pairs for 60 epochs
+  [pretrain] epoch 1/60 loss=2.2587 (7s)
+  [pretrain] epoch 25/60 loss=0.2884 (75s)
+  [pretrain] eval ep25: dev string 10/75 sign 11/75 | test(ref) string 16/90 sign 23/90
+  [pretrain] epoch 50/60 loss=0.1341 (147s)
+  [pretrain] eval ep50: dev string 12/75 sign 13/75 | test(ref) string 19/90 sign 25/90
+  [pretrain] eval ep60: dev string 8/75 sign 8/75 | test(ref) string 14/90 sign 19/90
+phase 1 done (best dev epoch 50: dev 12/75); re-init optimiser for fine-tuning
+  [gold] epoch 1/400 loss=1.3955 (178s)
+  [gold] epoch 25/400 loss=0.0947 (249s)
+  [gold] eval ep25: dev string 37/75 sign 38/75 | test(ref) string 43/90 sign 45/90
+  [gold] epoch 50/400 loss=0.1068 (319s)
+  [gold] eval ep50: dev string 32/75 sign 32/75 | test(ref) string 42/90 sign 44/90
+  [gold] epoch 75/400 loss=0.0206 (393s)
+  [gold] eval ep75: dev string 37/75 sign 38/75 | test(ref) string 45/90 sign 47/90
+  [gold] epoch 100/400 loss=0.0268 (462s)
+  [gold] eval ep100: dev string 37/75 sign 39/75 | test(ref) string 39/90 sign 41/90
+  [gold] epoch 125/400 loss=0.0334 (549s)
+  [gold] eval ep125: dev string 35/75 sign 37/75 | test(ref) string 35/90 sign 37/90
+  [gold] early stop at epoch 125
+training done in 552s (stopped at epoch 125); best dev epoch 25: dev string 37/75, sign 38/75; test at that epoch: string 43/90, sign 45/90
+saved seq2seq_v3_e4_copy_pretrain_checkpoint.pt and seq2seq_v3_e4_copy_pretrain_results.json
+{
+ "dev": {
+  "greedy": {
+   "string_exact": {
+    "correct": 37,
+    "total": 75,
+    "accuracy": 0.4933
+   },
+   "sign_exact": {
+    "correct": 38,
+    "total": 75,
+    "accuracy": 0.5067
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 38,
+    "total": 75,
+    "accuracy": 0.5067
+   },
+   "sign_exact": {
+    "correct": 40,
+    "total": 75,
+    "accuracy": 0.5333
+   }
+  },
+  "hybrid": {
+   "threshold_dev_selected": -0.5,
+   "scores_by_threshold": {
+    "-99.0": 41,
+    "-3.0": 41,
+    "-2.0": 41,
+    "-1.5": 41,
+    "-1.0": 41,
+    "-0.7": 42,
+    "-0.5": 43,
+    "-0.3": 40
+   },
+   "correct": 43,
+   "total": 75,
+   "oracle": 46
+  }
+ },
+ "test": {
+  "greedy": {
+   "string_exact": {
+    "correct": 43,
+    "total": 90,
+    "accuracy": 0.4778
+   },
+   "sign_exact": {
+    "correct": 45,
+    "total": 90,
+    "accuracy": 0.5
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 43,
+    "total": 90,
+    "accuracy": 0.4778
+   },
+   "sign_exact": {
+    "correct": 46,
+    "total": 90,
+    "accuracy": 0.5111
+   }
+  },
+  "hybrid": {
+   "threshold": -0.5,
+   "correct": 47,
+   "total": 90,
+   "oracle": 51
+  }
+ }
+}

@@ -1,0 +1,3500 @@
+[
+ {
+  "trc": "any",
+  "m": "ʾxrn",
+  "trl_token": "ʾḤRN",
+  "doc": "MP0003"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlk'",
+  "doc": "MP0003"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭr'",
+  "doc": "MP0005"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0005"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0008"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0009"
+ },
+ {
+  "trc": "awiš",
+  "m": "ʾwbš",
+  "trl_token": "ʾwbš",
+  "doc": "MP0013"
+ },
+ {
+  "trc": "ēstēd",
+  "m": "ykʿymwnyd",
+  "trl_token": "YKʿYMWNyṭ",
+  "doc": "MP0013"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0013"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0022"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mtr'",
+  "doc": "MP0023"
+ },
+ {
+  "trc": "padīrāy",
+  "m": "pdgrʾy",
+  "trl_token": "pṭglʾy",
+  "doc": "MP0023"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0023"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭrˈ",
+  "doc": "MP0024"
+ },
+ {
+  "trc": "mihrīgān",
+  "m": "mdrykʾn",
+  "trl_token": "mṭrykʾn",
+  "doc": "MP0024"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlkˈ",
+  "doc": "MP0024"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0024"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0026"
+ },
+ {
+  "trc": "xwah",
+  "m": "ʿxdh",
+  "trl_token": "ʿḤṬH",
+  "doc": "MP0028"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0028"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlkˈ",
+  "doc": "MP0030"
+ },
+ {
+  "trc": "dibīr",
+  "m": "sprʾ",
+  "trl_token": "SPLʾ",
+  "doc": "MP0030"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0030"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭrˈ",
+  "doc": "MP0032"
+ },
+ {
+  "trc": "rõz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0032"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤTYMWNṭ",
+  "doc": "MP0032"
+ },
+ {
+  "trc": "ayādgār",
+  "m": "ʾyybʾdkʾr",
+  "trl_token": "ʾdybʾṭkʾl",
+  "doc": "MP0044"
+ },
+ {
+  "trc": "estēd",
+  "m": "ykʿymwnyd",
+  "trl_token": "YKʿYMWNyṭ",
+  "doc": "MP0044"
+ },
+ {
+  "trc": "kulāčag",
+  "m": "kwrʾzk",
+  "trl_token": "kwlʾck",
+  "doc": "MP0045"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0045"
+ },
+ {
+  "trc": "šahrewar",
+  "m": "šdrywr",
+  "trl_token": "šṭrywr",
+  "doc": "MP0046"
+ },
+ {
+  "trc": "ēg",
+  "m": "ʾyyn",
+  "trl_token": "ʾDYN'",
+  "doc": "MP0046"
+ },
+ {
+  "trc": "be",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP0046"
+ },
+ {
+  "trc": "mihrpanāh",
+  "m": "mdrpnʾh",
+  "trl_token": "mṭrpnʾh",
+  "doc": "MP0046"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP0047"
+ },
+ {
+  "trc": "ayārīh",
+  "m": "hyybʾryh",
+  "trl_token": "hdybʾlyh",
+  "doc": "MP0047"
+ },
+ {
+  "trc": "dādan",
+  "m": "yxbwndn",
+  "trl_token": "YḤBWNṭn",
+  "doc": "MP0047"
+ },
+ {
+  "trc": "sik",
+  "m": "hryʾ",
+  "trl_token": "HLYʾ",
+  "doc": "MP0048"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlk'",
+  "doc": "MP0048"
+ },
+ {
+  "trc": "nāmag",
+  "m": "gdk",
+  "trl_token": "GṬk'",
+  "doc": "MP0067"
+ },
+ {
+  "trc": "mayānǰīgān",
+  "m": "myyʾnzykʾn",
+  "trl_token": "mdyʾncykʾn",
+  "doc": "MP0067"
+ },
+ {
+  "trc": "gandum",
+  "m": "xg",
+  "trl_token": "ḤG",
+  "doc": "MP0067"
+ },
+ {
+  "trc": "any",
+  "m": "ʾxrn",
+  "trl_token": "ʾḤRN",
+  "doc": "MP0067"
+ },
+ {
+  "trc": "xūkčak",
+  "m": "hwkzk",
+  "trl_token": "hwkck'",
+  "doc": "MP0067"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0068"
+ },
+ {
+  "trc": "māh",
+  "m": "bryx",
+  "trl_token": "BRYḤ",
+  "doc": "MP0069"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭr'",
+  "doc": "MP0069"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP0069"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0069"
+ },
+ {
+  "trc": "ayādgār",
+  "m": "ʾyybʾdkʾr",
+  "trl_token": "ʾdybʾṭkʾl",
+  "doc": "MP0070"
+ },
+ {
+  "trc": "ēstēd",
+  "m": "ykʿymwnyd",
+  "trl_token": "YKʿYMWNyṭ",
+  "doc": "MP0070"
+ },
+ {
+  "trc": "ayādgār",
+  "m": "ʾyybʾdkʾr",
+  "trl_token": "ʾdybʾṭkʾl",
+  "doc": "MP0070"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0070"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP0071"
+ },
+ {
+  "trc": "awiš",
+  "m": "ʾwbš",
+  "trl_token": "ʾwbš",
+  "doc": "MP0073"
+ },
+ {
+  "trc": "ēstēd",
+  "m": "ykʿymwnyd",
+  "trl_token": "YKʿYMWNyṭ",
+  "doc": "MP0073"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ'",
+  "doc": "MP0073"
+ },
+ {
+  "trc": "sik",
+  "m": "xryʾ",
+  "trl_token": "ḤLYʾ",
+  "doc": "MP0074"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlk'",
+  "doc": "MP0074"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0074"
+ },
+ {
+  "trc": "šahrewar",
+  "m": "šdrywr",
+  "trl_token": "šṭrywr",
+  "doc": "MP0075"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭr'",
+  "doc": "MP0076"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0076"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭr'",
+  "doc": "MP0076"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0076"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭr'",
+  "doc": "MP0076"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0085"
+ },
+ {
+  "trc": "dalīgān",
+  "m": "yrykʾn",
+  "trl_token": "dlykʾn",
+  "doc": "MP0085"
+ },
+ {
+  "trc": "ǰaw",
+  "m": "šg",
+  "trl_token": "ŠG",
+  "doc": "MP0085"
+ },
+ {
+  "trc": "xarān",
+  "m": "xmrʾn",
+  "trl_token": "ḤMRʾn",
+  "doc": "MP0085"
+ },
+ {
+  "trc": "āwist",
+  "m": "xdymwnd",
+  "trl_token": "ḤTYMWNt",
+  "doc": "MP0085"
+ },
+ {
+  "trc": "mihrīgān",
+  "m": "mdrykʾn",
+  "trl_token": "mṭrykʾn",
+  "doc": "MP0093"
+ },
+ {
+  "trc": "xwāstag",
+  "m": "nksyʾ",
+  "trl_token": "NKSYʾ",
+  "doc": "MP0093"
+ },
+ {
+  "trc": "drahm",
+  "m": "zwzn",
+  "trl_token": "ẔWẔN",
+  "doc": "MP0093"
+ },
+ {
+  "trc": "gālīg",
+  "m": "gʾryk",
+  "trl_token": "gʾlyk",
+  "doc": "MP0147"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlkˈ",
+  "doc": "MP0147"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0147"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlkˈ",
+  "doc": "MP0286"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0286"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWMˈ",
+  "doc": "MP0401"
+ },
+ {
+  "trc": "ayārīh",
+  "m": "hyybʾryh",
+  "trl_token": "hdybʾlyh",
+  "doc": "MP0401"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0402"
+ },
+ {
+  "trc": "was",
+  "m": "kby",
+  "trl_token": "KBD",
+  "doc": "MP0402"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP0402"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0402"
+ },
+ {
+  "trc": "xwāstag",
+  "m": "nksyʾ",
+  "trl_token": "NKSYʾ",
+  "doc": "MP0402"
+ },
+ {
+  "trc": "mihrān",
+  "m": "mdrʾn",
+  "trl_token": "mṭrʾn",
+  "doc": "MP0402"
+ },
+ {
+  "trc": "dahēd",
+  "m": "yxbwnyd",
+  "trl_token": "YḤBWNyṭ",
+  "doc": "MP0402"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "was",
+  "m": "kby",
+  "trl_token": "KBD",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "mardom",
+  "m": "ʾnšwdʾ",
+  "trl_token": "ʾNŠWṬʾ",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "bawišn",
+  "m": "yxwwnšn",
+  "trl_token": "YḤWWNšn",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "dādan",
+  "m": "yxbwndn",
+  "trl_token": "YḤBWNṭn",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "bawišn",
+  "m": "yxwwnšn",
+  "trl_token": "YḤWWNšn",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0403"
+ },
+ {
+  "trc": "mihrīgān",
+  "m": "mdrykʾn",
+  "trl_token": "mṭrykʾn",
+  "doc": "MP0404"
+ },
+ {
+  "trc": "xwāstag",
+  "m": "nksyʾ",
+  "trl_token": "NKSYʾ",
+  "doc": "MP0404"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤTYMWNṭ",
+  "doc": "MP0404"
+ },
+ {
+  "trc": "paymōzan",
+  "m": "pdmwzn",
+  "trl_token": "pṭmwzn",
+  "doc": "MP0405"
+ },
+ {
+  "trc": "pambag",
+  "m": "pnbk",
+  "trl_token": "pnbk",
+  "doc": "MP0405"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0405"
+ },
+ {
+  "trc": "ēg",
+  "m": "ʾyyn",
+  "trl_token": "ʾDYN",
+  "doc": "MP0406"
+ },
+ {
+  "trc": "abāz",
+  "m": "rʾwxr",
+  "trl_token": "LʾWḤL",
+  "doc": "MP0406"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0406"
+ },
+ {
+  "trc": "ǰaw",
+  "m": "šg",
+  "trl_token": "ŠG",
+  "doc": "MP0407"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0407"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlkˈ",
+  "doc": "MP0408"
+ },
+ {
+  "trc": "any",
+  "m": "ʾxrn",
+  "trl_token": "ʾḤRN",
+  "doc": "MP0408"
+ },
+ {
+  "trc": "aswār",
+  "m": "pršyʾ",
+  "trl_token": "PRŠYʾ",
+  "doc": "MP0408"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0408"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP0409"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0409"
+ },
+ {
+  "trc": "xwāst",
+  "m": "bʿyxwnsd",
+  "trl_token": "BʿYḤWNsṭˈ",
+  "doc": "MP0410"
+ },
+ {
+  "trc": "aswār",
+  "m": "pršyʾ",
+  "trl_token": "PRŠYʾ",
+  "doc": "MP0411"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0411"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP0411"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyt",
+  "doc": "MP0411"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP0412"
+ },
+ {
+  "trc": "xwāstan",
+  "m": "bʿyxwnsdn",
+  "trl_token": "BʿYḤWNsṭn",
+  "doc": "MP0412"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0412"
+ },
+ {
+  "trc": "mihrōg",
+  "m": "mdrwk",
+  "trl_token": "mṭrwkˈ",
+  "doc": "MP0413"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlk",
+  "doc": "MP0413"
+ },
+ {
+  "trc": "amāh",
+  "m": "rnh",
+  "trl_token": "LNH",
+  "doc": "MP0413"
+ },
+ {
+  "trc": "ēstēd",
+  "m": "ykʿymwnyd",
+  "trl_token": "YKʿYMWNyṭ",
+  "doc": "MP0413"
+ },
+ {
+  "trc": "amāh",
+  "m": "rnh",
+  "trl_token": "LNH",
+  "doc": "MP0413"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤTYMWNṭ",
+  "doc": "MP0413"
+ },
+ {
+  "trc": "gandum",
+  "m": "xg",
+  "trl_token": "ḤG",
+  "doc": "MP0414"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0414"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0415"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP0415"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP0415"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭrˈ",
+  "doc": "MP0416"
+ },
+ {
+  "trc": "ǰaw",
+  "m": "šg",
+  "trl_token": "ŠG",
+  "doc": "MP0416"
+ },
+ {
+  "trc": "paymān",
+  "m": "pdmʾn",
+  "trl_token": "pṭmʾn",
+  "doc": "MP0416"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP0417"
+ },
+ {
+  "trc": "mihrān",
+  "m": "mdrʾn",
+  "trl_token": "mṭrʾn",
+  "doc": "MP0417"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0417"
+ },
+ {
+  "trc": "xwēš",
+  "m": "npšh",
+  "trl_token": "NPŠH",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "bawād",
+  "m": "yxwwndʾ",
+  "trl_token": "YḤWWNṭʾ",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "xwāstan",
+  "m": "bʿyxwnsdn",
+  "trl_token": "BʿYḤWNsṭnˈ",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "āyēd",
+  "m": "yʾdwnyd",
+  "trl_token": "YʾṬWNyṭ",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "agar",
+  "m": "xd",
+  "trl_token": "ḤṬ",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "sahēd",
+  "m": "mymhyd",
+  "trl_token": "MDMHyṭ",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "āyēd",
+  "m": "yʾdwnyd",
+  "trl_token": "YʾṬWNyṭ",
+  "doc": "MP0418"
+ },
+ {
+  "trc": "paymān",
+  "m": "pdmʾn",
+  "trl_token": "pṭmʾn",
+  "doc": "MP0419"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0419"
+ },
+ {
+  "trc": "ǰuwāl",
+  "m": "ywbʾr",
+  "trl_token": "ywbʾl",
+  "doc": "MP0420"
+ },
+ {
+  "trc": "ēdar",
+  "m": "rdmh",
+  "trl_token": "LṬMH",
+  "doc": "MP0420"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP0420"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP0421"
+ },
+ {
+  "trc": "bawād",
+  "m": "yxwwnʾd",
+  "trl_token": "YḤWWNʾt",
+  "doc": "MP0421"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0422"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP0422"
+ },
+ {
+  "trc": "bawād",
+  "m": "yxwwnʾd",
+  "trl_token": "YḤWWNʾt",
+  "doc": "MP0422"
+ },
+ {
+  "trc": "xwāstan",
+  "m": "bʿyxwnsdn",
+  "trl_token": "BʿYḤWNsṭn",
+  "doc": "MP0422"
+ },
+ {
+  "trc": "nibišt",
+  "m": "ykdybwnd",
+  "trl_token": "YKṬYBWNṭ",
+  "doc": "MP0422"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyt",
+  "doc": "MP0422"
+ },
+ {
+  "trc": "sēǰ",
+  "m": "syz",
+  "trl_token": "syc",
+  "doc": "MP0422"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyṭ",
+  "doc": "MP0422"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0422"
+ },
+ {
+  "trc": "mihrpanāh",
+  "m": "mdrpnʾh",
+  "trl_token": "mṭrpnʾh",
+  "doc": "MP0423"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlkˈ",
+  "doc": "MP0423"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭrˈ",
+  "doc": "MP0423"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0423"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlkˈ",
+  "doc": "MP0423"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤTYMWNṭ",
+  "doc": "MP0423"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0425"
+ },
+ {
+  "trc": "bawād",
+  "m": "yxwwnʾd",
+  "trl_token": "YḤWWNʾt",
+  "doc": "MP0425"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP0425"
+ },
+ {
+  "trc": "ēstēd",
+  "m": "ykʿymwnyd",
+  "trl_token": "YKʿYMWNyṭ",
+  "doc": "MP0425"
+ },
+ {
+  "trc": "ham-čiyōn",
+  "m": "hmzygwn",
+  "trl_token": "hmcygwnˈ",
+  "doc": "MP0425"
+ },
+ {
+  "trc": "xwēš",
+  "m": "npšh",
+  "trl_token": "NPŠH",
+  "doc": "MP0425"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP0426"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0426"
+ },
+ {
+  "trc": "tā",
+  "m": "ʿy",
+  "trl_token": "ʿD",
+  "doc": "MP0426"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0426"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0426"
+ },
+ {
+  "trc": "gandum",
+  "m": "xg",
+  "trl_token": "ḤG",
+  "doc": "MP0426"
+ },
+ {
+  "trc": "mih",
+  "m": "md",
+  "trl_token": "mṭˈ",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "dīd",
+  "m": "xzydnd",
+  "trl_token": "ḤẔYṬNt",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "dīd",
+  "m": "xzydnd",
+  "trl_token": "ḤẔYṬNt",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "āwāšēd",
+  "m": "xdymwnyd",
+  "trl_token": "ḤṬYMWNyṭ",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "dīd",
+  "m": "xzydnd",
+  "trl_token": "ḤẔYṬNṭ",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "dīd",
+  "m": "xzydnd",
+  "trl_token": "ḤẔYṬNṭ",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "dīd",
+  "m": "xzydnd",
+  "trl_token": "ḤẔYṬNṭ",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "dīd",
+  "m": "xzydnd",
+  "trl_token": "ḤẔYṬNt",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "nišānēnd",
+  "m": "ydybwny",
+  "trl_token": "YṬYBWNd",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "bandēnd",
+  "m": "ʾsrwny",
+  "trl_token": "ʾSLWNd",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "dīd",
+  "m": "xzydnd",
+  "trl_token": "ḤẔYṬNt",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "dīd",
+  "m": "xzydnd",
+  "trl_token": "ḤẔYṬNt",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "nišāst",
+  "m": "ydybwnd",
+  "trl_token": "YṬYBWNṭ",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "bandēd",
+  "m": "ʾsrwnyd",
+  "trl_token": "ʾSLWNyt",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "ēd",
+  "m": "xnʾ",
+  "trl_token": "ḤNʾ",
+  "doc": "MP0427"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0428"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0430"
+ },
+ {
+  "trc": "ī",
+  "m": "zy",
+  "trl_token": "ẔY",
+  "doc": "MP0430"
+ },
+ {
+  "trc": "aswārān",
+  "m": "pršyʾn",
+  "trl_token": "PRŠYʾn",
+  "doc": "MP0432"
+ },
+ {
+  "trc": "dādwarīh",
+  "m": "yʾdwbryh",
+  "trl_token": "dʾṭwblyh",
+  "doc": "MP0434"
+ },
+ {
+  "trc": "tā",
+  "m": "ʿy",
+  "trl_token": "ʿD",
+  "doc": "MP0434"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0434"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlkˈ",
+  "doc": "MP0434"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0434"
+ },
+ {
+  "trc": "ēstēd",
+  "m": "ykʿymwnd",
+  "trl_token": "YKʿYMWNt",
+  "doc": "MP0435"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0435"
+ },
+ {
+  "trc": "mihrpanāh",
+  "m": "mdrpnʾh",
+  "trl_token": "mṭrpnʾh",
+  "doc": "MP0436"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0436"
+ },
+ {
+  "trc": "drahm",
+  "m": "zwzn",
+  "trl_token": "ẔWẔN",
+  "doc": "MP0437"
+ },
+ {
+  "trc": "drahm",
+  "m": "zwzn",
+  "trl_token": "ẔWẔN",
+  "doc": "MP0437"
+ },
+ {
+  "trc": "mihr",
+  "m": "mdr",
+  "trl_token": "mṭrˈ",
+  "doc": "MP0438"
+ },
+ {
+  "trc": "mihrōy",
+  "m": "mdrwyy",
+  "trl_token": "mṭlwdy",
+  "doc": "MP0438"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP0438"
+ },
+ {
+  "trc": "xwāstag",
+  "m": "nksyʾ",
+  "trl_token": "NKSYʾ",
+  "doc": "MP0438"
+ },
+ {
+  "trc": "mihrōy",
+  "m": "mdrwyy",
+  "trl_token": "mṭlwdy",
+  "doc": "MP0438"
+ },
+ {
+  "trc": "pērōz-mihr",
+  "m": "pyrwzmdr",
+  "trl_token": "pylwcmṭr",
+  "doc": "MP0438"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0438"
+ },
+ {
+  "trc": "tā",
+  "m": "ʿy",
+  "trl_token": "ʿD",
+  "doc": "MP0439"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0439"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP0439"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0439"
+ },
+ {
+  "trc": "rahīg",
+  "m": "ryšk",
+  "trl_token": "lyškˈ",
+  "doc": "MP0439"
+ },
+ {
+  "trc": "xūg",
+  "m": "xzwryʾ",
+  "trl_token": "ḤZWLYʾ",
+  "doc": "MP0441"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0441"
+ },
+ {
+  "trc": "mihrēn",
+  "m": "mdryn",
+  "trl_token": "mṭryn",
+  "doc": "MP0450"
+ },
+ {
+  "trc": "dōlag",
+  "m": "ywrk",
+  "trl_token": "dwlkˈ",
+  "doc": "MP0450"
+ },
+ {
+  "trc": "aswār",
+  "m": "pršyʾ",
+  "trl_token": "PRŠYʾ",
+  "doc": "MP0451"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0451"
+ },
+ {
+  "trc": "was",
+  "m": "kby",
+  "trl_token": "KBD",
+  "doc": "MP0451"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP0451"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP0451"
+ },
+ {
+  "trc": "xwāstag",
+  "m": "nksyʾ",
+  "trl_token": "NKSYʾ",
+  "doc": "MP0451"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP0451"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyṭ",
+  "doc": "MP0451"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0451"
+ },
+ {
+  "trc": "brād",
+  "m": "ʾx",
+  "trl_token": "ʾḤ",
+  "doc": "MP0452"
+ },
+ {
+  "trc": "brād",
+  "m": "ʾxy",
+  "trl_token": "ʾḤY",
+  "doc": "MP0452"
+ },
+ {
+  "trc": "bawād",
+  "m": "yxwwnʾd",
+  "trl_token": "YḤWWNʾṭ",
+  "doc": "MP0452"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP0452"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP0452"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP0452"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP0452"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP0452"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyṭ",
+  "doc": "MP0452"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0454"
+ },
+ {
+  "trc": "dōl",
+  "m": "ywr",
+  "trl_token": "dwl",
+  "doc": "MP0454"
+ },
+ {
+  "trc": "ēd",
+  "m": "xnʾ",
+  "trl_token": "ḤNʾ",
+  "doc": "MP0455"
+ },
+ {
+  "trc": "ēd",
+  "m": "xnʾ",
+  "trl_token": "ḤNʾ",
+  "doc": "MP0455"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP0455"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP0455"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyṭ",
+  "doc": "MP0455"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP0455"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyṭ",
+  "doc": "MP0455"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP0500"
+ },
+ {
+  "trc": "xwāstan",
+  "m": "bʿyxwnsdn",
+  "trl_token": "BʿYḤWNsṭnˈ",
+  "doc": "MP0500"
+ },
+ {
+  "trc": "gandum",
+  "m": "xg",
+  "trl_token": "ḤG",
+  "doc": "MP0500"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0501"
+ },
+ {
+  "trc": "gandum",
+  "m": "xg",
+  "trl_token": "ḤG",
+  "doc": "MP0502"
+ },
+ {
+  "trc": "mihrōy",
+  "m": "mdrwyy",
+  "trl_token": "mṭlwdy",
+  "doc": "MP0502"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0502"
+ },
+ {
+  "trc": "šahrewar",
+  "m": "šdrywr",
+  "trl_token": "šṭrywrˈ",
+  "doc": "MP0503"
+ },
+ {
+  "trc": "gandum",
+  "m": "xg",
+  "trl_token": "ḤG",
+  "doc": "MP0505"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0506"
+ },
+ {
+  "trc": "est󠌄ēd",
+  "m": "ykʿymwnyd",
+  "trl_token": "YKʿYMWNyṭ",
+  "doc": "MP0600"
+ },
+ {
+  "trc": "azabar",
+  "m": "hzpr",
+  "trl_token": "hcpl",
+  "doc": "MP0600"
+ },
+ {
+  "trc": "sē󠌄ǰ",
+  "m": "syz",
+  "trl_token": "sycˈ",
+  "doc": "MP0600"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0600"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP0602"
+ },
+ {
+  "trc": "wēxtan",
+  "m": "nsxwndn",
+  "trl_token": "NSḤWNṭn",
+  "doc": "MP0602"
+ },
+ {
+  "trc": "rōγn",
+  "m": "mšyʾ",
+  "trl_token": "MŠYʾ",
+  "doc": "MP0602"
+ },
+ {
+  "trc": "čirāγ",
+  "m": "crʾk",
+  "trl_token": "clʾk",
+  "doc": "MP0602"
+ },
+ {
+  "trc": "šānčak",
+  "m": "šʾnzk",
+  "trl_token": "šʾnck",
+  "doc": "MP0602"
+ },
+ {
+  "trc": "dādan",
+  "m": "yxbwndn",
+  "trl_token": "YḤBWNṭn",
+  "doc": "MP0602"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP0602"
+ },
+ {
+  "trc": "xwāst",
+  "m": "bʿyxwnsd",
+  "trl_token": "BʿYḤWNstˈ",
+  "doc": "MP0603"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤTYMWNt",
+  "doc": "MP0603"
+ },
+ {
+  "trc": "tā",
+  "m": "ʿy",
+  "trl_token": "ʿD",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "xwāstag",
+  "m": "nksyʾ",
+  "trl_token": "NKSYʾ",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "āwarēd",
+  "m": "yxydywnyd",
+  "trl_token": "YḤYTYWNyṭ",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "be",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "nūn",
+  "m": "kʿn",
+  "trl_token": "KʿN",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "abāz",
+  "m": "rʾwxr",
+  "trl_token": "LʾWḤL",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "ēw",
+  "m": "hy",
+  "trl_token": "HD",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "nūn",
+  "m": "kʿn",
+  "trl_token": "KʿN",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "hamēmāl",
+  "m": "hmymʾr",
+  "trl_token": "hmymʾl",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP1019"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "ī",
+  "m": "zmyk",
+  "trl_token": "zmyk",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "ī",
+  "m": "hwʾsdkyʾrʾn",
+  "trl_token": "hwʾsṭkdʾlʾn",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "abāz",
+  "m": "wxr",
+  "trl_token": "WḤL",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "agar",
+  "m": "xd",
+  "trl_token": "ḤT",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "dahēm",
+  "m": "yxbwnym",
+  "trl_token": "YḤBWNym",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "azabar",
+  "m": "hzpr",
+  "trl_token": "hcpl",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP1022"
+ },
+ {
+  "trc": "xar",
+  "m": "xmrʾ",
+  "trl_token": "ḤMRʾ",
+  "doc": "MP1023"
+ },
+ {
+  "trc": "nāmag",
+  "m": "gdk",
+  "trl_token": "GTk",
+  "doc": "MP1023"
+ },
+ {
+  "trc": "a-ganǰ",
+  "m": "ʾknz",
+  "trl_token": "ʾknc",
+  "doc": "MP1023"
+ },
+ {
+  "trc": "xwēš",
+  "m": "npšh",
+  "trl_token": "NPŠH",
+  "doc": "MP1023"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP1023"
+ },
+ {
+  "trc": "xānag",
+  "m": "bydʾ",
+  "trl_token": "BYṬʾ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "xānag",
+  "m": "bydʾ",
+  "trl_token": "BYTʾ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "duxt",
+  "m": "brdh",
+  "trl_token": "BRṬH",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "xwēš",
+  "m": "npšh",
+  "trl_token": "NPŠH",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "xwēš",
+  "m": "npšh",
+  "trl_token": "NPŠH",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "nūn",
+  "m": "kʿn",
+  "trl_token": "KʿN",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "paymōzan",
+  "m": "pdmwzn",
+  "trl_token": "pṭmwcnˈ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "tis",
+  "m": "mnyʿm",
+  "trl_token": "MNDʿM",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "nišāst",
+  "m": "ydybwnsd",
+  "trl_token": "YṬYBWNsṭˈ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "saxwan",
+  "m": "mryʾ",
+  "trl_token": "MRYʾ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "bawišn",
+  "m": "yxwwnsn",
+  "trl_token": "YḤWWNsnˈ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "xwāhēd",
+  "m": "bʿyxwnyd",
+  "trl_token": "BʿYḤWNyṭ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "be",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "dānēd",
+  "m": "yyʿydnyd",
+  "trl_token": "YDʿYṬNyt",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "agar",
+  "m": "xd",
+  "trl_token": "ḤṬˈ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "dāhēd",
+  "m": "yxbwnyd",
+  "trl_token": "YḤBWNyt",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "agar",
+  "m": "xd",
+  "trl_token": "ḤṬˈ",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP1024"
+ },
+ {
+  "trc": "xānag",
+  "m": "bydʾ",
+  "trl_token": "BYTʾ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "man",
+  "m": "ʿyn",
+  "trl_token": "ʿYNˈ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "xwāstan",
+  "m": "bʿyxwnsdn",
+  "trl_token": "BʿYḤWNsṭnˈ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "ēw",
+  "m": "xy",
+  "trl_token": "ḤD",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "brād",
+  "m": "ʾx",
+  "trl_token": "ʾḤ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "dēlāzād",
+  "m": "yyrʾzʾd",
+  "trl_token": "dylʾcʾṭ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "ēw",
+  "m": "xy",
+  "trl_token": "ḤD",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "bē",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "agar",
+  "m": "xd",
+  "trl_token": "ḤT",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "xwāstan",
+  "m": "bʿyxwnsdn",
+  "trl_token": "BʿYḤWNsṭnˈ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "dādwarīh",
+  "m": "yʾdwbryh",
+  "trl_token": "dʾṭwblyh",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "bewēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyt",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "agar",
+  "m": "xd",
+  "trl_token": "ḤT",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "tis",
+  "m": "mynʿm",
+  "trl_token": "MDNʿM",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "garzēd",
+  "m": "ʾywynk",
+  "trl_token": "ʾdwynkˈ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "ēd",
+  "m": "grzyd",
+  "trl_token": "glcyt",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "be",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "saxwan",
+  "m": "mryʾ",
+  "trl_token": "MRYʾ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "āšnūd",
+  "m": "ʿšmhnd",
+  "trl_token": "ʿŠMHNṭ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "tis",
+  "m": "mnʿym",
+  "trl_token": "MNʿDM",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyt",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "wahrām",
+  "m": "wrhrʾn",
+  "trl_token": "wlhlʾn",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "dādwarīh",
+  "m": "yʾdwbryh",
+  "trl_token": "dʾṭwblyh",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "kunēnd",
+  "m": "ʿbyywndny",
+  "trl_token": "ʿBYDWNtny",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "abāz",
+  "m": "rʾwxr",
+  "trl_token": "LʾWḤL",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "bz",
+  "m": "nʾmk",
+  "trl_token": "nʾmkˈ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "māh",
+  "m": "whwmn",
+  "trl_token": "whwmnˈ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "wahrām",
+  "m": "wrhrʾn",
+  "trl_token": "wlhlʾnˈ",
+  "doc": "MP1025"
+ },
+ {
+  "trc": "deh",
+  "m": "m",
+  "trl_token": "M",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "ēd",
+  "m": "xnʾ",
+  "trl_token": "ḤNʾ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "āmad",
+  "m": "yʾdwnd",
+  "trl_token": "YʾṬWNṭ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "xwāst-dēlān",
+  "m": "hwʾsdyyrʾn",
+  "trl_token": "hwʾsṭdylʾn",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "mānēd",
+  "m": "kdrwnyd",
+  "trl_token": "KṬRWNyṭ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "duxt",
+  "m": "brdh",
+  "trl_token": "BRṬH",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "dastwarīh",
+  "m": "ysdwbryh",
+  "trl_token": "dsṭwblyh",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "paymān",
+  "m": "pdmʾn",
+  "trl_token": "pṭmʾn",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "xwāst-dēlān",
+  "m": "hwʾsdyyrʾn",
+  "trl_token": "hwʾsṭdylʾn",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "āwišt",
+  "m": "xdymwnd",
+  "trl_token": "ḤṬYMWNṭ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "dastwarīh",
+  "m": "ysdwbryh",
+  "trl_token": "dsṭwblyh",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "tā",
+  "m": "ʿy",
+  "trl_token": "ʿD",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "nibištan",
+  "m": "ykdybwndn",
+  "trl_token": "YKṬYBWNṭn",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "be",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "bastan",
+  "m": "ʾsrwndny",
+  "trl_token": "ʾSLWNtny",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "bawišn",
+  "m": "yxwwnšn",
+  "trl_token": "YḤWWNšnˈ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "ēd",
+  "m": "xnʾ",
+  "trl_token": "ḤNʾ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "xwāhēd",
+  "m": "bʿxwwnyd",
+  "trl_token": "BʿḤWWNyṭ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "saxwan",
+  "m": "mryʾ",
+  "trl_token": "MRYʾ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "āšnawēd",
+  "m": "ʿšmhnyd",
+  "trl_token": "ʿŠMHNyṭ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "tis",
+  "m": "mnyʿm",
+  "trl_token": "MNDʿM",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "be",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "dānēd",
+  "m": "yyʿydnyd",
+  "trl_token": "YDʿYṬNyṭ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "saxwan",
+  "m": "mry",
+  "trl_token": "MRY’",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "pad",
+  "m": "ʾywynk",
+  "trl_token": "ʾdwynkˈ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "dādweh",
+  "m": "pshw",
+  "trl_token": "pshwˈ",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP1026"
+ },
+ {
+  "trc": "pas",
+  "m": "ʾxr",
+  "trl_token": "ʾḤL",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "šāhān",
+  "m": "mrkʾn",
+  "trl_token": "MLKʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "šāh",
+  "m": "mrkʾ",
+  "trl_token": "MLKʾ",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nah",
+  "m": "np",
+  "trl_token": "npˈ",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "dēl",
+  "m": "yyr",
+  "trl_token": "dyl",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "dēlān",
+  "m": "yyrʾn",
+  "trl_token": "dylʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "čiyōnīh",
+  "m": "cygwnyh",
+  "trl_token": "cygwnyh",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "ēw",
+  "m": "xy",
+  "trl_token": "ḤD",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nām",
+  "m": "mʾhwy",
+  "trl_token": "mʾhwy",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "būd",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "zayt",
+  "m": "xy",
+  "trl_token": "ḤD",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "ī",
+  "m": "zyd",
+  "trl_token": "zyṭˈ",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "ī",
+  "m": "zmyk",
+  "trl_token": "ẕmyk",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "ī",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nām",
+  "m": "mʾhʾnwš",
+  "trl_token": "mʾhʾnwš",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "sāmān",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "xwānēnd",
+  "m": "krydny",
+  "trl_token": "KRYṬNd",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "ēd",
+  "m": "xyʾ",
+  "trl_token": "ḤDʾ",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "deh",
+  "m": "ynrz",
+  "trl_token": "ynlcˈ",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "paymān",
+  "m": "pdmʾn",
+  "trl_token": "pṭmʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "amā",
+  "m": "rnh",
+  "trl_token": "LNH",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "tis",
+  "m": "mnyʿm",
+  "trl_token": "MNDʿM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "paymān",
+  "m": "pdmʾn",
+  "trl_token": "pṭmʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "amā",
+  "m": "rnh",
+  "trl_token": "LNH",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "ōwōn",
+  "m": "ʾwgwn",
+  "trl_token": "ʾwgwn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "bōwt",
+  "m": "bwhd",
+  "trl_token": "bwhṭˈ",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "paymān",
+  "m": "pdmʾn",
+  "trl_token": "pṭmʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "ōwōn",
+  "m": "ʾwgwn",
+  "trl_token": "ʾwgwn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "ēstād",
+  "m": "ykʿymwnd",
+  "trl_token": "YKʿYMWNṭ",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "ayārīh",
+  "m": "hyybʾryh",
+  "trl_token": "hdybʾlyh",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "dēl",
+  "m": "yyr",
+  "trl_token": "dyl",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "dēlān",
+  "m": "yyrʾn",
+  "trl_token": "dylʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "čiyōnīh",
+  "m": "cygwnyh",
+  "trl_token": "cygwnyh",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "dērzamān",
+  "m": "ygrzmʾn",
+  "trl_token": "dglzmʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "mihrpanāh",
+  "m": "mdrpnʾh",
+  "trl_token": "mṭrpnʾh",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1027"
+ },
+ {
+  "trc": "šāhān",
+  "m": "mrkʾn",
+  "trl_token": "MLKʾn",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "šāh",
+  "m": "mrkʾ",
+  "trl_token": "MLKʾ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "būdan",
+  "m": "yxwwndn",
+  "trl_token": "YḤWWNṭnˈ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "mardān",
+  "m": "gbrʾn",
+  "trl_token": "GBRʾn",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "nām",
+  "m": "šm",
+  "trl_token": "ŠM",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "xwāstag",
+  "m": "nksyʾ",
+  "trl_token": "NKSYʾ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "ahy",
+  "m": "kzy",
+  "trl_token": "KZY",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "wizārdan",
+  "m": "wzʾrdk",
+  "trl_token": "wcʾlṭkˈ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "dādan",
+  "m": "yxbwndn",
+  "trl_token": "YḤBWNṭnˈ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "gandum",
+  "m": "xg",
+  "trl_token": "ḤG",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "xwāhēd",
+  "m": "bʿyxwnyd",
+  "trl_token": "BʿYḤWNyṭ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "dādan",
+  "m": "yxbwndn",
+  "trl_token": "YḤBWNṭnˈ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "agar",
+  "m": "xd",
+  "trl_token": "ḤṬ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "paymān",
+  "m": "pdmʾn",
+  "trl_token": "pṭmʾn",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "rasēd",
+  "m": "yxmdwnyd",
+  "trl_token": "YḤMṬWNyṭ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "paččēn",
+  "m": "pzgn",
+  "trl_token": "pcgn",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "ēw",
+  "m": "xy",
+  "trl_token": "ḤD",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "tis",
+  "m": "mnyʿm",
+  "trl_token": "MNDʿM",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "rasēd",
+  "m": "yxmdwnyd",
+  "trl_token": "YḤMṬWNyṭ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "āwištan",
+  "m": "xdymwndn",
+  "trl_token": "ḤṬYMWNṭnˈ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyṭ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "mānist",
+  "m": "kdrwnsd",
+  "trl_token": "KṬRWNsṭ",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "paymān",
+  "m": "pdmʾn",
+  "trl_token": "pṭmʾn",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "mihrīg",
+  "m": "mdryk",
+  "trl_token": "mṭryk",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "čiyōnīh",
+  "m": "cygwnyh",
+  "trl_token": "cygwnyh",
+  "doc": "MP1029"
+ },
+ {
+  "trc": "xīr",
+  "m": "zbw",
+  "trl_token": "CBW",
+  "doc": "MP2051"
+ },
+ {
+  "trc": "guftan",
+  "m": "ymrrwndn",
+  "trl_token": "YMLLWNṭnˈ",
+  "doc": "MP2051"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyt",
+  "doc": "MP2051"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP2051"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP2051"
+ },
+ {
+  "trc": "ād",
+  "m": "wnʾd",
+  "trl_token": "WNʾtˈ",
+  "doc": "MP2051"
+ },
+ {
+  "trc": "mih",
+  "m": "md",
+  "trl_token": "mtˈ",
+  "doc": "MP2051"
+ },
+ {
+  "trc": "bawēm",
+  "m": "yxwwnm",
+  "trl_token": "YḤWWNm",
+  "doc": "MP2051"
+ },
+ {
+  "trc": "ī",
+  "m": "zy",
+  "trl_token": "ZY",
+  "doc": "MP2064"
+ },
+ {
+  "trc": "baw󠌄ēh",
+  "m": "yxwwnyh",
+  "trl_token": "YḤWWNyh",
+  "doc": "MP2064"
+ },
+ {
+  "trc": "mardom",
+  "m": "ʾnšwdʾ",
+  "trl_token": "ʾNŠWṬʾ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "šahr",
+  "m": "šdr",
+  "trl_token": "šṭr'",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "čiyōn",
+  "m": "cygwn",
+  "trl_token": "cygwn'",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "saxwan",
+  "m": "mryʾ",
+  "trl_token": "MRYʾ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyt",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "mardom",
+  "m": "ʾnšwdʾ",
+  "trl_token": "ʾNŠWṬʾ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "šahr",
+  "m": "šdr",
+  "trl_token": "šṭr'",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "šahr",
+  "m": "šdr",
+  "trl_token": "šṭr'",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "āwurd",
+  "m": "yxydywnd",
+  "trl_token": "YḤYṬYWNṭ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "frēstēd",
+  "m": "šyrwnyd",
+  "trl_token": "ŠDRWNyṭ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "āšnūd",
+  "m": "ʿšmhd",
+  "trl_token": "ʿŠMH'ṭ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "bē",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "kāmēd",
+  "m": "yzbnhyd",
+  "trl_token": "YCBNHyṭ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "agar",
+  "m": "xd",
+  "trl_token": "ḤṬ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "frēstīd",
+  "m": "šyrwnyd",
+  "trl_token": "ŠDRWNyṭ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "ēdar",
+  "m": "rdmh",
+  "trl_token": "LṬMH",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "bē",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "āyēd",
+  "m": "yʾdwnyd",
+  "trl_token": "YʾṬWNyṭ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "bē",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "frēstīd",
+  "m": "šyrwnyd",
+  "trl_token": "ŠDRWNyṭ",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "nēst",
+  "m": "rʿyd",
+  "trl_token": "LʿYṬ'",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "tō",
+  "m": "rk",
+  "trl_token": "LK",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "tis",
+  "m": "mnyʿm",
+  "trl_token": "MNDʿM",
+  "doc": "MP2100"
+ },
+ {
+  "trc": "bawēh",
+  "m": "yxwwnyh",
+  "trl_token": "YḤWWNyh",
+  "doc": "MP2101"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP2101"
+ },
+ {
+  "trc": "tā",
+  "m": "ʿy",
+  "trl_token": "ʿD",
+  "doc": "MP2102"
+ },
+ {
+  "trc": "likos",
+  "m": "rykws",
+  "trl_token": "lykws",
+  "doc": "MP2102"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP2102"
+ },
+ {
+  "trc": "ānōh",
+  "m": "dmh",
+  "trl_token": "TMH",
+  "doc": "MP2150"
+ },
+ {
+  "trc": "ēdar",
+  "m": "rdmh",
+  "trl_token": "LṬMH",
+  "doc": "MP2150"
+ },
+ {
+  "trc": "bawād",
+  "m": "yxwwnʾd",
+  "trl_token": "YḤWWNʾt",
+  "doc": "MP2151"
+ },
+ {
+  "trc": "awiš",
+  "m": "ʾwbš",
+  "trl_token": "ʾwbš",
+  "doc": "MP2151"
+ },
+ {
+  "trc": "āyād",
+  "m": "yxmdwnʾd",
+  "trl_token": "YḤMṬWNʾṭ",
+  "doc": "MP2151"
+ },
+ {
+  "trc": "harw",
+  "m": "krʾ",
+  "trl_token": "KRʾ",
+  "doc": "MP2151"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWṬH",
+  "doc": "MP2352"
+ },
+ {
+  "trc": "šāhān",
+  "m": "mrkʾn",
+  "trl_token": "MLKʾn",
+  "doc": "MP2500"
+ },
+ {
+  "trc": "šāh",
+  "m": "mrkʾ",
+  "trl_token": "MLKʾ",
+  "doc": "MP2500"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP2561"
+ },
+ {
+  "trc": "ēd",
+  "m": "wndy",
+  "trl_token": "WNty",
+  "doc": "MP2561"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyt",
+  "doc": "MP2561"
+ },
+ {
+  "trc": "ōwōn",
+  "m": "ʾwgwn",
+  "trl_token": "ʾwgwn",
+  "doc": "MP2561"
+ },
+ {
+  "trc": "awiš",
+  "m": "ʾwbš",
+  "trl_token": "ʾwbš",
+  "doc": "MP2561"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP2561"
+ },
+ {
+  "trc": "čīnēd",
+  "m": "mšrwndy",
+  "trl_token": "MŠLWNty",
+  "doc": "MP2561"
+ },
+ {
+  "trc": "frēstād",
+  "m": "šyrwnʾd",
+  "trl_token": "ŠDRWNʾt'",
+  "doc": "MP3002"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿx",
+  "trl_token": "MRʿḤ",
+  "doc": "MP3004"
+ },
+ {
+  "trc": "dānist",
+  "m": "yyʿydn",
+  "trl_token": "YDʿYṬN'",
+  "doc": "MP3004"
+ },
+ {
+  "trc": "drōd",
+  "m": "šrm",
+  "trl_token": "ŠRM",
+  "doc": "MP3589"
+ },
+ {
+  "trc": "abāg",
+  "m": "rwdh",
+  "trl_token": "LWTH",
+  "doc": "MP3589"
+ },
+ {
+  "trc": "īm",
+  "m": "rznh",
+  "trl_token": "LẔNH",
+  "doc": "MP3589"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿh",
+  "trl_token": "MRʿH",
+  "doc": "MP3591"
+ },
+ {
+  "trc": "drahm",
+  "m": "zwzn",
+  "trl_token": "ẔWẔN",
+  "doc": "MP3591"
+ },
+ {
+  "trc": "bē",
+  "m": "brʾ",
+  "trl_token": "BRʾ",
+  "doc": "MP3591"
+ },
+ {
+  "trc": "xwāhēd",
+  "m": "bʿyxwnyd",
+  "trl_token": "BʿYḤWNyt",
+  "doc": "MP3591"
+ },
+ {
+  "trc": "šahr'",
+  "m": "šdr",
+  "trl_token": "štr'",
+  "doc": "MP3591"
+ },
+ {
+  "trc": "dāhēd",
+  "m": "yxbwnyd",
+  "trl_token": "YḤBWNyt",
+  "doc": "MP3591"
+ },
+ {
+  "trc": "xwadāy",
+  "m": "mrʿh",
+  "trl_token": "MRʿH",
+  "doc": "MP3591"
+ },
+ {
+  "trc": "bawēd",
+  "m": "yxwwnyd",
+  "trl_token": "YḤWWNyt",
+  "doc": "MP3594"
+ },
+ {
+  "trc": "guft",
+  "m": "ymrrwnyd",
+  "trl_token": "YMLLWNyt",
+  "doc": "MP3594"
+ },
+ {
+  "trc": "rōz",
+  "m": "ywm",
+  "trl_token": "YWM",
+  "doc": "MP5253"
+ },
+ {
+  "trc": "zād",
+  "m": "mxydwnd",
+  "trl_token": "MḤYTWNt'",
+  "doc": "MP5651"
+ },
+ {
+  "trc": "drahm",
+  "m": "zwzn",
+  "trl_token": "ZWZN",
+  "doc": "MP5651"
+ },
+ {
+  "trc": "ī",
+  "m": "zy",
+  "trl_token": "ẔY",
+  "doc": "MP6003"
+ },
+ {
+  "trc": "γandarīg",
+  "m": "gnyryh",
+  "trl_token": "gndlyh",
+  "doc": "MP6003"
+ },
+ {
+  "trc": "ī",
+  "m": "zy",
+  "trl_token": "ẔY",
+  "doc": "MP6003"
+ },
+ {
+  "trc": "panǰ",
+  "m": "pnz",
+  "trl_token": "pnc",
+  "doc": "MP6003"
+ },
+ {
+  "trc": "ī",
+  "m": "zy",
+  "trl_token": "ẔY",
+  "doc": "MP6003"
+ },
+ {
+  "trc": "āwurd",
+  "m": "yxydywnd",
+  "trl_token": "YḤYṬYWNṭ",
+  "doc": "MP6003"
+ }
+]

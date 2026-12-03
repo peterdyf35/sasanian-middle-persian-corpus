@@ -1,0 +1,163 @@
+{
+ "v3_direct": {
+  "train": 779,
+  "dev": 75,
+  "test": 90
+ },
+ "v3_direct_total": 944,
+ "dedup_multi_gold_dropped": [
+  {
+   "trc": "ast",
+   "split": "train",
+   "kept": "ʾst",
+   "dropped": [
+    "ʾstg"
+   ]
+  },
+  {
+   "trc": "az",
+   "split": "train",
+   "kept": "ʾc",
+   "dropped": [
+    "zʾ"
+   ]
+  },
+  {
+   "trc": "āzarm",
+   "split": "train",
+   "kept": "ʾʾzrm",
+   "dropped": [
+    "ʾʾzrm-"
+   ]
+  },
+  {
+   "trc": "aziš",
+   "split": "train",
+   "kept": "ʾcyš",
+   "dropped": [
+    "ʾzyš"
+   ]
+  },
+  {
+   "trc": "-īh",
+   "split": "train",
+   "kept": "-yh",
+   "dropped": [
+    "-yy"
+   ]
+  },
+  {
+   "trc": "iz",
+   "split": "train",
+   "kept": "-yc",
+   "dropped": [
+    "-yz"
+   ]
+  },
+  {
+   "trc": "rōšn",
+   "split": "train",
+   "kept": "rwšn",
+   "dropped": [
+    "-ygr"
+   ]
+  },
+  {
+   "trc": "spās",
+   "split": "train",
+   "kept": "ʾs-",
+   "dropped": [
+    "spʾs"
+   ]
+  },
+  {
+   "trc": "spīz-",
+   "split": "train",
+   "kept": "spyxtn",
+   "dropped": [
+    "spyz-"
+   ]
+  },
+  {
+   "trc": "uzīdan",
+   "split": "train",
+   "kept": "ʾwzyd",
+   "dropped": [
+    "ʾwzyh-"
+   ]
+  },
+  {
+   "trc": "weh",
+   "split": "train",
+   "kept": "why",
+   "dropped": [
+    "wyh"
+   ]
+  },
+  {
+   "trc": "abar",
+   "split": "dev",
+   "kept": "ʾbr",
+   "dropped": [
+    "ʾbrg"
+   ]
+  },
+  {
+   "trc": "ānōh",
+   "split": "dev",
+   "kept": "ʾnwh",
+   "dropped": [
+    "ʾwy"
+   ]
+  },
+  {
+   "trc": "hamē",
+   "split": "dev",
+   "kept": "hmyw",
+   "dropped": [
+    "hmywyg"
+   ]
+  },
+  {
+   "trc": "sālār",
+   "split": "dev",
+   "kept": "sʾlʾr",
+   "dropped": [
+    "sʾrʾr"
+   ]
+  },
+  {
+   "trc": "wīr",
+   "split": "dev",
+   "kept": "wyyr",
+   "dropped": [
+    "wyr-"
+   ]
+  }
+ ],
+ "test_set": "v1 verbatim (90 words, seed 42) -- UNCHANGED",
+ "huzwaresh_lexicon_entries": 21,
+ "huzwaresh_lexicon_omitted_no_source": [
+  "sāl",
+  "dēn",
+  "bun",
+  "yazd",
+  "ohrmazd",
+  "hordād",
+  "dādēn"
+ ],
+ "openampd_pretrain": 540,
+ "openampd_pretrain_counts": {
+  "kept_phonetic_converted": 522,
+  "kept_heterogram_via_lexicon": 18,
+  "dup": 2113,
+  "dropped_heterogram_no_lexicon": 177,
+  "dropped_bad_token": 683,
+  "dropped_test_leak": 109,
+  "dropped_misaligned": 583,
+  "dropped_unconvertible": 392,
+  "suspicious_length_flagged": 27
+ },
+ "openampd_conversion": "variant C (44.2% exact vs KOSH M on non-test words) -- pre-training only, never direct gold",
+ "page35_record_only": 30
+}

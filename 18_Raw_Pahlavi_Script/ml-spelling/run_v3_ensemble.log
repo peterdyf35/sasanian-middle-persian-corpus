@@ -1,0 +1,244 @@
+=== ensemble seed 7 START 2026-12-02T23:49:42Z ===
+/home/hatch/workspace/venvs/mp-lm/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+train=779 dev=75 test=90 pretrain=0 in_vocab=48 out_vocab=28 copy=True
+params=243549
+  [gold] epoch 1/400 loss=1.9196 (6s)
+  [gold] epoch 25/400 loss=0.2608 (76s)
+  [gold] eval ep25: dev string 36/75 sign 37/75 | test(ref) string 42/90 sign 44/90
+  [gold] epoch 50/400 loss=0.0814 (149s)
+  [gold] eval ep50: dev string 32/75 sign 32/75 | test(ref) string 40/90 sign 0/90
+  [gold] epoch 75/400 loss=0.0701 (220s)
+  [gold] eval ep75: dev string 34/75 sign 35/75 | test(ref) string 38/90 sign 41/90
+  [gold] epoch 100/400 loss=0.1143 (294s)
+  [gold] eval ep100: dev string 36/75 sign 36/75 | test(ref) string 37/90 sign 38/90
+  [gold] epoch 125/400 loss=0.0413 (366s)
+  [gold] eval ep125: dev string 30/75 sign 30/75 | test(ref) string 36/90 sign 38/90
+  [gold] early stop at epoch 125
+training done in 367s (stopped at epoch 125); best dev epoch 25: dev string 36/75, sign 37/75; test at that epoch: string 42/90, sign 44/90
+saved seq2seq_v3_ens_s7_checkpoint.pt and seq2seq_v3_ens_s7_results.json
+{
+ "dev": {
+  "greedy": {
+   "string_exact": {
+    "correct": 36,
+    "total": 75,
+    "accuracy": 0.48
+   },
+   "sign_exact": {
+    "correct": 37,
+    "total": 75,
+    "accuracy": 0.4933
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 36,
+    "total": 75,
+    "accuracy": 0.48
+   },
+   "sign_exact": {
+    "correct": 37,
+    "total": 75,
+    "accuracy": 0.4933
+   }
+  },
+  "hybrid": {
+   "threshold_dev_selected": -0.5,
+   "scores_by_threshold": {
+    "-99.0": 38,
+    "-3.0": 38,
+    "-2.0": 38,
+    "-1.5": 38,
+    "-1.0": 38,
+    "-0.7": 38,
+    "-0.5": 38,
+    "-0.3": 37
+   },
+   "correct": 38,
+   "total": 75,
+   "oracle": 42
+  }
+ },
+ "test": {
+  "greedy": {
+   "string_exact": {
+    "correct": 42,
+    "total": 90,
+    "accuracy": 0.4667
+   },
+   "sign_exact": {
+    "correct": 44,
+    "total": 90,
+    "accuracy": 0.4889
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 42,
+    "total": 90,
+    "accuracy": 0.4667
+   },
+   "sign_exact": {
+    "correct": 44,
+    "total": 90,
+    "accuracy": 0.4889
+   }
+  },
+  "hybrid": {
+   "threshold": -0.5,
+   "correct": 45,
+   "total": 90,
+   "oracle": 51
+  }
+ }
+}
+=== ensemble seed 7 EXIT 0 2026-12-02T23:56:31Z ===
+=== ensemble seed 123 START 2026-12-02T23:56:31Z ===
+/home/hatch/workspace/venvs/mp-lm/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+train=779 dev=75 test=90 pretrain=0 in_vocab=48 out_vocab=28 copy=True
+params=243549
+  [gold] epoch 1/400 loss=1.9141 (7s)
+  [gold] epoch 25/400 loss=0.2508 (76s)
+  [gold] eval ep25: dev string 34/75 sign 34/75 | test(ref) string 36/90 sign 37/90
+  [gold] epoch 50/400 loss=0.0698 (150s)
+  [gold] eval ep50: dev string 42/75 sign 42/75 | test(ref) string 40/90 sign 41/90
+  [gold] epoch 75/400 loss=0.0277 (221s)
+  [gold] eval ep75: dev string 34/75 sign 34/75 | test(ref) string 42/90 sign 42/90
+  [gold] epoch 100/400 loss=0.0556 (291s)
+  [gold] eval ep100: dev string 33/75 sign 33/75 | test(ref) string 38/90 sign 39/90
+  [gold] epoch 125/400 loss=0.0255 (366s)
+  [gold] eval ep125: dev string 34/75 sign 34/75 | test(ref) string 36/90 sign 37/90
+  [gold] epoch 150/400 loss=0.0217 (451s)
+  [gold] eval ep150: dev string 35/75 sign 35/75 | test(ref) string 37/90 sign 37/90
+  [gold] early stop at epoch 150
+training done in 453s (stopped at epoch 150); best dev epoch 50: dev string 42/75, sign 42/75; test at that epoch: string 40/90, sign 41/90
+saved seq2seq_v3_ens_s123_checkpoint.pt and seq2seq_v3_ens_s123_results.json
+{
+ "dev": {
+  "greedy": {
+   "string_exact": {
+    "correct": 42,
+    "total": 75,
+    "accuracy": 0.56
+   },
+   "sign_exact": {
+    "correct": 42,
+    "total": 75,
+    "accuracy": 0.56
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 42,
+    "total": 75,
+    "accuracy": 0.56
+   },
+   "sign_exact": {
+    "correct": 42,
+    "total": 75,
+    "accuracy": 0.56
+   }
+  },
+  "hybrid": {
+   "threshold_dev_selected": -0.3,
+   "scores_by_threshold": {
+    "-99.0": 43,
+    "-3.0": 43,
+    "-2.0": 43,
+    "-1.5": 43,
+    "-1.0": 43,
+    "-0.7": 43,
+    "-0.5": 43,
+    "-0.3": 45
+   },
+   "correct": 45,
+   "total": 75,
+   "oracle": 47
+  }
+ },
+ "test": {
+  "greedy": {
+   "string_exact": {
+    "correct": 40,
+    "total": 90,
+    "accuracy": 0.4444
+   },
+   "sign_exact": {
+    "correct": 41,
+    "total": 90,
+    "accuracy": 0.4556
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 40,
+    "total": 90,
+    "accuracy": 0.4444
+   },
+   "sign_exact": {
+    "correct": 41,
+    "total": 90,
+    "accuracy": 0.4556
+   }
+  },
+  "hybrid": {
+   "threshold": -0.3,
+   "correct": 43,
+   "total": 90,
+   "oracle": 48
+  }
+ }
+}
+=== ensemble seed 123 EXIT 0 2026-12-03T00:04:52Z ===
+=== ensemble eval START 2026-12-03T00:04:52Z ===
+/home/hatch/workspace/venvs/mp-lm/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+loaded 3 checkpoints
+{
+ "dev": {
+  "string_exact": {
+   "correct": 47,
+   "total": 75
+  },
+  "sign_exact": {
+   "correct": 47,
+   "total": 75
+  },
+  "hybrid": {
+   "threshold_dev_selected": -0.5,
+   "scores_by_threshold": {
+    "-99.0": 48,
+    "-3.0": 48,
+    "-2.0": 48,
+    "-1.5": 48,
+    "-1.0": 48,
+    "-0.7": 48,
+    "-0.5": 48,
+    "-0.3": 47
+   },
+   "correct": 48,
+   "total": 75,
+   "oracle": 51
+  }
+ },
+ "test": {
+  "string_exact": {
+   "correct": 50,
+   "total": 90
+  },
+  "sign_exact": {
+   "correct": 51,
+   "total": 90
+  },
+  "hybrid": {
+   "threshold": -0.5,
+   "correct": 52,
+   "total": 90,
+   "oracle": 55
+  }
+ }
+}
+saved ensemble_v3_results.json
+=== ensemble eval EXIT 0 2026-12-03T00:05:42Z ===

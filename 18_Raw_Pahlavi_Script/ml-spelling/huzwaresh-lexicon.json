@@ -1,0 +1,152 @@
+{
+ "_comment": "Attested Book Pahlavi spellings for frequent function words written with Aramaic heterograms (huzwāresh) in the manuscripts. Each entry has a dictionary source; words with no sourced M spelling (e.g. sāl, dēn, bun) are OMITTED, never guessed. EXPLICIT NEGATIVE RULE (user's page-35 report): the verb kard/kart is written PHONETICALLY (klt), NOT with the heterogram OBYDWN -- do not \"correct\" it to a heterogram. Format matches converter/lexicon.json (entries keyed by transliteration, each with spelling + source).",
+ "entries": {
+  "ud": {
+   "gloss": "and",
+   "heterogram": "W",
+   "openampd_attestations": 0,
+   "spelling": "ʾwd",
+   "source": "KOSH/MPCD dictionary, entry 'ud' (id 8b2ad0edae21f9cd360cba69cb5bcc1af815a362), trcEvid M: ʾwd; heterogram W attested 214x in OpenAMPD"
+  },
+  "pad": {
+   "gloss": "to, in, at",
+   "heterogram": "PWN",
+   "openampd_attestations": 83,
+   "spelling": "pd",
+   "source": "KOSH/MPCD dictionary, entry 'pad', trcEvid M: pd; heterogram PWN attested 83x in OpenAMPD"
+  },
+  "az": {
+   "gloss": "from",
+   "heterogram": "MN",
+   "openampd_attestations": 113,
+   "spelling": "ʾc",
+   "source": "KOSH/MPCD dictionary, entry 'az', trcEvid M: ʾc (first of two variants ʾc/zʾ); heterogram MN attested 113x in OpenAMPD"
+  },
+  "ān": {
+   "gloss": "that",
+   "heterogram": "ZK+ẔK+ẔK",
+   "openampd_attestations": 77,
+   "spelling": "hʾn",
+   "source": "KOSH/MPCD dictionary, entry 'ān', trcEvid M: hʾn; heterogram ZK attested 87x in OpenAMPD"
+  },
+  "kē": {
+   "gloss": "who, which, that",
+   "heterogram": "MNW",
+   "openampd_attestations": 15,
+   "spelling": "ky",
+   "source": "KOSH/MPCD dictionary, entry 'kē', trcEvid M: ky; heterogram MNW attested 15x in OpenAMPD"
+  },
+  "nē": {
+   "gloss": "not",
+   "heterogram": "Lʾ",
+   "openampd_attestations": 0,
+   "spelling": "ny",
+   "source": "KOSH/MPCD dictionary, entry 'nē', trcEvid M: ny; heterogram Lʾ attested 6x in OpenAMPD"
+  },
+  "ī": {
+   "gloss": "ezāfe / relative",
+   "heterogram": "Y",
+   "openampd_attestations": 0,
+   "spelling": "y",
+   "source": "KOSH/MPCD dictionary, entry 'ī', trcEvid M: y(g) (parenthesised g dropped, as in dataset v2); heterogram Y attested 355x in OpenAMPD"
+  },
+  "ō": {
+   "gloss": "to, towards",
+   "heterogram": "ʿL",
+   "openampd_attestations": 0,
+   "spelling": "ʾw",
+   "source": "KOSH/MPCD dictionary, entry 'ō', trcEvid M: ʾw; heterogram ʿL attested 87x in OpenAMPD"
+  },
+  "ēn": {
+   "gloss": "this",
+   "heterogram": "ZNH+ẔNH+ẔNH",
+   "openampd_attestations": 57,
+   "spelling": "yn",
+   "source": "KOSH/MPCD dictionary, entry 'ēn', trcEvid M: yn; heterogram ZNH attested 57x in OpenAMPD"
+  },
+  "čē": {
+   "gloss": "what, why",
+   "heterogram": "MH",
+   "openampd_attestations": 6,
+   "spelling": "cy",
+   "source": "KOSH/MPCD dictionary, entry 'čē', trcEvid M: cy; heterogram MH attested 6x in OpenAMPD"
+  },
+  "kū": {
+   "gloss": "where",
+   "heterogram": "ʾYK+ʾYḴ",
+   "openampd_attestations": 3,
+   "spelling": "kw",
+   "source": "KOSH/MPCD dictionary, entry 'kū', trcEvid M: kw; heterogram ʾYK attested 19x in OpenAMPD"
+  },
+  "andar": {
+   "gloss": "in, into",
+   "heterogram": "ḆYN+BYN",
+   "openampd_attestations": 8,
+   "spelling": "ʾndr",
+   "source": "KOSH/MPCD dictionary, entry 'andar', trcEvid M: ʾndr; heterogram BYN attested 9x in OpenAMPD"
+  },
+  "ka": {
+   "gloss": "when, if",
+   "heterogram": "ʾMT+ʾMṬ",
+   "openampd_attestations": 7,
+   "spelling": "kʾ",
+   "source": "KOSH/MPCD dictionary, entry 'ka', trcEvid M: kʾ; heterogram ʾMT attested 9x in OpenAMPD"
+  },
+  "māh": {
+   "gloss": "month, moon",
+   "heterogram": "BYRḤ+BYRḤ",
+   "openampd_attestations": 74,
+   "spelling": "mʾh",
+   "source": "Phonetic spelling mʾh attested 1x in OpenAMPD (MP corpus); heterogram BYRḤ attested 74x; no KOSH M evidence for 'māh'"
+  },
+  "mard": {
+   "gloss": "man",
+   "heterogram": "GBRʾ",
+   "openampd_attestations": 9,
+   "spelling": "myrd",
+   "source": "KOSH/MPCD dictionary, entry 'mard', trcEvid M: m(y)rd (parenthesised y kept, as in dataset v2); heterogram GBRʾ attested 9x in OpenAMPD"
+  },
+  "pus": {
+   "gloss": "son",
+   "heterogram": "BRH",
+   "openampd_attestations": 12,
+   "spelling": "pwsr",
+   "source": "KOSH/MPCD dictionary, entry 'pus', trcEvid M: pwsr; heterogram BRH attested in OpenAMPD"
+  },
+  "kas": {
+   "gloss": "person, someone",
+   "heterogram": "ʾYŠ+ʾYS",
+   "openampd_attestations": 0,
+   "spelling": "ks",
+   "source": "KOSH/MPCD dictionary, entry 'kas', trcEvid M: ks; heterogram ʾYŠ attested in OpenAMPD"
+  },
+  "any": {
+   "gloss": "other, any",
+   "heterogram": "ʾḤRN+ʾHRN",
+   "openampd_attestations": 2,
+   "spelling": "ʾny",
+   "source": "KOSH/MPCD dictionary, entry 'any', trcEvid M: ʾn(y) (parenthesised y kept, as in dataset v2); heterogram ʾḤRN attested in OpenAMPD"
+  },
+  "man": {
+   "gloss": "me",
+   "heterogram": "L",
+   "openampd_attestations": 0,
+   "spelling": "mn",
+   "source": "KOSH/MPCD dictionary, entry 'man', trcEvid M: mn; heterogram L attested in OpenAMPD"
+  },
+  "may": {
+   "gloss": "wine",
+   "heterogram": "ḤS+HS",
+   "openampd_attestations": 5,
+   "spelling": "my",
+   "source": "KOSH/MPCD dictionary, entry 'may', trcEvid M: my; heterogram ḤS attested in OpenAMPD"
+  },
+  "dād": {
+   "gloss": "gave, created; law",
+   "heterogram": "YḤBWNṭ+YḤBWNṭˈ",
+   "openampd_attestations": 27,
+   "spelling": "dʾd",
+   "source": "KOSH/MPCD dictionary, entry 'dād' n=1, trcEvid M: dʾd; heterogram YḤBWNṭ attested 32x in OpenAMPD (verb); same spelling as the converter lexicon entry"
+  }
+ }
+}

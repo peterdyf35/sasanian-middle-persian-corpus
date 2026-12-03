@@ -152,3 +152,301 @@ What would actually move the score: data at a different scale --
 OpenAMPD/TITUS aligned pairs (thousands, not dozens) -- or
 ensembling with the heuristic/lexicon. A bigger model at this data
 scale would most likely just memorise faster.
+
+## Seq2seq model v3 — push toward 70% (2026-12-03)
+
+User order (2026-12-03 ~02:00): use every possible more-data +
+better-method lever to reach 70% sign-exact on the same 90-word test
+set, keeping huzwāresh in mind. Same metric, same test set (v1's 90,
+verbatim); never train on test, never select on test, never clean
+test golds. Scripts: `train_seq2seq_v3.py` (training + hybrid
+evaluation), `hybrid_eval.py` (hybrid on an existing checkpoint),
+`ensemble_eval.py` (majority-vote ensemble + hybrid). The converter
+is only invoked as a subprocess for evaluation, never modified.
+
+### Step 1 — data audit (beyond KOSH)
+
+- **OpenAMPD TEI (152 docs in `03_OpenAMPD/original/`):** every doc
+  has a `div type="transliteration"` and 149 have a `div
+  type="transcription"` (MacKenzie-style transliteration), line-aligned
+  by `<lb n="...">`. Extracted **4,597 aligned (trl-token,
+  transcription-token) pairs** (145 docs aligned; 301 lines skipped
+  for token-count mismatch). The trl layer is the MPCD stored scheme
+  (Rezania 2020 table 10), NOT KOSH M: converting it to KOSH-M
+  convention is NOT a fixed character mapping (empirical
+  equal-length analysis: ṭ→d 83x but also y/t/š; d→y 79x; l→r
+  126x; k→g 49x but k 11x; c→z 10x; t→r/y/t/d mixed; h→h/w/x;
+  s→s/h; y→y/w). Best deterministic conversion, **variant E**
+  (variant C: ṭ→d, d→y, l→r, c→z, k→k, t→d, p→p; plus
+  word-initial c/t stay unvoiced) = **44.7% exact vs KOSH M** on
+  non-test KOSH-known words (441 pairs). Systematic disagreements:
+  defective manuscript matres (kard→krdn vs M kyrdn; mihr→mṭr vs
+  M myhr), mater choice (nēk nywk vs M nyk; ē as ʾy vs M yw, 22x),
+  metathesis (hamāg hmʾk vs M hʾmʾg), extra letters (ǰud ywdṭ vs
+  M jwd; frāy plʾdy vs M prʾy), old-system voicing (k→g, c→z,
+  t→d post-vocalic). **Decision: OpenAMPD pairs are used for
+  PRE-TRAINING (auxiliary task, real manuscript spellings) and for
+  the huzwāresh lexicon, NOT as direct gold training data.**
+  Pre-training set `openampd-pretrain.jsonl`: **540 pairs** (522
+  phonetic converted with variant E + 18 heterogram-via-lexicon),
+  each with provenance (doc, trl token, kind, conversion). Build
+  counts: dup 2,113; dropped_heterogram_no_lexicon 177;
+  dropped_bad_token 683; dropped_test_leak 109 (leakage guard: same
+  trc as a test word, or sharing a 5+ char prefix — morphological
+  sibling); dropped_misaligned 583; dropped_unconvertible 392;
+  suspicious_length_flagged 27. An **explainability filter** drops
+  pairs whose converted spelling has a consonant not explainable
+  by any letter of the transliteration (catches line-misalignments
+  like xwāstag←NKSY, gandum←Ḥg, warrag←KN, zād←LYDWNṭ, and
+  conversion errors like mihr mṭr→mdr where ṭ is a mater y, and
+  dōlag dwlk→ywrk where trl 'l' is lamedh not waw-as-r). The filter
+  drops ~60% of phonetic candidates — it removes wrong labels at
+  the cost of quantity; kept labels are mostly-correct
+  (spot-checked). Known remaining conversion imperfections:
+  ṭ ambiguity (d/t/x/š), initial ṭ→d (tag ṭk→dk vs correct tk),
+  farroxtar plhwṭl→prhwdr (ṭ as /x/). Audit scripts in
+  `work/v3-audit/`.
+- **TITUS (`05_TITUS/original/`, 2,355 files):** transliteration
+  only — no spelling/transcription layer (checked
+  `dk6_dk6001.htm`). **No pairs.** Usable only for synthetic
+  pre-training data (heuristic labels) / raw text.
+- **KOSH full dump (`work/kosh-all.xml`, 3,103 entries):** 932
+  entries have M evidence (already fully used in v2); `gram` is
+  None in 3,059/3,103 (useless); trcEvid langs: M 951, N 1,680
+  (New Persian — not usable), P 151 (Parthian — not MP), J 40,
+  Ar. 12; 1,026 entries have no trcEvid at all. **KOSH is
+  exhausted — no new MP spelling source.**
+- **Page 35 (user's report `~/workspace/telegram-bot/media/
+  287167862.md`):** 30 (modern trc → print spelling) pairs
+  extracted. **3 of 4 verifiable pairs DISAGREE with KOSH M**
+  (kār kʾl vs kʾr; kard klt vs kyrd; garān glʾn vs grʾn — r-with-
+  lamed + defective matres); the other 9 have no KOSH M to check.
+  **Excluded from training; saved as `page35-pairs.jsonl` (record
+  only, with the disagreement noted).** kirmān-šāh excluded anyway
+  (print omission of -šā); vēhīh excluded (ambiguous ŠPYLyh vs
+  wyhyh).
+
+### Step 2 — dataset v3 + huzwāresh lexicon
+
+- **Direct data `kosh-pairs-v3.jsonl`: 944 pairs — train 779 /
+  dev 75 / test 90.** Builder `build_dataset_v3.py`, manifest
+  `dataset-v3.json`. Test = v1's 90 verbatim, UNCHANGED. Change
+  vs v2: train/dev **deduped to ONE gold per trc** (first-listed M
+  variant kept); v2 kept both spellings for 11 train trcs (ast,
+  az, āzarm, aziš, -īh, iz, rōšn, spās, spīz-, uzīdan, weh) + 5
+  dev trcs (abar, ānōh, hamē, sālār, wīr) — conflicting
+  supervision the model cannot satisfy both of (dropped variants
+  listed in `dataset-v3.json`; e.g. az kept ʾc, dropped zʾ; abar
+  kept ʾbr, dropped ʾbrg). Dev shrank 80 → 75; test
+  comparability preserved.
+- **Huzwāresh lexicon `huzwaresh-lexicon.json`: 21 entries**, same
+  format as `converter/lexicon.json` (each entry: `spelling` +
+  `source` + `gloss` + `heterogram` + attestation count). Sources:
+  OpenAMPD heterogram attestations + KOSH M + the user's page-35
+  report. Entries: ud→ʾwd (W, 214x), pad→pd (PWN, 83x), az→ʾc
+  (MN, 113x), ān→hʾn (ZK, 87x), kē→ky (MNW, 15x), nē→ny (Lʾ,
+  6x), ī→y (Y, 355x; KOSH M y(g), paren dropped), ō→ʾw (ʿL, 87x),
+  ēn→yn (ZNH, 57x), čē→cy (MH, 6x), kū→kw (ʾYK, 19x),
+  andar→ʾndr (BYN, 9x), ka→kʾ (ʾMT, 9x), māh→mʾh (BYRḤ, 74x;
+  spelling from phonetic attestation mʾh 1x — no KOSH M),
+  mard→myrd (GBRʾ, 9x; KOSH M m(y)rd), dād→dʾd (YḤBWNṭ, 32x;
+  same as converter lexicon), pus→pwsr (BRH; KOSH M), kas→ks
+  (ʾYŠ; KOSH M), any→ʾny (ʾḤRN; KOSH M ʾn(y)), man→mn (L; KOSH
+  M), may→my (ḤS; KOSH M). **Omitted — no sourced M spelling,
+  never guessed:** sāl, dēn, bun, yazd, ohrmazd, hordād, dādēn.
+  **Explicit negative rule recorded in the lexicon file:** the verb
+  kard/kart is written PHONETICALLY (klt), NOT with the heterogram
+  OBYDWN (user's page-35 report) — do not "correct" it. The
+  lexicon lives in `ml-spelling/`; merging it into
+  `converter/lexicon.json` is the user's later decision — the
+  converter was NOT touched.
+- **How many existing train pairs are already huzwāresh forms:**
+  the test set has only 2 huzwāresh words (`dād` — already in the
+  converter lexicon — and `kē`→`ky`); `ud`/`pad`/`az`/`ān`/`nē`/
+  `ī`/`ō` are NOT in the test set. In the v3 train set, the
+  huzwāresh-lexicon words present are `dād` (gold dʾd) and the
+  heterogram-derived spellings that appear as M golds; the bulk of
+  the train set is phonetic spelling. The lexicon's value is
+  concentrated in the hybrid (it fixes `kē` on test) and in
+  real-world text (function words are the most frequent words in
+  running text), not in the test score.
+- **Leakage verification (re-checked independently):** the 540
+  OpenAMPD pre-training pairs have **zero** exact test-trc overlap
+  and **zero** 5-char-prefix test leaks; 102 pretrain trcs are also
+  in train and 9 in dev (same dictionary words, expected; the 9
+  dev overlaps mean dev scores may be very slightly optimistic —
+  test is unaffected). One pretrain `m` equals a test gold for a
+  different trc (a spelling coincidence, not leakage).
+
+### Step 3 — methods
+
+- **Hybrid (`hybrid_eval.py`, also built into
+  `train_seq2seq_v3.py`):** precedence per word: (1) lexicon
+  (converter `lexicon.json` + `huzwaresh-lexicon.json`) on exact
+  trc match; (2) seq2seq model beam (width 5, returns avg
+  logprob/token); (3) heuristic (converter `--mode auto`) when
+  the model's beam top-1 avg logprob is below a threshold **tuned
+  on DEV** (sweep -99,-3,-2,-1.5,-1,-0.7,-0.5,-0.3). Also reports
+  the ORACLE hybrid ceiling (perfect fallback choice) and the
+  test words nobody gets (model+lexicon+heuristic all wrong).
+  **Hybrid on the v2 checkpoint (measured 2026-12-03):** dev
+  38/75, test **37/90** (lexicon fixes `kē`, +1 over the model's
+  36/90); threshold -0.3 gives test 39/90 but dev is flat at 38/75
+  across all thresholds, so the threshold cannot be selected on
+  dev — the dev-selected threshold (-99) is the headline and the
+  -0.3 figure is a sensitivity note, not a claim. Oracle hybrid
+  with the v2 model: dev 44/75, test **46/90 (51%)** — the ceiling
+  of the hybrid with THAT model. 44 test words are got by nobody
+  (model+lexicon+heuristic all wrong); the model itself has to
+  improve for the hybrid to go further.
+- **Architecture change (ONE): pointer-generator copy mechanism.**
+  The decoder mixes a vocab distribution with a copy distribution
+  (attention weights scattered onto the output vocab via the input
+  characters; input chars absent from the output vocab are dropped
+  from the copy distribution). This targets the observed failure
+  modes: dropped first letters (brūg→rwg, drō→rwr, Srōš→rwš) and
+  duplicated letters (ādur→ʾʾdwr, arzān→ʾrzynn). Same GRU
+  backbone, same config otherwise; the GRU is NOT scaled up (it
+  memorises faster at this data scale).
+- **Pre-training:** train first on the 540 OpenAMPD pairs
+  (auxiliary task, real manuscript spellings), then fine-tune on
+  the 779 KOSH gold pairs. The auxiliary labels are only ~45%
+  KOSH-consistent, so they are NEVER mixed into the gold phase.
+  Pre-training also selects on DEV (same gold dev set).
+- **Beam search kept (width 5).** Regularization + early stopping
+  on dev as in v2 (patience 4 evals, eval every 25 epochs).
+- **Ensemble (`ensemble_eval.py`):** majority vote over the beam
+  predictions of N checkpoints (same data, different seeds);
+  tie-break by summed per-token beam logprob; hybrid on top
+  (lexicon → voted model → confidence-gated heuristic, threshold
+  tuned on dev).
+
+### Smoke tests (25 gold epochs only, seed 42)
+
+- Plain v3 (no copy, no pretrain): test beam sign **38/90
+  (42.2%)**, dev beam 36/75, dev hybrid 39/75, test hybrid 38/90,
+  oracle 45/90. Already above v2's full-run 36/90 — the dedup
+  alone may have helped (or it is run-to-run noise; the full
+  400-epoch runs will tell).
+- Copy + pretrain (5 pretrain epochs): test greedy sign **47/90
+  (52.2%)**, test beam sign **46/90 (51.1%)**, dev beam 37/75,
+  dev hybrid 38/75, test hybrid 46/90, oracle **53/90 (59%)**.
+  The copy+pretrain smoke run fixed 18 of v2's 57 greedy failures
+  and introduced only 4 new ones (abrēšom→ʾbryšm, frōd→prwxd,
+  parwardan→prwrd, rāyēnāg→rʾyn-ʾg). The fixes are exactly the
+  targeted modes: dropped first letters (brūg, dūr, šarm, ǰār),
+  duplicated letters (-bed, afsōn, arzān, ādur, nar, nay-),
+  missing matres (nišēm, paygām, wirāstan), kē (yb→ky). 39 words
+  still fail in both.
+
+### Full experiments (400 epochs, seed 42) — COMPLETE
+
+Runner: `run_v3_experiments.sh` (sequential, one torch job at a
+time — RAM is tight). All selection on DEV (string-exact, early
+stopping patience 4 evals, eval every 25 epochs); test never used
+for selection. One run was interrupted by a runtime restart (E4's
+first attempt died at pretrain epoch 1; relaunched cleanly and
+completed).
+
+| exp | config | dev beam | dev hybrid | test beam | test greedy | test hybrid | oracle |
+|-----|--------|----------|------------|-----------|-------------|-------------|--------|
+| E1 | baseline (v3 data, no copy, no pretrain) | 36/75 | 39/75 | 38/90 | 38/90 | 38/90 | 45/90 |
+| E2 | + copy | 42/75 | 44/75 | **48/90** | 47/90 | **48/90** | 52/90 |
+| E3 | + pretrain (60 ep) | 28/75 | 30/75 | 32/90 | 31/90 | 35/90 | 45/90 |
+| E4 | + copy + pretrain | 40/75 | 43/75 | 46/90 | 45/90 | 47/90 | 51/90 |
+
+- **The copy mechanism is the win: E2 48/90 (53.3%) vs E1 38/90
+  (42.2%) = +10 words.** Best epoch 50. The smoke-test analysis
+  holds at full scale: the copy fixes dropped first letters and
+  duplicated letters.
+- **Pre-training HURTS: E3 32/90 vs E1 38/90 (-6); E4 46/90 vs
+  E2 48/90 (-2).** The OpenAMPD labels are only ~45%
+  KOSH-consistent, so the pre-training teaches the model the
+  manuscript convention and fine-tuning does not fully wash it
+  out. The pre-trained model itself scores dev 8-12/75 before
+  fine-tuning. Conclusion: this pre-training route is a dead end
+  at this scale; it is NOT used in the final model.
+- E1 (38/90) is only slightly above v2's 36/90 — the dedup to one
+  gold per trc did not buy much on its own; the copy mechanism
+  is what moved the score.
+
+### Ensemble (3 seeds of the E2 config: 42, 7, 123) — COMPLETE
+
+Script `ensemble_eval.py` (majority vote over beam predictions;
+tie-break by summed per-token beam logprob; hybrid on top).
+Runner `run_v3_ensemble.sh --copy` with
+`ENSEMBLE_BASE=seq2seq_v3_e2_copy_checkpoint.pt`. Individual
+models: seed 42: 48/90, seed 7: 44/90, seed 123: 41/90 — seed
+variance is real (±4 words on this 90-word test).
+
+- **Ensemble test: string 50/90, sign 51/90 (56.7%).**
+- **Ensemble + hybrid (dev-selected threshold -0.5): 52/90
+  (57.8%)** — the final headline number. Dev: sign 47/75,
+  hybrid 48/75. Oracle (perfect choice among ensemble/lexicon/
+  heuristic): **55/90 (61.1%)**.
+- The hybrid fixes 4 words over the ensemble model (kē via
+  lexicon; kirm, ōzan-, parwardan via the heuristic fallback) and
+  loses 3 (model right but low-confidence, heuristic wrong) —
+  net +1.
+
+### Verdict: 70% NOT reached — 52/90 (57.8%)
+
+**The target 63/90 was not reached.** The best honest number is
+**52/90 sign-exact (hybrid ensemble)** — up from v2's 36/90
+(40.0%), a +16-word gain, but 11 words short of 70%.
+
+**Why 70% is out of reach with the current components:** the
+ORACLE ceiling — a perfect choice among the ensemble model, the
+lexicon and the heuristic — is only 55/90 (61.1%). 35 test words
+are got by NOBODY (ensemble+lexicon+heuristic all wrong). The
+model itself would have to reach ~60/90 before any hybrid could
+touch 63/90, and no method tried here gets it there.
+
+**The blocker, with counts (35 nobody-gets words):**
+- ~5 noisy/unpredictable golds (dictionary quirks, not model
+  errors): nēm→-rwc, rāz-kirrōg→rʾz qrwg (contains a space),
+  tōxtan→twz-, rasīdan→rs-ydn, awištāftan→ʾwyštʾb- (truncated
+  stems). No model can reasonably predict these; cleaning them
+  would raise the ceiling by ~5 words but would change the test
+  set (not done — the test set is frozen).
+- Wrong consonant choice (etymological, the model cannot know):
+  abzār (ʾbcʾr vs ʾbzʾr — sadhe vs zayin), parzīn, makōg,
+  handarz.
+- Truncated long words (the model stops early): rāyēnīdārīh,
+  wīrōmandīh, wināhīdan, winārdan, wiyāftan, hištan, ahrāftan,
+  pādan, zīstan, xwārīh.
+- Missing/wrong matres and dropped first letters (reduced but
+  not solved): hamāg, dō, Srōš, gōn, dīdan, drō, ēr-kaš,
+  pād-rōzag, owōn, tanīhā, piring, meh, frōd, hunarāwand,
+  abrēšom, ahanūz.
+
+**What would actually move it now:** data at a different scale
+with the RIGHT convention — the OpenAMPD pre-training failed
+because its labels are only ~45% KOSH-consistent. The remaining
+real lever is item 4 (OCR on the Madan 1911 print for real
+manuscript spellings — synthetic rendering + Kraken/Calamari
+bootstrap), which is the user's priority #2 and needs its own
+go-ahead/time-box; or a much larger aligned KOSH-style dataset.
+A bigger model at this data scale would most likely just
+memorise faster. Cleaning the ~5 noisy test golds would raise
+the measured ceiling but is a test-set change, not a model
+improvement.
+
+### Deliverables (v3)
+
+- `build_dataset_v3.py`, `kosh-pairs-v3.jsonl` (779/75/90),
+  `dataset-v3.json`, `openampd-pretrain.jsonl` (540 pairs),
+  `huzwaresh-lexicon.json` (21 entries), `page35-pairs.jsonl`
+  (record only), audit scripts + outputs in `work/v3-audit/`.
+- `train_seq2seq_v3.py` (training + hybrid eval), `hybrid_eval.py`,
+  `ensemble_eval.py`, `predict_v3.py` (live test; works with any
+  v3 checkpoint), `run_v3_experiments.sh`,
+  `run_v3_ensemble.sh`.
+- Checkpoints + results: `seq2seq_v3_e1_baseline_*`,
+  `seq2seq_v3_e2_copy_*` (best single model, 48/90),
+  `seq2seq_v3_e3_pretrain_*`, `seq2seq_v3_e4_copy_pretrain_*`,
+  `seq2seq_v3_ens_s7_*`, `seq2seq_v3_ens_s123_*`,
+  `ensemble_v3_results.json` (final: 51/90 model, 52/90 hybrid).
+- `hybrid_v2_results.json` (hybrid on the v2 checkpoint: 37/90).
+- `predict.py` (v2 live test) is left untouched and uncommitted,
+  as before.
