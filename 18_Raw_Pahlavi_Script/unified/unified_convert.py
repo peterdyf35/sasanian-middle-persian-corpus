@@ -37,6 +37,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -55,9 +56,16 @@ ML_PREDICT = BASE / "ml-spelling" / "predict_v3.py"
 ML_CHECKPOINT = BASE / "ml-spelling" / "seq2seq_v3_e2_copy_checkpoint.pt"
 TOKENIZER_MODEL = REPO / "19_Tokenizer_Prototype" / "mp-bpe-4000.model"
 
-VENV_HOME = Path.home() / "workspace" / "venvs"
-V3TEST_PY = VENV_HOME / "v3test" / "bin" / "python"
-MP_LM_PY = VENV_HOME / "mp-lm" / "bin" / "python"
+# Interpreter paths are overridable via environment variables so the project
+# runs outside ~/workspace (another checkout, Windows, CI). Defaults keep the
+# current behaviour on this machine. (Review of commit 0245261, 2026-12-03:
+# hardcoded venv paths blocked running anywhere else.)
+VENV_HOME = Path(os.environ.get("UNIFIED_VENV_HOME",
+                                 Path.home() / "workspace" / "venvs"))
+V3TEST_PY = Path(os.environ.get("UNIFIED_V3TEST_PY",
+                                VENV_HOME / "v3test" / "bin" / "python"))
+MP_LM_PY = Path(os.environ.get("UNIFIED_MP_LM_PY",
+                               VENV_HOME / "mp-lm" / "bin" / "python"))
 
 GAP = "?"  # ASCII U+003F — what the v3 converter actually emits for gaps.
 VOWELS = set("aāeēiīoōuū")

@@ -34,7 +34,10 @@ input file / stdin (UTF-8)
 ```
 
 Three Python runtimes exist because the dependencies live in different
-venvs; the wrapper picks them automatically:
+venvs; the wrapper picks them automatically. Paths are overridable via
+environment variables (`UNIFIED_VENV_HOME`, `UNIFIED_V3TEST_PY`,
+`UNIFIED_MP_LM_PY`, `UNIFIED_WORK_DIR`) so the project runs outside
+`~/workspace` — defaults keep the current behaviour on this machine.
 
 | Runtime | Used for | Why |
 |---|---|---|

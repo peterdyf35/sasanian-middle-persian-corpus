@@ -25,12 +25,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-WORK = Path.home() / "workspace" / "unified-sources-work"
+# Work dir overridable via UNIFIED_WORK_DIR (review of commit 0245261).
+WORK = Path(os.environ.get("UNIFIED_WORK_DIR",
+                           Path.home() / "workspace" / "unified-sources-work"))
 DEFAULT_VYS = WORK / "vyshantha-mapping.json"
 DEFAULT_JS = WORK / "vyshantha" / "transliterate.js"
 MAPPING_PATH = HERE.parent / "converter" / "mapping.json"

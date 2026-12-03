@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 from collections import Counter
@@ -29,8 +30,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 CONVERTER = HERE.parent / "converter" / "translit_to_book_pahlavi.py"
-DEFAULT_SAMPLE = (Path.home() / "workspace" / "unified-sources-work"
-                  / "pahgen-sample.jsonl")
+DEFAULT_SAMPLE = (Path(os.environ.get(
+    "UNIFIED_WORK_DIR", Path.home() / "workspace" / "unified-sources-work"))
+    / "pahgen-sample.jsonl")
 
 sys.path.insert(0, str(HERE))
 from unified_convert import find_unknown_chars  # noqa: E402  (reuse, no copy)

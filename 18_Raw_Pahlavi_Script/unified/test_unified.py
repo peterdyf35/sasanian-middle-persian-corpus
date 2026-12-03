@@ -18,6 +18,7 @@ the ML predictor — never a re-implementation of them.
   (h) --tokenize returns integer token IDs.
 """
 
+import os
 import re
 import subprocess
 import sys
@@ -172,6 +173,25 @@ class TestUnified(unittest.TestCase):
         self.assertTrue(ids, "no token IDs printed")
         self.assertTrue(all(i.lstrip("-").isdigit() for i in ids), ids)
         self.assertEqual(ids, ["103", "3956", "3945"])
+
+    def test_env_overrides_interpreter_paths(self):
+        """(i) UNIFIED_V3TEST_PY / UNIFIED_MP_LM_PY override the venv paths.
+
+        Review of commit 0245261 (2026-12-03): hardcoded
+        ~/workspace/venvs paths blocked running anywhere else.
+        """
+        env = dict(os.environ)
+        env["UNIFIED_V3TEST_PY"] = "/tmp/fake-v3test/bin/python"
+        env["UNIFIED_MP_LM_PY"] = "/tmp/fake-mp-lm/bin/python"
+        proc = subprocess.run(
+            [sys.executable, "-c",
+             "import unified_convert as u; "
+             "print(u.V3TEST_PY); print(u.MP_LM_PY)"],
+            capture_output=True, cwd=str(HERE), env=env)
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        lines = proc.stdout.decode("utf-8").strip().splitlines()
+        self.assertEqual(lines, ["/tmp/fake-v3test/bin/python",
+                                 "/tmp/fake-mp-lm/bin/python"])
 
 
 if __name__ == "__main__":
