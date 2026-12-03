@@ -27,12 +27,26 @@ Sources (nothing invented):
 Item schema:
   {id, group, input_transliteration, forward_mode, correct_reading,
    m_spelling (KOSH only), entry_id (KOSH only),
-   overlaps_seq2seq_test, provenance}
+   overlaps_seq2seq_test, in_ranker_tables, provenance}
 
 correct_reading is the transliteration a reader wants back. Note it
 is NOT always realisable: the forward heuristic drops vowel matres,
 so e.g. kār -> kw signs can never yield "kār" again (see
 evaluate_b.py, which also scores the consonantal skeleton).
+
+in_ranker_tables (audit fix, 2026-12-03): True when the item's gold
+M spelling — normalised exactly as the ranker table normalises it
+(lowercase, parentheses stripped; see module_b_reverse.
+load_attested_spellings) — is in that table, OR the reading itself
+is a converter/huzwaresh lexicon key (rank 0 of the ranking). The
+table is built from the same KOSH M spellings this set draws on, so
+nearly every KOSH/page-35 item is flagged by construction (823 of
+833 measured 2026-12-03; the 10 unflagged items are all Dēnkard
+words with no M spelling and no lexicon key). evaluate_b.py reports
+the flagged/unflagged split separately; the headline generalisation
+number comes from the held-out set, not from this set. Deleting the
+809 KOSH items was considered and rejected: the flag preserves the
+data and makes the leak explicit instead.
 
 Run: ~/workspace/venvs/v3test/bin/python toolkit/build_b_eval_set.py
 """
@@ -41,12 +55,46 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
 KOSH_PATH = BASE / "ml-spelling" / "kosh-pairs-clean.jsonl"
 OUT_PATH = HERE / "b-eval-set.jsonl"
+
+sys.path.insert(0, str(HERE))
+import module_b_reverse as mod_b  # noqa: E402
+
+
+def table_norm(s: str) -> str:
+    """The ranker table's own normalisation (module_b_reverse.
+    load_attested_spellings): lowercase, parentheses stripped."""
+    return s.lower().replace("(", "").replace(")", "")
+
+
+def load_ranker_tables():
+    """(attested M spellings, converter/huzwaresh lexicon keys).
+
+    The attested set is module_b_reverse.load_attested_spellings()
+    itself — the same table the ranking reads — so the flag below
+    cannot drift from the table it describes."""
+    attested = mod_b.load_attested_spellings()
+    keys: set[str] = set()
+    for path in (mod_b.CONV_LEXICON_PATH, mod_b.HUZ_LEXICON_PATH):
+        if path.is_file():
+            raw = json.loads(path.read_text(encoding="utf-8"))
+            keys.update(w.lower() for w in raw.get("entries", {}))
+    return attested, keys
+
+
+def in_ranker_tables(m_spelling, reading, attested, keys) -> bool:
+    """True when the item's gold M spelling (table-normalised) is in
+    the ranker's attested-spelling table, or the reading itself is a
+    converter/huzwaresh lexicon key (rank 0 of the ranking)."""
+    if m_spelling is not None and table_norm(m_spelling) in attested:
+        return True
+    return reading.lower() in keys
 
 DENKARD = ("(pad nām ī yazd) šnāyišn ī dādār ohrmazd, frāz āfrīgānīh "
            "ī dēn ī mazdēsnān-iz ud pōryōtkēšān dād.")
@@ -56,6 +104,7 @@ EDGE_PUNCT = "()[]<>,.;:!?\"'’‘«»“”…"
 
 
 def main() -> int:
+    attested, lex_keys = load_ranker_tables()
     rows = [json.loads(line) for line in
             KOSH_PATH.read_text(encoding="utf-8").splitlines()
             if line.strip()]
@@ -77,6 +126,8 @@ def main() -> int:
             "m_spelling": None,
             "entry_id": None,
             "overlaps_seq2seq_test": word in test_trc or word in test_m,
+            "in_ranker_tables": in_ranker_tables(
+                None, word, attested, lex_keys),
             "provenance": {
                 "source": "Dēnkard VI opening sentence",
                 "source_ref": ("Madan 1911 print; transliteration after "
@@ -96,6 +147,8 @@ def main() -> int:
             "entry_id": None,
             "overlaps_seq2seq_test": spelling in test_trc
             or spelling in test_m,
+            "in_ranker_tables": in_ranker_tables(
+                spelling, spelling, attested, lex_keys),
             "provenance": {
                 "source": "Teaching-book print, p. 35, layer الف",
                 "source_ref": ("Exact print spelling, same line as "
@@ -143,6 +196,8 @@ def main() -> int:
             "m_spelling": r["m"],
             "entry_id": r["entry_id"],
             "overlaps_seq2seq_test": lemma_overlap,
+            "in_ranker_tables": in_ranker_tables(
+                r["m"], trc, attested, lex_keys),
             "provenance": prov,
         })
 
@@ -158,6 +213,10 @@ def main() -> int:
           f"{sum(1 for it in items if it['group'] == 'kosh-train')}")
     print("  overlaps_seq2seq_test: "
           f"{[it['id'] for it in items if it['overlaps_seq2seq_test']]}")
+    print("  in_ranker_tables: "
+          f"{sum(1 for it in items if it['in_ranker_tables'])} flagged, "
+          f"{sum(1 for it in items if not it['in_ranker_tables'])} "
+          "unflagged")
     return 0
 
 

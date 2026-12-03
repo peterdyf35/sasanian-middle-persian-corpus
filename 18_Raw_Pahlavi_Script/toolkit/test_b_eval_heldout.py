@@ -10,25 +10,33 @@ Run: ~/workspace/venvs/v3test/bin/python toolkit/test_b_eval_heldout.py
   m_spelling / entry_id null; provenance source OpenAMPD for every
   item; no input word occurs in the main eval set (checked at word
   level, not just by id — ids alone cannot prove it, since the two
-  sets use different id prefixes).
+  sets use different id prefixes). The overlap comparison is
+  hyphen-normalised (audit fix, 2026-12-03): the main set's
+  hyphenated inputs "zan-", "b-", "kār-framān" match the
+  hyphenless OpenAMPD words "zan", "b", "kārframān", which the raw
+  comparison let slip in; the rebuild (36 documents, MP0404 added)
+  replaced them with "aškānīzag", "dēnabzūd", "hammōzag".
   Whole documents: every eligible word of the held-out documents
   appears exactly once — no within-document sampling (a word shared
   by several documents is attributed to the first one containing
   it).
   Selection: the sorted-order greedy rule (build_b_eval_heldout.
   select_docs) reproduces the recorded HELDOUT_DOCS list.
-  Flag: overlaps_seq2seq_test is recomputed from the 90-word seq2seq
+  Flags: overlaps_seq2seq_test is recomputed from the 90-word seq2seq
   test split and spot-checked by hand (positive: "hamāg" is test-split
-  trc "hamāg", m "hʾmʾg"; negative: "dādēn" is in neither test column).
+  trc "hamāg", m "hʾmʾg"; negative: "dādēn" is in neither test column);
+  in_ranker_tables is recomputed from the ranker's tables (lexicon
+  keys any/kē/māh/mard; no held-out word is an attested M spelling).
   Determinism: re-running the builder reproduces the file
   byte-for-byte.
 
-Note on TITUS: 384 of the 716 OpenAMPD words outside the main set
-also occur in the TITUS wordlist (same language, expected). That is
-NOT tested as an exclusion — TITUS feeds the ranking only with
-consonantal skeletons + frequencies, never with these readings, and
-no held-out item comes from TITUS: provenance says OpenAMPD for
-every item, which is what this file asserts.
+Note on TITUS: 380 of the 709 OpenAMPD words outside the main set
+also occur in the TITUS wordlist (case-insensitive match; same
+language, expected). That is NOT tested as an exclusion — TITUS
+feeds the ranking only with consonantal skeletons + frequencies,
+never with these readings, and no held-out item comes from TITUS:
+provenance says OpenAMPD for every item, which is what this file
+asserts. (Before the hyphen-normalisation rebuild: 384 of 716.)
 """
 
 import json
@@ -64,19 +72,30 @@ class TestHeldoutSet(unittest.TestCase):
     def setUpClass(cls):
         cls.items = load_jsonl(HELDOUT)
         cls.main = load_jsonl(MAIN_EVAL_SET)
-        cls.main_inputs = {it["input_transliteration"].lower()
-                           for it in cls.main}
+        # Hyphen-normalised main-set keys (builder.load_main_inputs):
+        # held-out words never contain a hyphen, so the normalised
+        # set is the right comparison for every check below.
+        cls.main_inputs = builder.load_main_inputs()
         cls.main_ids = {it["id"] for it in cls.main}
         cls.test_trc, cls.test_m = builder.load_seq2seq_test_words()
 
     def test_count_and_ids(self):
-        # 150–300 unique words (task target); 202 measured 2026-12-03.
+        # 150–300 unique words (task target); 202 measured 2026-12-03
+        # and unchanged by the hyphen-normalisation rebuild (3 words
+        # out, 3 words in).
         self.assertEqual(len(self.items), 202)
         inputs = [it["input_transliteration"] for it in self.items]
         self.assertEqual(len(set(inputs)), len(inputs))  # unique words
         self.assertEqual(
             [it["id"] for it in self.items],
             [f"openampd-{i:04d}" for i in range(1, len(self.items) + 1)])
+        # Audit fix: the three hyphen-slipped words are gone, the
+        # three MP0404 replacements are in.
+        self.assertNotIn("zan", inputs)
+        self.assertNotIn("kārframān", inputs)
+        self.assertNotIn("b", inputs)
+        for w in ("aškānīzag", "dēnabzūd", "hammōzag"):
+            self.assertIn(w, inputs)
 
     def test_schema_matches_main_set(self):
         """Same fields as the main eval set; held-out values fixed."""
@@ -90,6 +109,7 @@ class TestHeldoutSet(unittest.TestCase):
             self.assertIsNone(it["m_spelling"])
             self.assertIsNone(it["entry_id"])
             self.assertIsInstance(it["overlaps_seq2seq_test"], bool)
+            self.assertIsInstance(it["in_ranker_tables"], bool)
             word = it["input_transliteration"]
             # NFC, lowercase, alphabetic only (builder filter).
             self.assertEqual(unicodedata.normalize("NFC", word), word)
@@ -104,10 +124,12 @@ class TestHeldoutSet(unittest.TestCase):
     def test_no_item_from_main_set_sources(self):
         """No item came from KOSH / TITUS / page35: provenance says
         OpenAMPD for every item, and no input word (not just id)
-        occurs anywhere in the main eval set."""
+        occurs anywhere in the main eval set — compared
+        hyphen-normalised, so "zan" cannot hide behind main-set
+        "zan-" (audit fix, 2026-12-03)."""
         for it in self.items:
             self.assertNotIn(it["id"], self.main_ids)
-            self.assertNotIn(it["input_transliteration"].lower(),
+            self.assertNotIn(builder.norm_key(it["input_transliteration"]),
                              self.main_inputs)
             self.assertNotIn("KOSH", it["provenance"]["source"])
             self.assertNotIn("TITUS", it["provenance"]["source"])
@@ -143,7 +165,7 @@ class TestHeldoutSet(unittest.TestCase):
         self.assertEqual(
             builder.select_docs(per_doc, self.main_inputs),
             list(builder.HELDOUT_DOCS))
-        self.assertEqual(len(builder.HELDOUT_DOCS), 35)
+        self.assertEqual(len(builder.HELDOUT_DOCS), 36)
 
     def test_flag_correct(self):
         """overlaps_seq2seq_test recomputed from the test split; the
@@ -166,6 +188,34 @@ class TestHeldoutSet(unittest.TestCase):
         self.assertNotIn("dādēn", self.test_trc)
         self.assertNotIn("dādēn", self.test_m)
         self.assertFalse(by_word["bun"]["overlaps_seq2seq_test"])
+
+    def test_in_ranker_tables_flag(self):
+        """in_ranker_tables recomputed from the ranker's tables: the
+        flagged words are exactly the four converter/huzwaresh
+        lexicon keys (any, kē, māh, mard); no held-out word is an
+        attested M spelling, so the table half of the flag never
+        fires here. The three hyphen-slipped words are absent, so
+        they cannot be flagged or unflagged either way."""
+        attested, lex_keys = builder.load_ranker_tables()
+        flagged = sorted(it["input_transliteration"] for it in self.items
+                         if it["in_ranker_tables"])
+        self.assertEqual(flagged, ["any", "kē", "mard", "māh"])
+        for it in self.items:
+            word = it["input_transliteration"]
+            self.assertEqual(
+                it["in_ranker_tables"],
+                builder.in_ranker_tables(word, attested, lex_keys), word)
+            self.assertNotIn(
+                word.lower().replace("(", "").replace(")", ""),
+                attested, word)
+        by_word = {it["input_transliteration"]: it for it in self.items}
+        # Hand-checked: "māh" IS a huzwaresh-lexicon key; "dādēn"
+        # is neither a lexicon key nor an attested spelling.
+        self.assertTrue(by_word["māh"]["in_ranker_tables"])
+        self.assertIn("māh", lex_keys)
+        self.assertFalse(by_word["dādēn"]["in_ranker_tables"])
+        self.assertNotIn("dādēn", lex_keys)
+        self.assertFalse(by_word["bun"]["in_ranker_tables"])
 
     def test_deterministic_rebuild(self):
         """Re-running the builder reproduces the file byte-for-byte."""

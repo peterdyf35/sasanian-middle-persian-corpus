@@ -1,0 +1,332 @@
+{
+  "all-944": {
+    "default (R1-R7 + lexicon)": {
+      "n": 944,
+      "baseline_exact": 25,
+      "baseline_exact_pct": 2.6,
+      "top1_exact": 519,
+      "top1_exact_pct": 55.0,
+      "recall_at_5": 538,
+      "recall_at_5_pct": 57.0,
+      "recall_all": 538,
+      "recall_all_pct": 57.0,
+      "mean_candidates": 2.92,
+      "truncated_words": 1
+    },
+    "+haplography (R11)": {
+      "n": 944,
+      "baseline_exact": 25,
+      "baseline_exact_pct": 2.6,
+      "top1_exact": 519,
+      "top1_exact_pct": 55.0,
+      "recall_at_5": 537,
+      "recall_at_5_pct": 56.9,
+      "recall_all": 538,
+      "recall_all_pct": 57.0,
+      "mean_candidates": 2.92,
+      "truncated_words": 1
+    },
+    "+short-maters (R8-R10)": {
+      "n": 944,
+      "baseline_exact": 25,
+      "baseline_exact_pct": 2.6,
+      "top1_exact": 519,
+      "top1_exact_pct": 55.0,
+      "recall_at_5": 625,
+      "recall_at_5_pct": 66.2,
+      "recall_all": 625,
+      "recall_all_pct": 66.2,
+      "mean_candidates": 3.27,
+      "truncated_words": 1
+    },
+    "both flags": {
+      "n": 944,
+      "baseline_exact": 25,
+      "baseline_exact_pct": 2.6,
+      "top1_exact": 519,
+      "top1_exact_pct": 55.0,
+      "recall_at_5": 624,
+      "recall_at_5_pct": 66.1,
+      "recall_all": 625,
+      "recall_all_pct": 66.2,
+      "mean_candidates": 3.27,
+      "truncated_words": 1
+    }
+  },
+  "test-90": {
+    "default (R1-R7 + lexicon)": {
+      "n": 90,
+      "baseline_exact": 1,
+      "baseline_exact_pct": 1.1,
+      "top1_exact": 52,
+      "top1_exact_pct": 57.8,
+      "recall_at_5": 55,
+      "recall_at_5_pct": 61.1,
+      "recall_all": 55,
+      "recall_all_pct": 61.1,
+      "mean_candidates": 3.14,
+      "truncated_words": 1
+    },
+    "+haplography (R11)": {
+      "n": 90,
+      "baseline_exact": 1,
+      "baseline_exact_pct": 1.1,
+      "top1_exact": 52,
+      "top1_exact_pct": 57.8,
+      "recall_at_5": 54,
+      "recall_at_5_pct": 60.0,
+      "recall_all": 55,
+      "recall_all_pct": 61.1,
+      "mean_candidates": 3.14,
+      "truncated_words": 1
+    },
+    "+short-maters (R8-R10)": {
+      "n": 90,
+      "baseline_exact": 1,
+      "baseline_exact_pct": 1.1,
+      "top1_exact": 52,
+      "top1_exact_pct": 57.8,
+      "recall_at_5": 64,
+      "recall_at_5_pct": 71.1,
+      "recall_all": 64,
+      "recall_all_pct": 71.1,
+      "mean_candidates": 3.56,
+      "truncated_words": 1
+    },
+    "both flags": {
+      "n": 90,
+      "baseline_exact": 1,
+      "baseline_exact_pct": 1.1,
+      "top1_exact": 52,
+      "top1_exact_pct": 57.8,
+      "recall_at_5": 63,
+      "recall_at_5_pct": 70.0,
+      "recall_all": 64,
+      "recall_all_pct": 71.1,
+      "mean_candidates": 3.56,
+      "truncated_words": 1
+    }
+  },
+  "miss_breakdown_default": {
+    "n_misses": 425,
+    "counts": {
+      "consonant / extra-letter difference": 91,
+      "truncated-gold (gold consonantally shorter)": 140,
+      "short-vowel-mater (R8-R10 only)": 87,
+      "mater-count difference (same consonants)": 88,
+      "gold-generated-not-top1 (ranking)": 19
+    },
+    "examples": {
+      "consonant / extra-letter difference": [
+        [
+          "abāy-",
+          "ʾbʾyd",
+          "ʾbʾy"
+        ],
+        [
+          "abāz",
+          "ʾbʾc",
+          "ʾbʾz"
+        ],
+        [
+          "abēzag",
+          "ʾbycg",
+          "ʾbyzg"
+        ],
+        [
+          "abrōz-",
+          "ʾbrwc-",
+          "ʾbrwz"
+        ],
+        [
+          "āhanǰ-",
+          "ʾhynz-",
+          "ʾhnj"
+        ],
+        [
+          "a-kanārag",
+          "ʾqnʾrg",
+          "ʾknʾrg"
+        ],
+        [
+          "Akōman",
+          "ʾqwmn",
+          "ʾkwmn"
+        ],
+        [
+          "Aleksandar",
+          "ʾlxsyndr",
+          "ʾlksndr"
+        ]
+      ],
+      "truncated-gold (gold consonantally shorter)": [
+        [
+          "abē-gumān",
+          "ʾbyʾwš",
+          "ʾbygwmʾn"
+        ],
+        [
+          "abespurdan",
+          "ʾbyspwrd",
+          "ʾbspwrdn"
+        ],
+        [
+          "abgandan",
+          "ʾbgnd",
+          "ʾbgndn"
+        ],
+        [
+          "abrāstan",
+          "ʾbrʾst",
+          "ʾbrʾstn"
+        ],
+        [
+          "āfrīdan",
+          "ʾpwryd",
+          "ʾprydn"
+        ],
+        [
+          "āfrīn-",
+          "ʾpwr-",
+          "ʾpryn"
+        ],
+        [
+          "āgustan",
+          "ʾʾgwst",
+          "ʾgwstn"
+        ],
+        [
+          "āmurzīdan",
+          "ʾmwrz-yd",
+          "ʾmwrzydn"
+        ]
+      ],
+      "short-vowel-mater (R8-R10 only)": [
+        [
+          "abesar",
+          "ʾbysr",
+          "ʾbsr"
+        ],
+        [
+          "abesīh-",
+          "ʾbysyh-",
+          "ʾbsyh"
+        ],
+        [
+          "abespār-",
+          "ʾbyspʾr-",
+          "ʾbspʾr"
+        ],
+        [
+          "āwarišn",
+          "ʾwryšn",
+          "ʾwršn"
+        ],
+        [
+          "awestād",
+          "ʾwystʾd",
+          "ʾwstʾd"
+        ],
+        [
+          "awestām",
+          "ʾwystʾm",
+          "ʾwstʾm"
+        ],
+        [
+          "awestwār",
+          "ʾwystwʾr",
+          "ʾwstwʾr"
+        ],
+        [
+          "awiš",
+          "ʾwyš",
+          "ʾwš"
+        ]
+      ],
+      "mater-count difference (same consonants)": [
+        [
+          "ābus",
+          "ʾbwws",
+          "ʾbws"
+        ],
+        [
+          "ādūg",
+          "ʾʾdwg",
+          "ʾdwg"
+        ],
+        [
+          "āfrāh",
+          "ʾʾprʾh",
+          "ʾprʾh"
+        ],
+        [
+          "agārīh-",
+          "ʾgʾryyh-",
+          "ʾgʾryh"
+        ],
+        [
+          "āgenēn",
+          "ʾʾgynyn",
+          "ʾgnyn"
+        ],
+        [
+          "āhan",
+          "ʾʾhwn",
+          "ʾhn"
+        ],
+        [
+          "āhīd",
+          "ʾʾhyd",
+          "ʾhyd"
+        ],
+        [
+          "āhōg",
+          "ʾʾhwg",
+          "ʾhwg"
+        ]
+      ],
+      "gold-generated-not-top1 (ranking)": [
+        [
+          "ēd",
+          "ʾyd",
+          "yd"
+        ],
+        [
+          "ēdar",
+          "ʾydr",
+          "ydr"
+        ],
+        [
+          "ēg",
+          "ʾyg",
+          "yg"
+        ],
+        [
+          "ēr",
+          "ʾyr",
+          "yr"
+        ],
+        [
+          "ēwēn",
+          "ʾywyn",
+          "ywyn"
+        ],
+        [
+          "ēwēnag",
+          "ʾywyng",
+          "ywyng"
+        ],
+        [
+          "gōwāg",
+          "gwʾg",
+          "gwwʾg"
+        ],
+        [
+          "kēwūd",
+          "kywd",
+          "kywwd"
+        ]
+      ]
+    }
+  }
+}

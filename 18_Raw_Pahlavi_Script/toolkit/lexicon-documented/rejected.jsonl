@@ -1,0 +1,49 @@
+{"trc": "Aleksandar", "m": "ʾlxsyndr", "entry_id": "36dba65355d5ddb88756e5a86077334bd1401ccf", "reasons": ["consonant-outside-correspondence-table", "alignment-cost-5.2"]}
+{"trc": "abespurdan", "m": "ʾbyspwrd", "entry_id": "903259c7ec73e816bab783434b15569f4dc3b2b9", "reasons": ["dropped-transliteration-char", "alignment-cost-6.6"]}
+{"trc": "abē-gumān", "m": "ʾbyʾwš", "entry_id": "cc60b2d7154421ff3f22e8215a68531e9a31c22d", "reasons": ["dropped-transliteration-char", "consonant-outside-correspondence-table", "alignment-cost-11.2"]}
+{"trc": "anagr", "m": "ʾnyrʾn", "entry_id": "43174a869a52e04db86e36c5a129148c3676ca3c", "reasons": ["dropped-m-sign", "consonant-outside-correspondence-table", "alignment-cost-8.2"]}
+{"trc": "awištāftan", "m": "ʾwyštʾb-", "entry_id": "55ca7a7988541a89e9e8aea205ae96d63c16cf3c", "reasons": ["dropped-transliteration-char", "consonant-outside-correspondence-table", "alignment-cost-10.4"]}
+{"trc": "axw", "m": "ʾwx", "entry_id": "a6ecab0444626b079b62f408354feb5bac4bba76", "reasons": ["dropped-transliteration-char", "alignment-cost-4.2"]}
+{"trc": "bištan", "m": "byšt", "entry_id": "c9ac8871e2ec631930a39281bd5137d1977c7904", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "bāmbišn", "m": "bʾnbyšn", "entry_id": "982e6d39e3b5e4303b9bf5bbf8276ea8d7fedea1", "reasons": ["consonant-outside-correspondence-table", "alignment-cost-4.2"]}
+{"trc": "duš-", "m": "dwšcyhr", "entry_id": "c4fd55d8fe620ded491de6fc61534ddca6b9ece5", "reasons": ["dropped-m-sign", "alignment-cost-10.2"]}
+{"trc": "dušmen", "m": "dwšmnyʾdyh", "entry_id": "79174bf59048c793159729e1dc4bb78ab5d64980", "reasons": ["dropped-m-sign", "alignment-cost-9.2"]}
+{"trc": "duǰ-", "m": "dwjdyn-", "entry_id": "eb48bda75eef7ecf7af79fda860c90abb8d7c183", "reasons": ["dropped-m-sign", "alignment-cost-7.2"]}
+{"trc": "graw", "m": "grwgʾn", "entry_id": "2828102f338d8641f5a5a6cdcb2f420a1111314d", "reasons": ["dropped-m-sign", "alignment-cost-7.0"]}
+{"trc": "griftan", "m": "grypt", "entry_id": "234505b1515df0e32477b5da69487d7a66c3eb51", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "kištan", "m": "kyšt", "entry_id": "6b57ed6f84f000d72a291d4bb467e8a9c2654704", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "kāmistan", "m": "kʾm-yst", "entry_id": "a0cabd1a322fb0e668222c34d4b6a879570a227b", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "mašk", "m": "mškbrzyn", "entry_id": "519c2657542bbe6c924c4592095fd85a028dc3de", "reasons": ["dropped-m-sign", "alignment-cost-13.0"]}
+{"trc": "namak", "m": "nmyhk", "entry_id": "2dc9df8b0073a21b7691fccb6ca2a9f610515e52", "reasons": ["dropped-m-sign", "alignment-cost-4.0"]}
+{"trc": "nasā", "m": "nysʾh", "entry_id": "28f9f4a870ef446fa781619f8c6d8442c5dea54e", "reasons": ["dropped-m-sign", "alignment-cost-4.0"]}
+{"trc": "nibištan", "m": "nbyšt", "entry_id": "272f1148502777aa294c186b0bf790ea2589ccf4", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "nihādan", "m": "nyhʾd", "entry_id": "ad77145b2746cb8a91a6fa1b32f2304dc537151c", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "nēm", "m": "-rwc", "entry_id": "281ed2abf1788b4422507839d4026cde90f1fe88", "reasons": ["consonant-outside-correspondence-table", "alignment-cost-10.5"]}
+{"trc": "nīš-", "m": "nyyš-ydn", "entry_id": "eea0608f1f19ea1472c1b1dffd634167f11a2331", "reasons": ["dropped-m-sign", "alignment-cost-8.0"]}
+{"trc": "owōn", "m": "ʾʾwn", "entry_id": "5e9e40683fb44bc874ddcf3aed02ebe07b1b0629", "reasons": ["alignment-cost-3.5"]}
+{"trc": "paywand-", "m": "pywyn-", "entry_id": "6f7840621dc6b4d726dca1ef81e1fb8ad7c9e9c3", "reasons": ["dropped-transliteration-char", "alignment-cost-4.0"]}
+{"trc": "pillagān", "m": "pylg", "entry_id": "6b3ff84cb809af2fe4299b0c227d31a6001d4749", "reasons": ["dropped-transliteration-char", "alignment-cost-9.2"]}
+{"trc": "sōzāg", "m": "swcʾgyn", "entry_id": "8128e99e51f2a49c9e9b339c8e9bddade38f515a", "reasons": ["dropped-m-sign", "alignment-cost-4.0"]}
+{"trc": "tis", "m": "-yc", "entry_id": "ef63f5a3cc4214065b57ff9fc75a978259687b34", "reasons": ["dropped-transliteration-char", "consonant-outside-correspondence-table", "alignment-cost-7.2"]}
+{"trc": "uzdehīg", "m": "ʾwzdh", "entry_id": "df3316149b54c315b3e3239841f3aca1faf1d008", "reasons": ["dropped-transliteration-char", "alignment-cost-7.2"]}
+{"trc": "uzīdan", "m": "ʾwzyd", "entry_id": "74fe51b3437319785d49fd23593f2b44e272687c", "reasons": ["dropped-transliteration-char", "alignment-cost-7.2"]}
+{"trc": "wigrādan", "m": "wygrʾd", "entry_id": "b0babc79388711c6a4c1a58461fc4cf3af0b39bd", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "wimuštan", "m": "wymrz-", "entry_id": "386f2f5d2de54a5c1d39dc027937c186f2479422", "reasons": ["dropped-transliteration-char", "consonant-outside-correspondence-table", "alignment-cost-11.2"]}
+{"trc": "wimēhgen", "m": "wymyh-", "entry_id": "f32319afe51287b4b59742b5c9c18a3f11be5974", "reasons": ["dropped-transliteration-char", "alignment-cost-9.2"]}
+{"trc": "windādan", "m": "wyndʾd", "entry_id": "bfd29696a2d53475b7d0774c319cd7d7a7b328bc", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "wināhīdan", "m": "wynʾh-", "entry_id": "1dc522b45963bff9c012cf13ca440d8bcba14655", "reasons": ["dropped-transliteration-char", "consonant-outside-correspondence-table", "alignment-cost-11.7"]}
+{"trc": "wirāstan", "m": "wyrʾst", "entry_id": "f1a13cff79b2462d7ece800efc0ad13e0de70793", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "wizistan", "m": "wcyst", "entry_id": "0cfe0b4243b7b4b184a2b1a1f14c5b674b4ec30f", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "wizārdan", "m": "wycʾrd", "entry_id": "4ba1d58f0e1ee247adc04e1c80ad92d067778c28", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "wišāy-", "m": "wyšʾh-", "entry_id": "8cc11e085ecddeeed1df5887bdf1f291c11029c9", "reasons": ["consonant-outside-correspondence-table", "alignment-cost-4.2"]}
+{"trc": "āfrīdan", "m": "ʾpwryd", "entry_id": "0c1aa3c133efd861b144e824eccf0d2c425e6a54", "reasons": ["dropped-transliteration-char", "alignment-cost-7.0"]}
+{"trc": "āfrīn-", "m": "ʾpwr-", "entry_id": "0c1aa3c133efd861b144e824eccf0d2c425e6a54", "reasons": ["dropped-transliteration-char", "alignment-cost-7.0"]}
+{"trc": "āgustan", "m": "ʾʾgwst", "entry_id": "8111efa49a9692ad5dd0a0480a604e9a7ca88487", "reasons": ["dropped-transliteration-char", "alignment-cost-7.2"]}
+{"trc": "āluh", "m": "ʾʾlwf", "entry_id": "ef9b2a4b7c4c1ffab6c143554cf1901a30eb0756", "reasons": ["consonant-outside-correspondence-table", "alignment-cost-5.2"]}
+{"trc": "āwištan", "m": "ʾwyšt", "entry_id": "1ee1b1357b6e0e3f56a8daade3474710b6b2ba55", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "āwurdan", "m": "ʾʾwrd", "entry_id": "084a4b9ac0ee28c1509303981f4c77d7a3099486", "reasons": ["dropped-transliteration-char", "alignment-cost-7.0"]}
+{"trc": "āxistan", "m": "ʾxyst", "entry_id": "399cdbd811508ce15fb7c7df87e76cf743367d40", "reasons": ["dropped-transliteration-char", "alignment-cost-6.2"]}
+{"trc": "āštīh", "m": "ʾʾšt", "entry_id": "9f401b1adddc972369d4062cbdc6c247282d229c", "reasons": ["dropped-transliteration-char", "alignment-cost-7.0"]}
+{"trc": "ōbastan", "m": "ʾwbyst", "entry_id": "9e489c59f698c0a9079364c0fdb8e3a74996441e", "reasons": ["dropped-transliteration-char", "alignment-cost-8.0"]}
+{"trc": "ōbārdan", "m": "ʾwbʾrd", "entry_id": "5249c6273987e1715e2d2e95c6dda7008966fb0d", "reasons": ["dropped-transliteration-char", "alignment-cost-7.0"]}
+{"trc": "ōftādan", "m": "ʾwptʾd", "entry_id": "95f4c87e00231e0e827b087a3cdb35cf3b29225c", "reasons": ["dropped-transliteration-char", "alignment-cost-7.0"]}

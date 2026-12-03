@@ -148,6 +148,44 @@ class TestEvalSet(unittest.TestCase):
         self.assertEqual(
             len([f for f in flagged if f.startswith("kosh-train-")]), 12)
 
+    def test_in_ranker_tables_flag(self):
+        """Audit fix (2026-12-03): the leak flag is present on every
+        item and recomputes from the ranker's tables. 823 of 833 are
+        flagged (all 809 kosh-train + all 7 page35 + 7 denkard); the
+        10 unflagged items are all Dēnkard words with no M spelling
+        and no lexicon key. The flag is about the ranker's tables,
+        not about the seq2seq test split: the two flags differ in
+        size (823 vs 13), and all 13 seq2seq-overlap items are
+        flagged for both (their M spellings are in the table by
+        construction)."""
+        sys.path.insert(0, str(HERE))
+        import build_b_eval_set as builder
+        attested, lex_keys = builder.load_ranker_tables()
+        flagged = [it for it in self.items if it["in_ranker_tables"]]
+        unflagged = [it for it in self.items
+                     if not it["in_ranker_tables"]]
+        self.assertEqual(len(flagged), 823)
+        self.assertEqual(len(unflagged), 10)
+        self.assertEqual(
+            {it["group"] for it in unflagged}, {"denkard"})
+        for it in self.items:
+            self.assertEqual(
+                it["in_ranker_tables"],
+                builder.in_ranker_tables(
+                    it.get("m_spelling"),
+                    it["input_transliteration"], attested, lex_keys),
+                it["id"])
+        both = [it["id"] for it in self.items
+                if it["in_ranker_tables"]
+                and it["overlaps_seq2seq_test"]]
+        # The 13 seq2seq-overlap items are all in the ranker tables
+        # too (their M spellings are in the table by construction);
+        # the flags still differ: 823 vs 13.
+        self.assertEqual(
+            both,
+            [it["id"] for it in self.items
+             if it["overlaps_seq2seq_test"]])
+
     def test_provenance_present(self):
         for it in self.items:
             self.assertTrue(it["provenance"]["source"])

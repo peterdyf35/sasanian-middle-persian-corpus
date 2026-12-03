@@ -126,6 +126,9 @@ class TestDocCounts(unittest.TestCase):
             "toolkit/test_ranking_experimental.py",
             "toolkit/test_b_eval_heldout.py",
             "toolkit/test_evaluate_b_ab.py",
+            "toolkit/lexicon-documented/test_lexicon.py",
+            "toolkit/test_b_candidates_exp.py",
+            "toolkit/test_evaluate_b_phase4.py",
             "pahlavi-toolkit/test_cli.py",
         }
         listed = {f for f, _ in read_counts_table()}

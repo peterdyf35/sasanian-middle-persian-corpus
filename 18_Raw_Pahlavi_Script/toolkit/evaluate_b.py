@@ -11,8 +11,10 @@ For every item in toolkit/b-eval-set.jsonl:
 
 Metrics per group (and overall), each on the items whose forward step
 did not fail (a "?" in the Mehraban output means the forward converter
-could not write a letter — č/ǰ/γ have no codepoint — and the reverse
-cannot recover it; those items are counted separately, not scored):
+could not write a letter — č/ǰ/õ have no codepoint in the converter;
+γ DOES have one (mapping.json: old kaph, U+0643) but occurs in
+neither eval set — and the reverse cannot recover it; those items
+are counted separately, not scored):
   * exact rank-1 rate, exact top-3 rate, exact MRR, exact in-list rate
   * skeleton rank-1 / top-3 / MRR / in-list: the rank of the first
     candidate whose consonantal skeleton contains the correct
@@ -35,8 +37,14 @@ Caveat, stated in the output: B's rank-1 "attested spelling" list is
 built from the same KOSH M spellings this set draws on, so the
 KOSH-train skeleton scores partly measure that construction working,
 not generalisation. The exact-reading scores are the informative
-ones: the correct transliteration is (except for the 2 lexicon
-entries) nowhere in B's tables.
+ones: the correct transliteration is (except where the reading
+itself is a lexicon key — 3 converter-lexicon keys: dād, u, ud;
+21 huzwaresh-lexicon entries) nowhere in B's tables. The
+`in_ranker_tables` flag on the eval set marks the leak directly
+(gold M spelling in the attested table, or reading a lexicon key):
+823 of 833 items are flagged; the flagged/unflagged split is
+reported separately, and the generalisation headline comes from the
+held-out set (toolkit/b-eval-heldout.jsonl).
 
 Run: ~/workspace/venvs/v3test/bin/python toolkit/evaluate_b.py
 Writes: toolkit/b-eval-results.json (per-item ranks + group metrics).
@@ -125,6 +133,24 @@ def forward_all(items: list[dict]) -> dict[str, str]:
     return out
 
 
+def letters_without_codepoint(chars: list[str]) -> list[str]:
+    """Distinct input letters the converter renders as '?' (no
+    codepoint), via one batched converter call. The failing letters
+    are DERIVED from the data, never hardcoded: earlier text claimed
+    č/ǰ/γ, but γ has a codepoint (old kaph, U+0643) and never fails —
+    the failing letters in the current sets are č/ǰ (main) and
+    č/ǰ/õ (held-out)."""
+    if not chars:
+        return []
+    proc = subprocess.run(
+        [sys.executable, str(CONVERTER), "-", "--mode", "auto"],
+        input=" ".join(chars).encode("utf-8"), capture_output=True)
+    if proc.returncode != 0:
+        return []
+    tokens = proc.stdout.decode("utf-8").split()
+    return [c for c, t in zip(chars, tokens) if "?" in t]
+
+
 def group_metrics(rows: list[dict]) -> dict:
     """rows: per-item dicts with exact_rank / skeleton_rank (or None)
     and n_candidates / truncated. Ranks are 1-based or None."""
@@ -186,9 +212,12 @@ def evaluate(items: list[dict], reverser=None) -> dict:
             "n_candidates": len(cands),
             "truncated": truncated,
             "overlaps_seq2seq_test": it["overlaps_seq2seq_test"],
+            "in_ranker_tables": it.get("in_ranker_tables", False),
         })
     scored = [r for r in rows if not r["overlaps_seq2seq_test"]]
     flagged = [r for r in rows if r["overlaps_seq2seq_test"]]
+    scored_flagged = [r for r in scored if r["in_ranker_tables"]]
+    scored_unflagged = [r for r in scored if not r["in_ranker_tables"]]
     groups: dict[str, dict] = {}
     for g in sorted({r["group"] for r in scored}):
         groups[g] = group_metrics([r for r in scored if r["group"] == g])
@@ -199,6 +228,22 @@ def evaluate(items: list[dict], reverser=None) -> dict:
         "forward_failed": forward_failed,
         "groups": groups,
         "overall": group_metrics(scored),
+        "in_ranker_tables": {
+            # The leak split (audit fix, 2026-12-03): flagged items'
+            # gold M spelling is already in the ranker's tables (or
+            # the reading is a lexicon key), so their scores measure
+            # the construction working, not generalisation. Headline
+            # generalisation comes from the held-out set, or from
+            # the small unflagged subset below.
+            "n_flagged": len(scored_flagged),
+            "n_unflagged": len(scored_unflagged),
+            "flagged_metrics": group_metrics(scored_flagged),
+            "unflagged_metrics": group_metrics(scored_unflagged),
+            "unflagged_items": [
+                {k: r[k] for k in
+                 ("id", "input", "correct", "exact_rank",
+                  "skeleton_rank")} for r in scored_unflagged],
+        },
         "overlaps_seq2seq_test": {
             "n": len(flagged),
             "metrics": group_metrics(flagged),
@@ -235,12 +280,24 @@ def main() -> int:
     print(f"  overlaps_seq2seq_test (excluded from headline): n={ov['n']}, "
           f"exact_rank={[i['exact_rank'] for i in ov['items']]}, "
           f"skeleton_rank={[i['skeleton_rank'] for i in ov['items']]}")
+    rt = result["in_ranker_tables"]
+    print(f"  in_ranker_tables (leak split): flagged n={rt['n_flagged']}, "
+          f"skeleton rank-1 "
+          f"{rt['flagged_metrics'].get('skeleton_rank1', 0):.1%}; "
+          f"unflagged n={rt['n_unflagged']}, skeleton rank-1 "
+          f"{rt['unflagged_metrics'].get('skeleton_rank1', 0):.1%} "
+          f"(exact rank-1 "
+          f"{rt['unflagged_metrics'].get('exact_rank1', 0):.1%})")
     if result["forward_failed"]:
         by_group: dict[str, int] = defaultdict(int)
         for f in result["forward_failed"]:
             by_group[f["group"]] += 1
+        chars = sorted({c for f in result["forward_failed"]
+                        for c in f["input"] if not c.isascii()})
+        missing = letters_without_codepoint(chars)
         print(f"  forward-failed by group: {dict(by_group)} "
-              f"(letters with no codepoint: č/ǰ/γ in the input)")
+              f"(letters with no codepoint in these inputs: "
+              f"{'/'.join(missing) if missing else '?'})")
     print("  Caveat: B's rank-1 attested-spelling list is built from the "
           "same KOSH M spellings, so KOSH skeleton scores partly measure "
           "that construction, not generalisation.")

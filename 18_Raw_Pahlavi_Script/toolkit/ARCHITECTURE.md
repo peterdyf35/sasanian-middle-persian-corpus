@@ -210,7 +210,10 @@ textbook print).
   `overlaps_seq2seq_test` and excluded from the headline numbers
   (denkard-17 "dād", plus 12 KOSH pairs sharing a dictionary entry —
   same lemma, different form — with a test word). 32 KOSH items fail
-  forward (č/ǰ/γ have no codepoint) and are excluded from scoring.
+  forward (č/ǰ have no codepoint in the converter) and are excluded
+  from scoring. (γ DOES have a codepoint — old kaph, U+0643 — and
+  occurs in neither eval set; earlier text said č/ǰ/γ, which was
+  wrong about γ.)
   On the 788 scored items, the CORRECT transliteration: rank-1 **1.5%**,
   top-3 **2.5%**, MRR **0.022**, in-list **4.1%**. The consonantal
   skeleton instead: rank-1 **47.7%**, top-3 **77.3%**, MRR **0.631**,
@@ -261,27 +264,70 @@ textbook print).
   | Candidate truncation rate | 86.29% | 86.29% | 0 |
   | Mean candidates | 7.62 | 7.62 | 0 |
 
-  | metric (held-out, n=186 scored) | baseline | experimental-v2 | delta |
+  | metric (held-out, n=186 scored, REBUILT 2026-12-03 — see the
+  rebuild note below) | baseline | experimental-v2 | delta |
   |---|---|---|---|
-  | Exact rank-1 | 2.15% | 2.15% | 0 |
-  | Exact top-3 | 2.69% | 2.69% | 0 |
-  | Exact in-list | 2.69% | 2.69% | 0 |
-  | Skeleton rank-1 | 36.02% | 37.10% | +1.08pp |
-  | Skeleton top-3 | 61.83% | 61.83% | 0 |
-  | Exact MRR | 0.023 | 0.023 | 0 |
-  | Skeleton MRR | 0.492 | 0.498 | +0.006 |
-  | Candidate truncation rate | 90.32% | 90.32% | 0 |
-  | Mean candidates | 7.66 | 7.66 | 0 |
+  | Exact rank-1 | 1.61% | 1.61% | 0 |
+  | Exact top-3 | 2.15% | 2.15% | 0 |
+  | Exact in-list | 2.15% | 2.15% | 0 |
+  | Skeleton rank-1 | 34.95% | 35.48% | +0.53pp |
+  | Skeleton top-3 | 60.75% | 60.75% | 0 |
+  | Exact MRR | 0.018 | 0.018 | 0 |
+  | Skeleton MRR | 0.481 | 0.484 | +0.003 |
+  | Candidate truncation rate | 91.40% | 91.40% | 0 |
+  | Mean candidates | 7.70 | 7.70 | 0 |
 
   Forward-failed / flagged-excluded are identical for both
   strategies (main 32 / 13; held-out 10 / 6) — the forward step and
   the exclusions are strategy-independent.
+- **Held-out rebuild (audit fix, 2026-12-03; builder
+  `toolkit/build_b_eval_heldout.py`, set
+  `toolkit/b-eval-heldout.jsonl`):** the overlap comparison now
+  normalises hyphens before removing main-set words, so the three
+  hyphen-slipped words dropped out — `zan` (main set has `zan-`),
+  `kārframān` (main set has `kār-framān`), `b` (main set has `b-`)
+  — and the greedy rule took one more document (MP0404, 36
+  documents now) to reach 200 again, adding `aškānīzag`,
+  `dēnabzūd`, `hammōzag`. Still 202 items, still 10
+  forward-failed and 6 flagged-excluded, still n=186 scored.
+  Before/after (reverse-direction A/B, baseline): exact rank-1
+  2.15% → 1.61%, skeleton rank-1 36.02% → 34.95%, skeleton MRR
+  0.492 → 0.481; experimental-v2 skeleton rank-1 37.10% →
+  35.48% (delta +1.08pp → +0.53pp). The rebuild moved the
+  held-out numbers down a little: the three removed words scored
+  better than the three added ones. The verdict is unchanged
+  (small main-set gain, essentially neutral on held-out), but the
+  generalisation headline is now **34.9%**, not 36.0%.
+  Corpus counts moved with it: 174 unique OpenAMPD words (was
+  167) are in the main set under the normalised comparison, 709
+  (was 716) outside it, 380 of those (was 384) also in TITUS
+  (case-insensitive).
+- **Held-out forward-failed (10) and flagged (6), with causes
+  (rebuilt set; the forward step is the converter in `--mode
+  auto`, so these are converter gaps, not ranking gaps):**
+
+  | word | cause |
+  |---|---|
+  | čak, čakīhā, kulāčag, čahārbōxt, xūkčak, naxčīragān | č has no codepoint in the converter (`?`) |
+  | ǰaw, mayānǰīgān, ranǰīd | ǰ has no codepoint in the converter (`?`) |
+  | rõz | õ has no codepoint in the converter (`?`) |
+
+  γ is NOT among them: γ has a codepoint (old kaph, U+0643) and
+  does not occur in the held-out words (it occurs in OpenAMPD
+  documents MP0035/MP0410/MP0602/MP6003, none of them selected).
+  Flagged `overlaps_seq2seq_test` (6, excluded from the headline):
+  `hamāg` (test trc `hamāg`, m `hʾmʾg`), `kē`, `ādur`, `bay`,
+  `nēm`, `nar` — each occurs in the trc or m column of the
+  90-word seq2seq test split. Of the six, `kē` is also a
+  huzwaresh-lexicon key. Separately flagged `in_ranker_tables`
+  (4, all lexicon keys, none an attested M spelling): `any`,
+  `kē`, `māh`, `mard`.
 - **In-list ceiling (ranking only; candidate generation untouched):**
   the exact in-list rate is the highest exact rank-1 any ranking of
   the current candidate lists can reach. Main set: **4.06%** for both
   strategies — so the maximum rank-1 gain ranking alone can still
   deliver is 2.54pp over baseline (1.90pp over experimental-v2).
-  Held-out: **2.69%** for both — max remaining gain 0.54pp. The
+  Held-out: **2.15%** for both — max remaining gain 0.54pp. The
   exact scores are ceiling-bound, not ranking-bound: no reordering
   can lift exact rank-1 past ~4% / ~3% without generating better
   candidates first.
@@ -335,10 +381,122 @@ textbook print).
   rank-1/rank-2 merge rejected, kind changes only ever toward more
   documented kinds, 0 downgrades; (9) no change to any default,
   whatever the A/B outcome.
-- **Caveat:** B's rank-1 attested-spelling list is built from the same
-  KOSH M spellings the eval set draws on, so the KOSH skeleton scores
-  partly measure that construction working, not generalisation. The
-  exact-reading scores are the informative ones.
+- **Caveat (quantified, audit fix 2026-12-03):** B's rank-1
+  attested-spelling list is built from the same KOSH M spellings
+  the eval set draws on, so the KOSH skeleton scores partly
+  measure that construction working, not generalisation. Measured
+  on the main set (baseline strategy, 765 scored kosh-train
+  items): in 65 cases (8.5%) the rank-1 candidate IS the item's
+  own gold M spelling and the item's skeleton rank is 1 — i.e.
+  about 8.5 percentage points of the kosh skeleton rank-1 rate
+  (47.1%) come directly from the item's own gold spelling sitting
+  at rank 1. (Definition matters: 71/765 = 9.3% by plain string
+  equality of rank-1 candidate and gold M spelling; 60/765 by
+  provenance kind `attested-spelling` alone; the 65 counts the
+  string-equal cases whose skeleton rank is 1, excluding 6
+  truncated-gold cases where the gold at rank 1 does not even
+  cover the target skeleton.) The `in_ranker_tables` flag on the
+  eval set marks this directly: 823 of 833 items are flagged
+  (all 809 kosh-train + all 7 page35 + 7 denkard); the flagged
+  subset scores skeleton rank-1 47.2% while the 10 unflagged
+  items score 90.0% (n=10 — too small for a headline; those are
+  short, frequent Dēnkard words). The generalisation estimate is
+  the held-out skeleton rank-1: **34.9%** baseline (35.5%
+  experimental-v2) on the rebuilt set — down from 36.0% before
+  the rebuild. The exact-reading scores are the informative ones
+  on the main set.
+- **Candidate-generation A/B, Phase 4 (2026-12-03; harness
+  `toolkit/evaluate_b_phase4.py`, results
+  `toolkit/b-phase4-results.json`, tests
+  `toolkit/test_evaluate_b_phase4.py` 12/12):** a DIFFERENT
+  experiment from the ranking A/B above — here the systems differ
+  in CANDIDATE GENERATION (forward direction: transliteration →
+  spelling candidates, gold = the attested M spelling), not in
+  ranking. Baseline = the shipped converter's spelling (one
+  candidate); experimental = the Phase-3 generator (default
+  R1–R7 + lexicon; `+short-maters` R8–R10 and `+haplography` R11
+  reported separately). Seven metrics, defined in the harness
+  docstring: Exact Candidate Recall (gold anywhere in the emitted
+  list, cap 16), Exact In-list (gold in the first 8 — the Module B
+  display cap), Exact Rank-1, Exact Top-3, Skeleton Recall
+  (candidate skeleton EQUALS gold skeleton), MRR (exact), False
+  Candidate Rate (share of emitted candidates that are neither
+  the gold nor a documented form: attested table, documented
+  lexicon, converter/huzwaresh lexicon spellings). Two comparison
+  methods, reported separately and never silently redefined:
+  letter-compare (Phase-3: strip spaces/hyphens) and sign-exact
+  (Phase-1: sign sequences; letters sharing a sign collapse).
+
+  KOSH v3 main set (944 pairs, letter-compare):
+
+  | metric | baseline | default | +short-maters |
+  |---|---|---|---|
+  | Exact candidate recall | 2.6% (25) | 57.0% (538) | 66.2% (625) |
+  | Exact in-list (top 8) | 2.6% | 57.0% | 66.2% |
+  | Exact rank-1 | 2.6% (25) | 55.0% (519) | 55.0% (519) |
+  | Exact top-3 | 2.6% | 56.1% (530) | 62.0% (585) |
+  | Skeleton recall | 13.2% (125) | 77.8% (734) | 77.8% (734) |
+  | Skeleton MRR (extra) | 0.132 | 0.766 | 0.766 |
+  | MRR (exact) | 0.027 | 0.556 | 0.586 |
+  | False candidate rate | 90.7% | 75.3% | 75.1% |
+  | Mean candidates | 1.00 | 2.92 | 3.27 |
+
+  Sign-exact, same set: baseline 11.9% (112) on every exact
+  metric; default recall 58.1% (548), rank-1 55.5% (524);
+  +short-maters recall 67.5% (637), rank-1 55.5%. The Phase-1
+  baseline claim of 149/944 (15.8%) was a DIFFERENT system (a
+  spelling-level simulation heuristic: consonant identity +
+  initial maters only), its recipe is not in the repo and could
+  not be reproduced exactly (closest reproductions 139/944 and
+  141/944); the shipped converter's own sign-exact baseline is
+  112/944. All three numbers are kept side by side here so the
+  gap stays visible. `+haplography` changes almost nothing
+  (recall 538 → 538, one top-3 flip); `+short-maters` adds
+  recall (+87 words) but never moves rank-1 (519 → 519) — the
+  flagged candidates are low-confidence by design and never lead.
+  In-list@8 equals recall in every cell: no gold sits past
+  position 8, so the top-8 cutoff never binds (verified by a
+  test, not assumed; Phase 3 found the stronger bound of
+  position 5 for the default config on all-944: recall@5 ==
+  recall@16 == 538).
+
+  Leak split on the main set (lexicon_leak: 37 of 944 — 20
+  converter/huzwaresh lexicon keys + the 17 documented-lexicon
+  test-split words): unflagged (907) default recall 56.7%,
+  rank-1 54.7%; flagged (37) default recall 64.9%, rank-1
+  62.2%, and +short-maters recall 89.2% on the flagged subset
+  (vs 65.3% unflagged) — the flag's gain concentrates exactly on
+  the flagged words, which is why the flag exists. Test-90 with
+  the 17 removed (n=73): default recall 68.5%, rank-1 65.8%
+  (vs 61.1% / 57.8% with them in) — the 17 are the hard §د
+  words the rules cannot generate. The documented lexicon is NOT
+  wired into the generator (verified by test: a doc-17 word gets
+  no attested candidate); wiring it in without excluding or
+  flagging the 17 would inflate the test-90 score. The
+  `in_ranker_tables` split is degenerate here (944/944 — the
+  reverse ranker's table is built from the same KOSH M
+  spellings) and is reported as a count only; the rules
+  themselves were tuned on KOSH v3 gold, so ALL main-set numbers
+  measure rule-fit, not generalisation.
+
+  Held-out OpenAMPD (202 words, rebuilt set): OpenAMPD has no M
+  spelling, so exact metrics are NOT measurable — only skeleton
+  metrics, skeleton MRR and FCR. Skeleton recall: baseline
+  12.9% (26) vs default 72.8% (147), skeleton MRR 0.129 vs
+  0.728; the flags change nothing there (147 with every
+  configuration). FCR stays ~95% for both systems (baseline
+  94.1%, default 95.1%): on unseen words almost every candidate
+  is unattested by definition — the generator usually produces
+  SOME candidate with the right consonants, but most of its list
+  is invented. Exact metrics exist only as a diagnostic on the
+  12 held-out words that happen to have a KOSH v3 M spelling
+  (hamāg, any, kē, band, ādur, dādan, dāšn, bay, srāy, nēm,
+  mard, nar — leaked by construction, n=12, never a headline):
+  default recall/rank-1 66.7% (8/12) vs baseline 0.0% letter
+  (25.0% sign-exact, 3/12). In the forward direction all 202
+  words are scored; the "186 scored" figure belongs to the
+  reverse-direction eval (202 − 10 forward-failed − 6
+  flagged-excluded).
 - **Tests:** round-trip on the Dēnkard VI opening sentence (forward auto
   → reverse): the consonantal skeleton of each original word must appear
   among the candidates. Exact-spelling round-trip on page-35 line 1
