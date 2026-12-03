@@ -1,0 +1,122 @@
+[
+ {
+  "epoch": 1,
+  "train_loss": 2.2986910292749316,
+  "minutes": 2.4
+ },
+ {
+  "epoch": 2,
+  "train_loss": 1.7115008715776518,
+  "minutes": 5.1,
+  "val_cer": 0.6302,
+  "val_word_acc": 0.0084
+ },
+ {
+  "epoch": 3,
+  "train_loss": 1.1266392084046792,
+  "minutes": 7.6
+ },
+ {
+  "epoch": 4,
+  "train_loss": 0.8127416605495614,
+  "minutes": 10.1,
+  "val_cer": 0.3834,
+  "val_word_acc": 0.0825
+ },
+ {
+  "epoch": 5,
+  "train_loss": 0.6008391046271944,
+  "minutes": 1.6
+ },
+ {
+  "epoch": 6,
+  "train_loss": 0.45883337054908097,
+  "minutes": 3.7,
+  "val_cer": 0.1973,
+  "val_word_acc": 0.3468
+ },
+ {
+  "epoch": 7,
+  "train_loss": 0.3778621147406425,
+  "minutes": 6.0
+ },
+ {
+  "epoch": 8,
+  "train_loss": 0.32247738600947706,
+  "minutes": 7.9,
+  "val_cer": 0.169,
+  "val_word_acc": 0.4209
+ },
+ {
+  "epoch": 9,
+  "train_loss": 0.2760766623738669,
+  "minutes": 10.2
+ },
+ {
+  "epoch": 10,
+  "train_loss": 0.2517101352533545,
+  "minutes": 11.8,
+  "val_cer": 0.209,
+  "val_word_acc": 0.2407
+ },
+ {
+  "epoch": 11,
+  "train_loss": 0.22544411857952884,
+  "minutes": 13.4
+ },
+ {
+  "epoch": 12,
+  "train_loss": 0.20466116809052642,
+  "minutes": 14.8,
+  "val_cer": 0.1713,
+  "val_word_acc": 0.3586
+ },
+ {
+  "epoch": 13,
+  "train_loss": 0.17897222494970996,
+  "minutes": 16.4
+ },
+ {
+  "epoch": 14,
+  "train_loss": 0.1757381589143478,
+  "minutes": 17.9,
+  "val_cer": 0.2788,
+  "val_word_acc": 0.1111
+ },
+ {
+  "epoch": 15,
+  "train_loss": 0.12006205557268732,
+  "minutes": 19.6
+ },
+ {
+  "epoch": 16,
+  "train_loss": 0.10620083985709532,
+  "minutes": 21.3,
+  "val_cer": 0.0479,
+  "val_word_acc": 0.7963
+ },
+ {
+  "epoch": 17,
+  "train_loss": 0.09950700257637529,
+  "minutes": 22.9
+ },
+ {
+  "epoch": 18,
+  "train_loss": 0.09630312927044771,
+  "minutes": 24.4,
+  "val_cer": 0.1494,
+  "val_word_acc": 0.4108
+ },
+ {
+  "epoch": 19,
+  "train_loss": 0.09405746910822356,
+  "minutes": 26.0
+ },
+ {
+  "epoch": 20,
+  "train_loss": 0.08757297287545986,
+  "minutes": 27.4,
+  "val_cer": 0.059,
+  "val_word_acc": 0.7391
+ }
+]

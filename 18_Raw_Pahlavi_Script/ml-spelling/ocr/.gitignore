@@ -1,0 +1,19 @@
+# Large generated image sets — reproducible from the scripts + TITUS/KOSH
+# data, so they are NOT committed. Regenerate with:
+#   python build_words.py        -> words-train/ words-val/
+#   python render_words_v2.py    -> words-train-v2/
+#   python build_lines.py        -> lines-train/ lines-val/
+#   pdftoppm -r 300 -png -f 7 -l 16 <part2.pdf> madan-pages/p
+#                                -> madan-pages/
+#   python segment_page.py       -> seg-p007/
+words-train/
+words-train-v2/
+words-val/
+lines-train/
+lines-val/
+madan-pages/
+seg-p007/
+# Duplicate checkpoint copies (same md5 as the kept ones)
+crnn_word_v1_ep16.pt
+crnn_word_v2.pt
+# Training logs are kept, but the huge pip temp dir is not here.

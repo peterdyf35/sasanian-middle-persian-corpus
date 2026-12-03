@@ -1,0 +1,21 @@
+charset: 18 chars:  '-ابتثرسضعكلمپچک󰀀
+train: 10565  val: 594
+params: 1258883
+resumed from crnn_word_v1.pt: epoch 4, val CER 0.3834
+ep 5: loss 0.601 (1.6 min)
+ep 6: loss 0.459 val CER 0.1973 word-acc 0.3468 (3.7 min)
+ep 7: loss 0.378 (6.0 min)
+ep 8: loss 0.322 val CER 0.1690 word-acc 0.4209 (7.9 min)
+ep 9: loss 0.276 (10.2 min)
+ep 10: loss 0.252 val CER 0.2090 word-acc 0.2407 (11.8 min)
+ep 11: loss 0.225 (13.4 min)
+ep 12: loss 0.205 val CER 0.1713 word-acc 0.3586 (14.8 min)
+ep 13: loss 0.179 (16.4 min)
+ep 14: loss 0.176 val CER 0.2788 word-acc 0.1111 (17.9 min)
+ep 15: loss 0.120 (19.6 min)
+ep 16: loss 0.106 val CER 0.0479 word-acc 0.7963 (21.3 min)
+ep 17: loss 0.100 (22.9 min)
+ep 18: loss 0.096 val CER 0.1494 word-acc 0.4108 (24.4 min)
+ep 19: loss 0.094 (26.0 min)
+ep 20: loss 0.088 val CER 0.0590 word-acc 0.7391 (27.4 min)
+BEST val CER 0.0479 at epoch 16 -> crnn_word_v1.pt

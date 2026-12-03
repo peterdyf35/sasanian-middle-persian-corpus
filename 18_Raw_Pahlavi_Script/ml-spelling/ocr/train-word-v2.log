@@ -1,0 +1,9 @@
+charset: 15 chars: ابتثرسضعكلمپچک󰀀
+train: 41468  val: 572
+params: 1258112
+ep 1: loss 1.613 (12.4 min)
+ep 2: loss 0.669 val CER 0.2018 word-acc 0.3497 (24.9 min)
+ep 3: loss 0.388 (37.8 min)
+ep 4: loss 0.268 val CER 0.2127 word-acc 0.2535 (50.8 min)
+ep 5: loss 0.210 (64.0 min)
+ep 6: loss 0.172 val CER 0.1262 word-acc 0.5122 (76.9 min)

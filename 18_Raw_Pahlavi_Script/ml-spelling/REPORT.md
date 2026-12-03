@@ -450,3 +450,96 @@ improvement.
 - `hybrid_v2_results.json` (hybrid on the v2 checkpoint: 37/90).
 - `predict.py` (v2 live test) is left untouched and uncommitted,
   as before.
+
+## v4 — Item 4: OCR on the Madan print (2026-12-03) — NO-GO, no v4 model trained
+
+Item 4 was the remaining lever named at the end of v3: extract real
+manuscript spellings from the Madan 1911 Dēnkard print with OCR, align
+them with the TITUS transliteration, and retrain the seq2seq model
+(v4) on the enlarged dataset. The user ordered this work on
+2026-12-03 ("برو روی آیتم OCR کار کن برای رسیدن به ۷۰ درصد").
+
+**Outcome: no new pairs were extracted, so no v4 seq2seq model was
+trained. The score stays at the v3 hybrid 52/90 = 57.8%; the 70%
+target (63/90) was NOT reached.** Full audit: `ocr/AUDIT.md`.
+
+### What was built
+
+- **OCR model:** hand-rolled CRNN (CNN 1→24→48→96→96 + 2-layer
+  BiLSTM + CTC, 1,258,883 params), torch 2.15.0+cpu. Kraken was
+  rejected (7.2 pulls a CUDA torch + GBs of NVIDIA wheels; 5.3.0
+  requires torch~=2.4.0 + lightning~=2.4.0, a downgrade).
+- **Synthetic data:** 10,367 unique Mehraban strings (TITUS + KOSH M,
+  labels from the user's converter v3, subprocess only), rendered
+  with PIL + libraqm + Mehraban; v2 adds 4 variants/word
+  (41,468 images, font sizes 56/64/72, dilation, jitter).
+- **Segmentation:** 300-DPI pages of Madan part2 (Book VI from PDF
+  p.7); line finding by row-projection valleys; page 7 = 19 lines,
+  181 words; word gaps cleanly bimodal (within-word 1–10 px,
+  between-word 29–50 px).
+- **Alignment tools:** `extract_align.py` (Needleman-Wunsch, self-test
+  99.2% at realistic corruption), `find_offset.py` (exact-match
+  voting), `find_offset_anchors.py` (1-glyph-word anchors),
+  `spot_words.py` (pixel template matching).
+
+### Results (the honest numbers)
+
+| model | synthetic val word-acc | print p.7 word-acc |
+|---|---|---|
+| CRNN v1 ep8 | 42.1% | 5/151 = 3.3% |
+| CRNN v1 ep16 (best) | **79.6%** (CER 0.0479) | 3/173 = 1.7% |
+| CRNN v2 ep2 | 35.0% | 4/173 = 2.3% |
+| CRNN v2 ep4 | 25.4% | 0/173 = 0.0% |
+| CRNN v2 ep6 (best, final) | **51.2%** (CER 0.1262) | 2/173 = 1.2% |
+
+- The synthetic model works (79.6% v1 / 51.2% v2 on unseen words),
+  but **print accuracy never moved (0.0–3.3% across five
+  checkpoints)**. A measured scale fix (ink-height fraction 0.43 →
+  0.66 normalisation), dilation, and horizontal-stretch augmentation
+  did not help: the print outputs stay over-long and hallucinated
+  (each print glyph over-segmented into 2–3 characters).
+- **Blocker: glyph shape (typeface), not scale.** The print face is
+  bolder/wider per glyph than Mehraban, and its most frequent single
+  glyph — the isolated tooth ('ī') — is a **U-bowl** in the print vs
+  a **hook** in Mehraban (verified visually). No matching font is
+  publicly downloadable (Ham-dibrih: mentioned in the PahGen paper,
+  no link).
+- **Alignment unresolved:** the page-7 ↔ TITUS-opening pairing is an
+  assumption, not a fact (print line 0 has no 9-letter word; TITUS
+  opening's 5th word is šnāyišn). 1-glyph-word anchor searches over
+  pages 7–12 found no offset (best: 16–17 of 53 candidates matched,
+  ~143 expected in-window). Also corrected: 'ī' is only 5.5% of dk6
+  words, not 17% (kaph 6.1%, waw 2.3%, peh 1.7%, sadhe 1.0% make up
+  the rest of the 1-glyph words).
+- **Label bug found and fixed along the way:** 193 training labels
+  had a trailing '-' (KOSH stems); the first v2 run appended '-' to
+  ~95% of print words. Dropped; OCR charset is now 15 pure sign
+  codepoints.
+
+### What would actually unblock it
+
+1. Labelled real-print words from a human who reads Book Pahlavi
+   (a few hundred words, many letters, with page/line/word
+   provenance) → fine-tune the v2 CRNN. (The user reads the print;
+   this is his time, not an agent task.)
+2. A matching font (Ham-dibrih) if it ever becomes downloadable.
+3. A line-level CRNN + language model over the TITUS stream —
+   a bigger build, still needing a seed alignment to bootstrap.
+
+### Deliverables (v4 / OCR item)
+
+- `ocr/` — all scripts (`train_crnn.py`, `render_words_v2.py`,
+  `segment_page.py`, `extract_page.py`, `extract_align.py`,
+  `find_offset.py`, `find_offset_anchors.py`, `spot_words.py`,
+  `extract_ubowls.py`, `build_lines.py`, `build_words.py`,
+  `predict_crnn.py`), `AUDIT.md` (full audit, §5–§6 = final
+  no-go decision), word/line sets, Madan pages p-007..016,
+  `crnn_word_v1.pt` (+ ep8/ep16 copies), `crnn_word_v2_final.pt`
+  (epoch 6, best v2), `print-ubowls/` (17 U-bowls + 20 dividers,
+  pages 8–12, page 7 kept as eval), extraction JSONs.
+- `build_dataset_v4.py` — v4 pair builder (OCR Mehraban → canonical
+  Latin via inverted converter mapping, with test/dev leakage guard,
+  dedup and round-trip validation; 8/8 round-trip OK on known
+  spellings). **Not run on real data: no OCR pairs exist.**
+- No v4 checkpoint, no v4 results JSON, no v4 test score — because
+  the OCR data the v4 model was supposed to train on does not exist.
