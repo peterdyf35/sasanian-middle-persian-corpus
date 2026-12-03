@@ -11,6 +11,18 @@ and offers ranked transliteration readings for each word, as JSONL:
 certain recovery (several letters share one sign, and vowel matres dropped
 by the forward heuristic cannot be recovered).
 
+Confidence split (2026-12-03): every candidate in `provenance` carries
+TWO separate levels — `source_validity` ("attested" when the reading is
+documented: converter/huzwaresh lexicon, source exception, attested
+historical spelling; else "inferred") and `interpretation_confidence`
+(a number in (0, 1), NEVER 1.0: base by provenance kind — 0.8 lexicon /
+source-exception, 0.7 attested spelling, 0.5 corpus skeleton, 0.3 bare
+inverted mapping — minus 0.02 per rank position, floored at 0.10).
+A lexicon entry's high validity is about the source being documented,
+never a claim that this reading is certainly right in this context.
+The values are an ordinal heuristic, not a calibrated probability.
+`certain: false` is kept for backward compatibility.
+
 Ambiguity table: derived at runtime by INVERTING converter/mapping.json
 (never a second hardcoded table — the mapping stays the single source of
 truth). Huzwaresh readings come from ml-spelling/huzwaresh-lexicon.json.
@@ -91,6 +103,47 @@ MATER = {
 NOTE = ("Reverse readings are ambiguous by construction: several letters "
         "share one sign (converter/mapping.json), and vowel matres dropped "
         "by the forward heuristic cannot be recovered.")
+
+# Confidence split (ARCHITECTURE.md Module B, 2026-12-03): source
+# validity and interpretation confidence are SEPARATE levels on every
+# candidate. A lexicon entry's high validity is about the SOURCE being
+# documented (attested), never a claim that this reading is certainly
+# right in this context — interpretation_confidence is NEVER 1.0 for a
+# reverse reading. Values are an ordinal heuristic, not a calibrated
+# probability: base by provenance kind, -0.02 per rank position
+# (0-based), floored at 0.10.
+ATTESTED_KINDS = {"converter-lexicon", "huzwaresh-lexicon",
+                  "attested-spelling"}
+CONFIDENCE_BASE = {
+    "converter-lexicon": 0.8,
+    "huzwaresh-lexicon": 0.8,
+    "attested-spelling": 0.7,
+    "corpus-skeleton": 0.5,
+    "inverted-mapping": 0.3,
+}
+CONFIDENCE_RANK_DISCOUNT = 0.02
+CONFIDENCE_FLOOR = 0.10
+
+
+def confidence_for(kind: str, rank_index: int):
+    """(source_validity, interpretation_confidence) for a candidate of
+    this provenance kind at this rank (0-based).
+
+    source_validity: "attested" when the reading is documented
+    (converter/huzwaresh lexicon, source exception, attested historical
+    spelling), else "inferred" (TITUS skeleton or bare inverted
+    mapping). interpretation_confidence: base by kind, discounted by
+    rank position, never 1.0."""
+    if kind in ATTESTED_KINDS or kind.startswith("source-exception"):
+        validity = "attested"
+    else:
+        validity = "inferred"
+    base = CONFIDENCE_BASE.get(kind, 0.3)
+    if kind.startswith("source-exception"):
+        base = 0.8
+    conf = max(CONFIDENCE_FLOOR,
+               round(base - CONFIDENCE_RANK_DISCOUNT * rank_index, 2))
+    return validity, conf
 
 
 def _sign_id(label: str) -> str:
@@ -359,7 +412,14 @@ class Reverser:
     def _realizable_spellings(self, seqs):
         """Attested spellings (rank 1) whose letters match a sign
         sequence exactly, one sign per letter. Spellings are few (~1k),
-        so a direct check is cheap."""
+        so a direct check is cheap. Order is alphabetical (sorted
+        self.spellings): two within-rank-1 orderings were tried on
+        2026-12-03 (TITUS skeleton frequency; fewest maters then
+        frequency) and both measured neutral on toolkit/evaluate_b.py
+        (skeleton rank-1 47.8% -> 47.9%), so neither was kept — the
+        binding weakness is structural (rank 1 outranks rank 2
+        unconditionally, and the small-word path uses mapping order),
+        see ARCHITECTURE.md Module B."""
         out = []
         for seq in seqs:
             n = len(seq)
@@ -493,7 +553,7 @@ class Reverser:
 
         rank2_info = {c: (s, f) for c, s, f, _n in rank2_list}
         provenance = []
-        for c in ordered:
+        for rank_index, c in enumerate(ordered):
             kinds = attested.get(c, [])
             if not kinds and rank_of.get(c) == 1:
                 kinds = [("attested-spelling",
@@ -509,11 +569,14 @@ class Reverser:
             if not kinds:
                 kinds = [("inverted-mapping",
                           "converter/mapping.json (inverted at runtime)")]
+            validity, conf = confidence_for(kinds[0][0], rank_index)
             provenance.append({
                 "candidate": c,
                 "kind": kinds[0][0],
                 "sources": [ref for _k, ref in kinds if ref],
                 "mater": any(ch in VOWELS for ch in c),
+                "source_validity": validity,
+                "interpretation_confidence": conf,
             })
         provenance.append({"kind": "note", "text": NOTE})
         return ordered, truncated, provenance

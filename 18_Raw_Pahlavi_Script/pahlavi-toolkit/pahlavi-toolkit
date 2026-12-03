@@ -1,0 +1,3 @@
+#!/bin/sh
+# Launcher: ./pahlavi-toolkit convert input.txt --format svg
+exec python3 "$(dirname "$0")/__main__.py" "$@"

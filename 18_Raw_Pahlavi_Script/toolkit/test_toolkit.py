@@ -43,6 +43,25 @@ sys.path.insert(0, str(HERE))
 import module_b_reverse as mod_b
 import module_d_normalize as mod_d
 
+# --- CI skip probe (no venv on a GitHub runner) ---------------------------
+# The ML tests need torch in the mp-lm venv; without it predict_v3.py
+# cannot run and test_model_output_present would fail the run instead of
+# skipping. Only skip logic — no test logic changed. One quick subprocess
+# probe, once, at import time.
+def _ml_available():
+    """True when predict_v3.py can actually run: E2 checkpoint present and
+    the ML interpreter (mod_d.MP_LM_PY, else this interpreter) imports
+    torch."""
+    if not mod_d.ML_CHECKPOINT.is_file():
+        return False
+    interp = mod_d.MP_LM_PY if mod_d.MP_LM_PY.is_file() else Path(sys.executable)
+    proc = subprocess.run([str(interp), "-c", "import torch"],
+                          capture_output=True)
+    return proc.returncode == 0
+
+
+_HAVE_ML = _ml_available()
+
 DENKARD = ("(pad nām ī yazd) šnāyišn ī dādār ohrmazd, frāz āfrīgānīh "
            "ī dēn ī mazdēsnān-iz ud pōryōtkēšān dād.")
 PAGE35_LINE1 = "hklc ʾyc kʾl Y nywk Lʾ klt"  # translit, exact spelling
@@ -240,6 +259,7 @@ class TestModuleD(unittest.TestCase):
         self.assertEqual(by_input["ud"]["output_spelling"], "ʾwd")
         self.assertEqual(by_input["dād."]["output_spelling"], "dʾd")
 
+    @unittest.skipUnless(_HAVE_ML, "ML venv (torch) not available")
     def test_model_output_present(self):
         """D: dādār goes through the E2 model (beam dʾdʾr) and is
         flagged uncertain (no logprob from predict_v3.py)."""

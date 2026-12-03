@@ -15,9 +15,13 @@ renderer, the ML code or the tokenizer:
 
 Python runtimes (see README for why three exist):
   * system ``python3`` — this script and the v3 converter (stdlib only).
-  * ``~/workspace/venvs/v3test/bin/python`` — SVG rendering (uharfbuzz).
-  * ``~/workspace/venvs/mp-lm/bin/python`` — ML prediction (torch) and
+  * ``<venv-home>/v3test`` — SVG rendering (uharfbuzz).
+  * ``<venv-home>/mp-lm`` — ML prediction (torch) and
     SentencePiece tokenisation (sentencepiece lives only in that venv).
+    (``<venv-home>`` defaults to ``~/workspace/venvs``; inside a venv the
+    interpreter is ``bin/python`` on POSIX, ``Scripts/python.exe`` on
+    Windows — resolved by toolkit/_paths.py, the single source of truth
+    shared with toolkit/module_d_normalize.py.)
 
 Exit codes: 0 success; 1 ``--strict`` with an unknown letter / gap;
 2 a required component (converter, renderer, checkpoint, model) is missing.
@@ -60,23 +64,22 @@ TOKENIZER_MODEL = REPO / "19_Tokenizer_Prototype" / "mp-bpe-4000.model"
 # runs outside ~/workspace (another checkout, Windows, CI). Defaults keep the
 # current behaviour on this machine. (Review of commit 0245261, 2026-12-03:
 # hardcoded venv paths blocked running anywhere else.) Absolute overrides
-# always win over UNIFIED_VENV_HOME.
-def _python_in_venv(venv_home, name, platform=sys.platform):
-    """Interpreter path inside a venv: <venv>/Scripts/python.exe on
-    Windows (win32), <venv>/bin/python on POSIX. `platform` is injectable
-    so the Windows layout is testable without a Windows machine."""
-    venv_home = Path(venv_home)
-    if platform == "win32":
-        return venv_home / name / "Scripts" / "python.exe"
-    return venv_home / name / "bin" / "python"
+# always win over UNIFIED_VENV_HOME. The resolver lives in
+# toolkit/_paths.py — the single source of truth, shared with
+# toolkit/module_d_normalize.py. unified imports it (toolkit never imports
+# unified, so there is no cycle); `_python_in_venv` is kept as an alias so
+# existing importers (test_unified.py) keep working.
+sys.path.insert(0, str(BASE / "toolkit"))
+from _paths import (  # noqa: E402  (needs the sys.path insert above)
+    default_venv_home,
+    python_in_venv as _python_in_venv,
+    venv_python,
+)
 
 
-VENV_HOME = Path(os.environ.get("UNIFIED_VENV_HOME",
-                                 Path.home() / "workspace" / "venvs"))
-V3TEST_PY = Path(os.environ.get("UNIFIED_V3TEST_PY",
-                                _python_in_venv(VENV_HOME, "v3test")))
-MP_LM_PY = Path(os.environ.get("UNIFIED_MP_LM_PY",
-                               _python_in_venv(VENV_HOME, "mp-lm")))
+VENV_HOME = default_venv_home()
+V3TEST_PY = venv_python("v3test", VENV_HOME)
+MP_LM_PY = venv_python("mp-lm", VENV_HOME)
 
 GAP = "?"  # ASCII U+003F — what the v3 converter actually emits for gaps.
 VOWELS = set("aāeēiīoōuū")
@@ -310,7 +313,7 @@ def run_tokenize(text: str) -> int:
         err = proc.stderr.decode("utf-8", "replace").strip()
         if "sentencepiece" in err or "ModuleNotFoundError" in err:
             print("unified: sentencepiece is not installed for this Python; "
-                  "it lives in ~/workspace/venvs/mp-lm/bin/python",
+                  f"it lives in {MP_LM_PY}",
                   file=sys.stderr)
         else:
             print(f"unified: tokenisation failed: {err[:500]}", file=sys.stderr)

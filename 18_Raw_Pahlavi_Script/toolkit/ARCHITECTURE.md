@@ -187,12 +187,71 @@ textbook print).
   recovery. Candidates are capped at 8 per word, ranked: (1) lexicon /
   huzwāresh-attested, (2) heuristic frequency; `truncated: true` when
   more exist.
+- **Confidence split (2026-12-03):** `source_validity` and
+  `interpretation_confidence` are SEPARATE levels on every candidate
+  in `provenance` (the top-level record shape is unchanged).
+  `source_validity` is `"attested"` when the reading is documented
+  (converter/huzwaresh lexicon, source exception, attested historical
+  spelling) and `"inferred"` otherwise (TITUS skeleton, bare inverted
+  mapping). `interpretation_confidence` is a number in (0, 1), NEVER
+  1.0: base by provenance kind — 0.8 lexicon / source-exception, 0.7
+  attested spelling, 0.5 corpus skeleton, 0.3 bare inverted mapping —
+  minus 0.02 per rank position, floored at 0.10. A lexicon entry's high
+  validity is about the source being documented, never a claim that
+  this reading is certainly right in context. The values are an ordinal
+  heuristic, not a calibrated probability. (Module D keeps its own
+  `confidence: 1.0` for lexicon entries — the split is applied in B
+  only; D is a separate executor's work.)
+- **Quantitative evaluation (2026-12-03, `toolkit/evaluate_b.py`,
+  set `toolkit/b-eval-set.jsonl`, results
+  `toolkit/b-eval-results.json`):** 833 items — Dēnkard VI opening (17),
+  page-35 line 1 exact spelling (7), KOSH train pairs (809). The
+  90-word seq2seq test set is never used; 13 items are flagged
+  `overlaps_seq2seq_test` and excluded from the headline numbers
+  (denkard-17 "dād", plus 12 KOSH pairs sharing a dictionary entry —
+  same lemma, different form — with a test word). 32 KOSH items fail
+  forward (č/ǰ/γ have no codepoint) and are excluded from scoring.
+  On the 788 scored items, the CORRECT transliteration: rank-1 **1.5%**,
+  top-3 **2.5%**, MRR **0.022**, in-list **4.1%**. The consonantal
+  skeleton instead: rank-1 **47.7%**, top-3 **77.3%**, MRR **0.631**,
+  in-list **89.6%**. Per group — denkard (n=16): exact rank-1 6.2%,
+  skeleton rank-1 62.5%, skeleton in-list 100%; page35 (n=7, translit
+  mode preserves the exact spelling): exact rank-1 85.7%, top-3 100%,
+  MRR 0.905; kosh-train (n=765): exact rank-1 0.7%, in-list 2.5%,
+  skeleton rank-1 47.1%, top-3 77.2%. Mean candidates 7.62, truncated
+  86.3%.
+- **Honest weakness (measured, not a ranking bug):** the exact reading
+  is almost never recoverable, because the forward heuristic drops the
+  vowel matres — e.g. kār → kw signs can never yield "kār" again, and
+  only 19/765 KOSH-train readings are even in the emitted list. What
+  ranking can affect is the skeleton order, and there the binding
+  weaknesses are structural: (a) any rank-1 attested spelling of
+  ANOTHER word outranks all rank-2 skeletons (e.g. dēn signs → "ēn",
+  a mater reading of a different word, ahead of consonantal "dn" at
+  rank 6); (b) the small-word path emits pure mapping order with
+  attested readings appended, so a mater reading such as ī sits last
+  (rank 8 of 8) and page-35 "Y" sits at rank 3. Two within-rank-1
+  orderings were tried and both measured neutral (skeleton rank-1
+  47.8% → 47.9%) and were reverted: TITUS skeleton frequency, and
+  fewest maters then frequency. Next work (not done here): merge ranks
+  1+2 under one score, and apply the phased ranking to the small-word
+  path too (that changes the TOOTH-alone order asserted in
+  test_toolkit.py, so it needs the parent's go-ahead).
+- **Caveat:** B's rank-1 attested-spelling list is built from the same
+  KOSH M spellings the eval set draws on, so the KOSH skeleton scores
+  partly measure that construction working, not generalisation. The
+  exact-reading scores are the informative ones.
 - **Tests:** round-trip on the Dēnkard VI opening sentence (forward auto
   → reverse): the consonantal skeleton of each original word must appear
   among the candidates. Exact-spelling round-trip on page-35 line 1
   (translit-mode input `hklc ʾyc kʾl Y nywk Lʾ klt` → forward → reverse):
   the exact sign spellings must appear among the candidates. Unit test:
   TOOTH alone → all four candidates [d, g, y, δ], no single answer.
+  `toolkit/test_b_evaluation.py` (20 tests): metric unit tests, eval-set
+  integrity (833 items, no test-set word, 13 flagged), a live small
+  eval subset, and the confidence split (lexicon reading attested with
+  confidence < 1.0; no candidate ever reaches 1.0; CLI record shape
+  unchanged).
 
 ## Module C — Manuscript Image → OCR → Transcription (CONTRACT ONLY)
 
@@ -256,8 +315,11 @@ textbook print).
 
 ## Windows / install / environment variables
 
-- Interpreter resolution (in `unified_convert.py`): helper
-  `_python_in_venv(venv_home, name, platform=sys.platform)` —
+- Interpreter resolution (in `toolkit/_paths.py`, the single source of
+  truth — imported by `unified/unified_convert.py` and by
+  `toolkit/module_d_normalize.py`; toolkit never imports unified, so
+  there is no cycle): helper
+  `python_in_venv(venv_home, name, platform=sys.platform)` —
   `win32` → `<venv>/Scripts/python.exe`, POSIX → `<venv>/bin/python`.
   Absolute env overrides always win:
   `UNIFIED_V3TEST_PY`, `UNIFIED_MP_LM_PY` (interpreter paths);

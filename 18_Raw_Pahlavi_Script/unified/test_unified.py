@@ -36,6 +36,35 @@ VALIDATE = HERE / "validate_pahgen.py"
 ML_CHECKPOINT = BASE / "ml-spelling" / "seq2seq_v3_e2_copy_checkpoint.pt"
 TOKENIZER_MODEL = REPO / "19_Tokenizer_Prototype" / "mp-bpe-4000.model"
 
+# --- CI skip probes (no venv on a GitHub runner) -------------------------
+# A runner has no ~/workspace/venvs: no uharfbuzz (SVG), no torch (ML),
+# no sentencepiece (tokenizer). Tests that need them skip cleanly instead
+# of failing the run. Only skip logic lives here — no test logic changed.
+# The probes run one quick subprocess each, once, at import time.
+sys.path.insert(0, str(HERE))
+import unified_convert as _uc  # noqa: E402  (stdlib-only; V3TEST_PY/MP_LM_PY)
+
+
+def _interp_imports(interp, *modules):
+    """True when interpreter `interp` can import every named module."""
+    proc = subprocess.run([str(interp), "-c", "import " + ", ".join(modules)],
+                          capture_output=True)
+    return proc.returncode == 0
+
+
+def _ml_interpreter():
+    """Interpreter that would run predict_v3.py / sentencepiece: MP_LM_PY
+    when it exists, else this interpreter."""
+    return _uc.MP_LM_PY if _uc.MP_LM_PY.is_file() else Path(sys.executable)
+
+
+_HAVE_SVG = (_uc.V3TEST_PY.is_file()
+             and _interp_imports(_uc.V3TEST_PY, "uharfbuzz", "fontTools"))
+_HAVE_ML = (ML_CHECKPOINT.is_file()
+            and _interp_imports(_ml_interpreter(), "torch"))
+_HAVE_TOKENIZER = (TOKENIZER_MODEL.is_file()
+                   and _interp_imports(_ml_interpreter(), "sentencepiece"))
+
 DENKARD = ("(pad nām ī yazd) šnāyišn ī dādār ohrmazd, frāz āfrīgānīh "
            "ī dēn ī mazdēsnān-iz ud pōryōtkēšān dād.")
 # Pinned converter output (auto mode), as codepoints — captured from the
@@ -81,6 +110,8 @@ class TestUnified(unittest.TestCase):
                      input_text=DENKARD)
         self.assertEqual(uni.stdout, direct.stdout)
 
+    @unittest.skipUnless(_HAVE_SVG,
+                          "v3test venv (uharfbuzz) not available")
     def test_page35_svg_two_dots(self):
         """(b) Page-35 line 1 as SVG: 21 paths, exactly 2 dots, no <text>."""
         proc = run([sys.executable, UNIFIED, "-", "--mode", "translit",
@@ -151,6 +182,7 @@ class TestUnified(unittest.TestCase):
         self.assertIn("8 gap(s) total", out)
         self.assertIn("'č': 8", out)
 
+    @unittest.skipUnless(_HAVE_ML, "ML venv (torch) not available")
     def test_ml_smoke(self):
         """(g) --ml rewrites one transcription word and still converts."""
         if not ML_CHECKPOINT.is_file():
@@ -162,6 +194,8 @@ class TestUnified(unittest.TestCase):
         self.assertNotIn("?", out)
         self.assertNotRegex(out, r"[A-Za-z]")
 
+    @unittest.skipUnless(_HAVE_TOKENIZER,
+                          "sentencepiece (ML venv) not available")
     def test_tokenize(self):
         """(h) --tokenize prints integer token IDs."""
         if not TOKENIZER_MODEL.is_file():

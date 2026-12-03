@@ -20,6 +20,20 @@ contract is its executable summary.
 | CRNN v2, epoch 6 | **1.2%** (2/173) |
 | **Best across five checkpoints** | **3.3%** |
 
+**What 3.3% is — and is not.** 3.3% is **not** a definite measured
+OCR accuracy. It is the match rate of the OCR output against the TITUS
+dk6 text *assumed* to correspond to Madan page 7 — and that page-7 ↔
+TITUS alignment is still **unverified** (see §2: no offset was found
+by 1-glyph anchors, AUDIT.md §4.7). The number is therefore the result
+of an experiment run against an **unverified alignment**: if the
+pairing is wrong, the true OCR accuracy on that page could be higher
+or lower than 3.3%, and the number must not be quoted as "the OCR is
+3.3% accurate on real print". What *is* definite is the NO-GO verdict
+itself: no checkpoint came anywhere near the ~50% gate under any
+reading of the experiment, and the failure mode — systematic
+over-segmentation of every print glyph into 2–3 characters — is visible
+directly in the outputs, independent of the alignment.
+
 Acceptance gate before ANY pair extraction: **~50% word accuracy on a
 held-out real-print page**. 3.3% is roughly two orders of magnitude below
 that gate.
@@ -82,3 +96,32 @@ hybrid 52/90 = 57.8%; the 70% target (63/90) was NOT reached via OCR.**
 
 This module shares no code with the text-conversion engine (Modules
 A, B, D). It only consumes that engine's outputs as reference data.
+
+## 7. P2 program — the real-print route (planned, not this round)
+
+The NO-GO above closes the pure-Mehraban route. The route that could
+actually unblock real-print OCR is a **P2 program**, recorded here so
+the next attempt starts from the right design instead of re-running the
+failed one. It is **not** work for the current round, and no OCR code
+is written under it until its own acceptance gate is met (§3).
+
+1. **Collect a few hundred real-print samples.** Image crops of real
+   words from the Madan 1911 print, spanning many letters — not
+   Mehraban renders, whose letterforms are the known failure (§2).
+2. **Hand-transcribe each word with its exact position.** A human who
+   reads Book Pahlavi records, per word, the transcription *and* its
+   precise location: page, line, word index, bounding box. The
+   transcription must come from reading the print itself — never from
+   assuming which TITUS word sits at that position (that assumption is
+   exactly what made the 3.3% number unverifiable, §1).
+3. **Retrain on the real print letterforms.** Fine-tune the v2 CRNN
+   (or train a successor) on the labelled real-print set, so the model
+   learns the print's bolder/wider glyphs and U-bowl tooth instead of
+   Mehraban's shapes.
+4. **Evaluate on an independent page.** Word accuracy is measured on a
+   real-print page held out from training — never on pages the model
+   was trained on. The §3 gate (~50%) applies to that held-out page
+   only; a score on training pages proves nothing.
+
+Until step 4 clears the gate on a held-out page, no pair extraction
+happens and no v4 seq2seq model is trained on OCR output.

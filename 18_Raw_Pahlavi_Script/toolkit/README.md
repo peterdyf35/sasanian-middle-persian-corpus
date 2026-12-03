@@ -10,9 +10,11 @@ invert its `mapping.json` at runtime (B).
 
 ## Module A — Transliteration → Book Pahlavi (exists, preserved)
 
-`converter/translit_to_book_pahlavi.py` (tests 105/105) +
-`unified/unified_convert.py` (tests 11/11) +
-`svg-renderer/render_svg.py` (tests 6/6). Not in this directory.
+`converter/translit_to_book_pahlavi.py` +
+`unified/unified_convert.py` +
+`svg-renderer/render_svg.py`. Not in this directory. Test counts for
+these suites live in the single table in Tests below — never as numbers
+repeated here.
 
 ## Module B — Book Pahlavi → Transliteration (`module_b_reverse.py`)
 
@@ -101,7 +103,27 @@ to the heuristic, never silently repaired.
 
     ~/workspace/venvs/v3test/bin/python test_toolkit.py
 
-17 tests, all passing (2026-12-03, ~15 s): B — Dēnkard VI opening
+## Test counts
+
+Single source of truth for suite sizes. Counts were verified by
+running each suite (2026-12-03). `test_doc_counts.py` re-counts every
+row below — unittest suites by discovery only (no test body runs),
+plain-function suites by one subprocess run parsed for its "N/N ...
+pass" line — and fails if README disagrees, so these numbers cannot go
+stale silently again. The guard test itself is not listed here (it
+checks the table).
+
+| Suite | Test file | Tests |
+|---|---|---|
+| Converter v3 | `converter/test_converter.py` | 112 |
+| Unified converter | `unified/test_unified.py` | 15 |
+| Normalize input | `unified/test_normalize_input.py` | 10 |
+| Divider | `unified/test_divider.py` | 8 |
+| Source exceptions | `unified/test_source_exceptions.py` | 9 |
+| SVG renderer | `svg-renderer/test_render_svg.py` | 11 |
+| Toolkit (B/C/D) | `toolkit/test_toolkit.py` | 17 |
+
+The toolkit suite (B/C/D, ~15 s) covers: B — Dēnkard VI opening
 round-trip (consonantal skeleton among the candidates), page-35 line 1
 exact-spelling round-trip, TOOTH alone → [d, g, y, δ] with no single
 answer, CLI JSONL shape, `--source` graceful without the exceptions
@@ -112,6 +134,6 @@ provenance per word, heuristic fallback flagged uncertain (via
 NO-GO + the AUDIT.md §5 numbers and contains no OCR code.
 
 The 90-word seq2seq test set is never used here (no training, no
-selection on it). Existing converter/unified/svg suites were not run
-(they belong to the parallel executors) and no file outside `toolkit/`
-was modified.
+selection on it). The converter/unified/svg counts in the table above
+were verified by running those suites (2026-12-03, P1 doc-count pass);
+no file outside `toolkit/` was modified in this pass.

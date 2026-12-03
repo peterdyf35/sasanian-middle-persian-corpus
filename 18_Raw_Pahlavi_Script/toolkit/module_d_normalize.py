@@ -10,7 +10,8 @@ provenance, as JSONL:
 
 Pipeline per word, in order (ARCHITECTURE.md Module D):
   (1) lexicon — converter/lexicon.json + ml-spelling/huzwaresh-lexicon.json
-      (attested spellings; confidence 1.0, uncertain false);
+      (attested spellings; legacy confidence 1.0, uncertain false — see
+      the two-level split below);
   (2) ML model v3 — ml-spelling/predict_v3.py via subprocess (E2 copy
       checkpoint, beam search). predict_v3.py emits NO logprob, so the
       dev-tuned threshold (REPORT.md:383, -0.5 avg logprob/token for the
@@ -22,6 +23,38 @@ Pipeline per word, in order (ARCHITECTURE.md Module D):
       of the sign sequence (TOOTH -> d, WAW-NUN-AYIN-RESH -> w, ...),
       i.e. the transliteration string that, converted letter-for-letter,
       reproduces the heuristic signs. Always uncertain: true.
+
+Two-level trust split (P1) — source validity vs interpretation
+confidence, recorded per word in ``provenance`` (NOT as new top-level
+keys: test_toolkit.py pins the record's top-level key set exactly, and
+the legacy ``confidence``/``uncertain`` fields are kept unchanged for
+backward compatibility):
+  * ``provenance["source_validity"]`` — how well the spelling itself is
+    documented: "attested" (a lexicon entry with a source: KOSH/MPCD or
+    the huzwaresh lexicon), "inferred" (model or heuristic output — a
+    reconstruction, not a documented spelling), "passthrough" (an
+    Aramaeogram copied unchanged; no spelling was produced at all).
+  * ``provenance["interpretation_confidence"]`` — how sure we are that
+    this spelling is the right reading of THIS word in THIS sentence.
+    Never 1.0: a context-free per-word normalizer cannot certify a
+    reading (homographs exist; lexicon entries come from other editions
+    than the text at hand, e.g. textbook-p35 vs Madan 1911; an attested
+    spelling can still be the wrong reading here). Lexicon words get a
+    conservative 0.8 — attested, so high, but not certain. Model and
+    heuristic outputs get null: predict_v3.py emits no logprob and the
+    heuristic is a primary-letter reconstruction, so no number can be
+    honestly quantified; ``uncertain: true`` already flags them.
+  The legacy top-level ``confidence`` (1.0 for lexicon, null otherwise)
+  conflates the two levels — it is retained only so existing consumers
+  and tests keep working, and must not be used for new decisions; the
+  split above is authoritative. Field names/meanings mirror Module B
+  (``source_validity`` / ``interpretation_confidence``); Module B had no
+  such fields yet when this was written, so if B lands different values
+  the coordinator must unify them.
+  Multi-part (hyphen-joined) tokens merge weakest-link: "attested"
+  only if every part is attested, "passthrough" only if every part is
+  a passthrough, otherwise "inferred"; interpretation_confidence is
+  the minimum of the parts' numeric values, null if any part is null.
 
 Words already in spelling shape (no vowel letters) go to (3) directly;
 all-uppercase words (Aramaeograms) pass through unchanged. The model is
@@ -51,6 +84,11 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent  # 18_Raw_Pahlavi_Script/
+# Shared venv resolver (toolkit/_paths.py): the mp-lm interpreter used to
+# be hardcoded as <venv>/mp-lm/bin/python here, which is wrong on Windows.
+# _paths.py imports only the stdlib, so this cannot form a cycle.
+sys.path.insert(0, str(HERE))
+from _paths import default_venv_home, venv_python  # noqa: E402
 CONVERTER = BASE / "converter" / "translit_to_book_pahlavi.py"
 MAPPING_PATH = BASE / "converter" / "mapping.json"
 CONV_LEXICON_PATH = BASE / "converter" / "lexicon.json"
@@ -58,10 +96,8 @@ HUZ_LEXICON_PATH = BASE / "ml-spelling" / "huzwaresh-lexicon.json"
 ML_PREDICT = BASE / "ml-spelling" / "predict_v3.py"
 ML_CHECKPOINT = BASE / "ml-spelling" / "seq2seq_v3_e2_copy_checkpoint.pt"
 
-VENV_HOME = Path(os.environ.get("UNIFIED_VENV_HOME",
-                                 Path.home() / "workspace" / "venvs"))
-MP_LM_PY = Path(os.environ.get("UNIFIED_MP_LM_PY",
-                               VENV_HOME / "mp-lm" / "bin" / "python"))
+VENV_HOME = default_venv_home()
+MP_LM_PY = venv_python("mp-lm", VENV_HOME)
 
 VOWELS = set("aāeēiīoōuū")
 EDGE_PUNCT = "()[]<>,.;:!?\"'’‘«»“”…"
@@ -227,19 +263,35 @@ class Normalizer:
 
     # -- per-part pipeline ------------------------------------------------
     def normalize_part(self, part: str, model: dict, heuristic: dict):
-        """Return (spelling, source, confidence, uncertain, provenance)."""
+        """Return (spelling, source, confidence, uncertain, provenance).
+
+        provenance carries the P1 two-level split (see the module
+        docstring): source_validity (attested/inferred/passthrough) and
+        interpretation_confidence (0.8 for lexicon, null otherwise —
+        never 1.0). The legacy top-level confidence/uncertain values are
+        unchanged.
+        """
         lex = self.lexicons.get(part)
         if lex is not None:
             spelling, ref, _kinds = lex
             return (spelling, "lexicon", 1.0, False,
                     {"rule_or_entry": f"lexicon:{part}",
-                     "source_ref": ref})
+                     "source_ref": ref,
+                     "source_validity": "attested",
+                     # Attested spelling, but the reading in THIS sentence
+                     # is not certain (homographs; entries from other
+                     # editions than the text at hand) — conservative 0.8,
+                     # never 1.0.
+                     "interpretation_confidence": 0.8})
         if part.isupper():
             # Aramaeogram: already in spelling form; nothing to normalize.
             return (part, "heuristic", None, False,
                     {"rule_or_entry": "identity-passthrough (Aramaeogram)",
                      "source_ref": "input already in Book Pahlavi spelling "
-                                   "form; no normalization applied"})
+                                   "form; no normalization applied",
+                     "source_validity": "passthrough",
+                     # No interpretation was performed at all.
+                     "interpretation_confidence": None})
         if self.allow_model and any(c in VOWELS for c in part):
             pred = model.get(part)
             if self.valid_model_spelling(part, pred):
@@ -250,13 +302,21 @@ class Normalizer:
                          "source_ref": "ml-spelling/predict_v3.py "
                                        "(E2 checkpoint); no logprob emitted, "
                                        "so the dev threshold (-0.5) cannot be "
-                                       "applied — marked uncertain"})
+                                       "applied — marked uncertain",
+                         "source_validity": "inferred",
+                         # No logprob from predict_v3.py, so no honest
+                         # number exists; null + uncertain: true.
+                         "interpretation_confidence": None})
         h = heuristic.get(part, "?")
         return (h, "heuristic", None, True,
                 {"rule_or_entry": "converter auto-mode heuristic "
                                   f"(signs -> primary letters: {h})",
                  "source_ref": "converter/mapping.json + "
-                               "translit_to_book_pahlavi.py (auto mode)"})
+                               "translit_to_book_pahlavi.py (auto mode)",
+                 "source_validity": "inferred",
+                 # A primary-letter reconstruction, not a measured
+                 # probability; null + uncertain: true.
+                 "interpretation_confidence": None})
 
     def normalize_text(self, text: str):
         """Yield one JSONL record (dict) per whitespace token."""
@@ -293,10 +353,29 @@ class Normalizer:
                           else "lexicon")
                 conf = None  # multi-part: no single confidence applies
                 unc = any(r[3] for r in results)
+                # P1 two-level split, weakest-link merge: attested only if
+                # every part is attested; passthrough only if every part
+                # is a passthrough; otherwise inferred. Confidence is the
+                # minimum of the parts' numeric values, null if any part
+                # is null (model/heuristic/passthrough).
+                validity = [r[4]["source_validity"] for r in results]
+                if all(v == "attested" for v in validity):
+                    merged_validity = "attested"
+                elif all(v == "passthrough" for v in validity):
+                    merged_validity = "passthrough"
+                else:
+                    merged_validity = "inferred"
+                part_confs = [r[4]["interpretation_confidence"]
+                              for r in results]
+                merged_conf = (min(part_confs)
+                               if all(c is not None for c in part_confs)
+                               else None)
                 prov = {"rule_or_entry": " + ".join(r[4]["rule_or_entry"]
                                                     for r in results),
                         "source_ref": " + ".join(r[4]["source_ref"]
                                                 for r in results),
+                        "source_validity": merged_validity,
+                        "interpretation_confidence": merged_conf,
                         "parts": [r[4] for r in results]}
             yield {"input": tok, "output_spelling": spelling,
                    "source": source, "confidence": conf, "uncertain": unc,

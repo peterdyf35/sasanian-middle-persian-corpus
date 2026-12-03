@@ -1,0 +1,79 @@
+# Tests for the Middle Persian toolkit (18_Raw_Pahlavi_Script/).
+#
+# Runs on Ubuntu AND Windows (windows-latest) with Python 3.12.
+# The GitHub runners have no ~/workspace/venvs, so:
+#   * uharfbuzz + fontTools (the only small non-stdlib deps, needed by
+#     the SVG renderer and the converter's font checks) are pip-installed
+#     best-effort; if that install ever fails the SVG tests skip cleanly
+#     instead of failing the run (continue-on-error below).
+#   * torch / sentencepiece (ML model, tokenizer) are deliberately NOT
+#     installed — hundreds of MB. The three tests that need them
+#     (test_unified: --ml smoke, --tokenize; test_toolkit: model output)
+#     skip cleanly when the ML venv is absent, and the unified SVG test
+#     skips when the v3test interpreter cannot import uharfbuzz.
+#   * UNIFIED_V3TEST_PY is pointed at the workflow Python so the unified
+#     CLI's --format svg path is exercised for real once uharfbuzz is
+#     installed.
+#
+# Commands use `python` (setup-python puts it on PATH on both OSes),
+# forward-slash paths, and the default shell on each OS; only the
+# GITHUB_ENV step needs an explicit `shell: bash` (command substitution).
+
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    name: tests (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install shaping deps (best effort)
+        # If this ever fails, the SVG tests skip instead of failing.
+        continue-on-error: true
+        run: python -m pip install --upgrade pip uharfbuzz fontTools
+
+      - name: Point UNIFIED_V3TEST_PY at the workflow Python
+        shell: bash
+        run: echo "UNIFIED_V3TEST_PY=$(python -c 'import sys; print(sys.executable)')" >> "$GITHUB_ENV"
+
+      - name: Generate /tmp/line1-mehraban.txt fixture
+        # Fixture for svg-renderer test_line1_two_dots: the converter's
+        # own translit output for the page-35 line 1. Built from
+        # codepoints so the command is ASCII-only (safe in pwsh and bash);
+        # on Windows /tmp resolves to C:\tmp, which mkdir creates.
+        run: python -c "import subprocess, sys, pathlib; t=''.join(map(chr,[0x68,0x6b,0x6c,0x63,0x20,0x2be,0x79,0x63,0x20,0x6b,0x2be,0x6c,0x20,0x59,0x20,0x6e,0x79,0x77,0x6b,0x20,0x4c,0x2be,0x20,0x6b,0x6c,0x74])); p=subprocess.run([sys.executable,'18_Raw_Pahlavi_Script/converter/translit_to_book_pahlavi.py','-','--mode','translit'],input=t.encode(),capture_output=True); assert p.returncode==0, p.stderr.decode(); f=pathlib.Path('/tmp/line1-mehraban.txt'); f.parent.mkdir(parents=True,exist_ok=True); f.write_bytes(p.stdout + b'\n')"
+
+      - name: Converter tests
+        working-directory: 18_Raw_Pahlavi_Script/converter
+        run: python test_converter.py
+
+      - name: Unified tests
+        working-directory: 18_Raw_Pahlavi_Script/unified
+        run: python -m unittest test_unified test_normalize_input test_source_exceptions -v
+
+      - name: Divider tests
+        working-directory: 18_Raw_Pahlavi_Script/unified
+        run: python test_divider.py
+
+      - name: Toolkit tests
+        working-directory: 18_Raw_Pahlavi_Script/toolkit
+        run: python -m unittest test_toolkit test_paths -v
+
+      - name: SVG renderer tests
+        working-directory: 18_Raw_Pahlavi_Script/svg-renderer
+        run: python test_render_svg.py
