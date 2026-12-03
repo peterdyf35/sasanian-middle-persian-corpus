@@ -1,0 +1,26 @@
+{
+ "pages": [
+  {
+   "pdf_page": 7,
+   "printed_page": "60 (title page; volume pagination 474 follows on p.008)",
+   "lines": 20,
+   "words": 193,
+   "excluded_tape_damaged": 14
+  },
+  {
+   "pdf_page": 8,
+   "printed_page": "474",
+   "lines": 22,
+   "words": 226,
+   "excluded_tape_damaged": 0
+  },
+  {
+   "pdf_page": 9,
+   "printed_page": "475",
+   "lines": 21,
+   "words": 164,
+   "excluded_tape_damaged": 10
+  }
+ ],
+ "total_words": 583
+}
