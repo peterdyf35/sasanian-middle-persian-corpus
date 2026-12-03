@@ -122,6 +122,13 @@ checks the table).
 | Source exceptions | `unified/test_source_exceptions.py` | 9 |
 | SVG renderer | `svg-renderer/test_render_svg.py` | 11 |
 | Toolkit (B/C/D) | `toolkit/test_toolkit.py` | 17 |
+| Paths | `toolkit/test_paths.py` | 12 |
+| B evaluation | `toolkit/test_b_evaluation.py` | 20 |
+| D confidence | `toolkit/test_d_confidence.py` | 8 |
+| Ranking experimental | `toolkit/test_ranking_experimental.py` | 17 |
+| B held-out set | `toolkit/test_b_eval_heldout.py` | 7 |
+| B A/B harness | `toolkit/test_evaluate_b_ab.py` | 5 |
+| CLI (pahlavi-toolkit) | `pahlavi-toolkit/test_cli.py` | 20 |
 
 The toolkit suite (B/C/D, ~15 s) covers: B — Dēnkard VI opening
 round-trip (consonantal skeleton among the candidates), page-35 line 1

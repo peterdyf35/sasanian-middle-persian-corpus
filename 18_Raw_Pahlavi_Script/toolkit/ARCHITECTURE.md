@@ -233,10 +233,108 @@ textbook print).
   (rank 8 of 8) and page-35 "Y" sits at rank 3. Two within-rank-1
   orderings were tried and both measured neutral (skeleton rank-1
   47.8% → 47.9%) and were reverted: TITUS skeleton frequency, and
-  fewest maters then frequency. Next work (not done here): merge ranks
-  1+2 under one score, and apply the phased ranking to the small-word
-  path too (that changes the TOOTH-alone order asserted in
-  test_toolkit.py, so it needs the parent's go-ahead).
+  fewest maters then frequency. The phased ranking for the small-word
+  path was then implemented as the opt-in `experimental-v2` strategy
+  (not the default) and measured in the A/B below; the rank-1/rank-2
+  merge was considered and REJECTED (condition 8, see below).
+- **Ranking A/B experiment (2026-12-03, phase 2; harness
+  `toolkit/evaluate_b_ab.py`, results
+  `toolkit/b-eval-ab-results.json`, tests
+  `toolkit/test_evaluate_b_ab.py` 5/5):** both strategies
+  (`baseline` = the default above; `experimental-v2` = the staged
+  construction applied to small words too, + TITUS-frequency order
+  inside rank 1) were run with the UNCHANGED `evaluate_b.evaluate`
+  on both sets — the main set (833 items) and the independent
+  held-out OpenAMPD set (202 items, zero word overlap with the main
+  set). MRR in the table is the exact MRR; skeleton MRR is an extra
+  column. Deltas are experimental-v2 minus baseline.
+
+  | metric (main, n=788 scored) | baseline | experimental-v2 | delta |
+  |---|---|---|---|
+  | Exact rank-1 | 1.52% | 2.16% | +0.64pp |
+  | Exact top-3 | 2.54% | 3.17% | +0.63pp |
+  | Exact in-list | 4.06% | 4.06% | 0 |
+  | Skeleton rank-1 | 47.72% | 50.38% | +2.66pp |
+  | Skeleton top-3 | 77.28% | 77.92% | +0.64pp |
+  | Exact MRR | 0.022 | 0.028 | +0.006 |
+  | Skeleton MRR | 0.631 | 0.647 | +0.016 |
+  | Candidate truncation rate | 86.29% | 86.29% | 0 |
+  | Mean candidates | 7.62 | 7.62 | 0 |
+
+  | metric (held-out, n=186 scored) | baseline | experimental-v2 | delta |
+  |---|---|---|---|
+  | Exact rank-1 | 2.15% | 2.15% | 0 |
+  | Exact top-3 | 2.69% | 2.69% | 0 |
+  | Exact in-list | 2.69% | 2.69% | 0 |
+  | Skeleton rank-1 | 36.02% | 37.10% | +1.08pp |
+  | Skeleton top-3 | 61.83% | 61.83% | 0 |
+  | Exact MRR | 0.023 | 0.023 | 0 |
+  | Skeleton MRR | 0.492 | 0.498 | +0.006 |
+  | Candidate truncation rate | 90.32% | 90.32% | 0 |
+  | Mean candidates | 7.66 | 7.66 | 0 |
+
+  Forward-failed / flagged-excluded are identical for both
+  strategies (main 32 / 13; held-out 10 / 6) — the forward step and
+  the exclusions are strategy-independent.
+- **In-list ceiling (ranking only; candidate generation untouched):**
+  the exact in-list rate is the highest exact rank-1 any ranking of
+  the current candidate lists can reach. Main set: **4.06%** for both
+  strategies — so the maximum rank-1 gain ranking alone can still
+  deliver is 2.54pp over baseline (1.90pp over experimental-v2).
+  Held-out: **2.69%** for both — max remaining gain 0.54pp. The
+  exact scores are ceiling-bound, not ranking-bound: no reordering
+  can lift exact rank-1 past ~4% / ~3% without generating better
+  candidates first.
+- **Verdict:** experimental-v2 is a small, consistent improvement on
+  the main set (every metric ≥ baseline, none worse) and essentially
+  neutral on the held-out set (only skeleton rank-1 +1.08pp and
+  skeleton MRR +0.006 move; all exact metrics identical). The gain
+  is real but small in absolute terms, and it does not generalise
+  beyond the skeleton ordering on unseen words. **No default was
+  changed** (conditions 1 and 9): `baseline` remains the default
+  ranking strategy in `module_b_reverse.py` and in the unified CLI;
+  experimental-v2 is opt-in only (`--ranking-strategy
+  experimental-v2`, also wired into `pahlavi-toolkit reverse`).
+- **Provenance-kind note (condition 8):** the staged small-word path
+  now computes rank 1 where the baseline small-word path never did,
+  so the rank-1 candidate's kind moves from inferred to
+  attested-spelling for **22 words** on the main set (of 801
+  reversed; 3 on held-out, of 192) — **never the reverse** (0
+  downgrades on either set). Counting any position in the emitted
+  list, not just rank 1, the upgrade touches **34 words** on the
+  main set (3 on held-out). The other 25 rank-1 kind changes on the
+  main set are also moves toward more documented kinds
+  (inverted-mapping → corpus-skeleton 12, corpus-skeleton →
+  huzwaresh-lexicon 11, inverted-mapping → huzwaresh-lexicon 2).
+  The kind-derivation rule itself is unchanged; the staged path
+  simply applies it where the baseline path skipped it.
+- **Rank-1/rank-2 merge: REJECTED (condition 8).** Ordering attested
+  spellings and TITUS skeletons together by frequency was considered
+  and NOT implemented: it would let an inferred corpus skeleton
+  outrank a documented spelling on frequency alone. Tiers stay
+  strictly ordered rank 0 > rank 1 > rank 2 > rank 3 in both
+  strategies; frequency only orders WITHIN a tier.
+- **Next work (NOT done in this round):** the user's long-term
+  priority for Module B is (a) recovering the vowel matres the
+  forward heuristic drops — the structural cause of the ~4% exact
+  ceiling — and (b) growing the documented lexicon (attested
+  spellings with sources), which is what rank 1 is built from. Both
+  are data work, not ranking work, and neither was attempted here:
+  this round was ranking-only (condition 7).
+- **Experiment conditions (all 9 met):** (1) default behaviour
+  unchanged — baseline is still the default everywhere, and the A/B
+  harness changes nothing; (2) evaluation via the existing
+  `evaluate_b.evaluate`, unmodified; (3) the experimental strategy is
+  a separate, opt-in code path (`strategy="experimental-v2"`); (4)
+  all seven metrics reported per strategy per set, plus skeleton MRR
+  as an extra column; (5) `b-eval-set.jsonl` untouched, no data or
+  metric tampering (the harness only reads the sets); (6) the
+  independent OpenAMPD held-out set used in the A/B; (7) ranking
+  only — candidate generation is identical in both strategies; (8)
+  provenance and source validity preserved — tiers strictly ordered,
+  rank-1/rank-2 merge rejected, kind changes only ever toward more
+  documented kinds, 0 downgrades; (9) no change to any default,
+  whatever the A/B outcome.
 - **Caveat:** B's rank-1 attested-spelling list is built from the same
   KOSH M spellings the eval set draws on, so the KOSH skeleton scores
   partly measure that construction working, not generalisation. The

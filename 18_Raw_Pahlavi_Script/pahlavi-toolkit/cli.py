@@ -114,6 +114,8 @@ def cmd_reverse(args: argparse.Namespace) -> int:
         cmd.append("--from-signs")
     if args.source:
         cmd += ["--source", args.source]
+    if args.ranking_strategy != "baseline":
+        cmd += ["--ranking-strategy", args.ranking_strategy]
     if args.out:
         cmd += ["-o", args.out]
     return _run(cmd, "reverse").returncode
@@ -346,6 +348,12 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument("--source", metavar="SOURCE",
                    help="source id in unified/source_exceptions.json "
                         "(e.g. textbook-p35)")
+    r.add_argument("--ranking-strategy",
+                   choices=["baseline", "experimental-v2"],
+                   default="baseline",
+                   help="candidate ranking strategy (default baseline; "
+                        "experimental-v2 is the ranking experiment, "
+                        "see toolkit/module_b_reverse.py)")
     r.add_argument("-o", "--out", metavar="OUT",
                    help="output file (default: stdout)")
     r.set_defaults(func=cmd_reverse)

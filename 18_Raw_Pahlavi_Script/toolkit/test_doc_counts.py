@@ -120,6 +120,13 @@ class TestDocCounts(unittest.TestCase):
             "unified/test_source_exceptions.py",
             "svg-renderer/test_render_svg.py",
             "toolkit/test_toolkit.py",
+            "toolkit/test_paths.py",
+            "toolkit/test_b_evaluation.py",
+            "toolkit/test_d_confidence.py",
+            "toolkit/test_ranking_experimental.py",
+            "toolkit/test_b_eval_heldout.py",
+            "toolkit/test_evaluate_b_ab.py",
+            "pahlavi-toolkit/test_cli.py",
         }
         listed = {f for f, _ in read_counts_table()}
         self.assertEqual(listed, known,

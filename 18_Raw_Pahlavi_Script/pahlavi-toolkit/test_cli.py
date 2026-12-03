@@ -127,6 +127,33 @@ class TestReverse(unittest.TestCase):
             self.assertTrue(all(rec["certain"] is False
                                 for rec in records))
 
+    def test_reverse_ranking_strategy_flag(self):
+        """--ranking-strategy experimental-v2 passes through to
+        Module B (default stays baseline): both runs exit 0 with
+        valid JSONL and certain always false."""
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            inp = write(tmp, "p35.txt", PAGE35)
+            mehraban = run_cli("convert", str(inp))
+            self.assertEqual(mehraban.returncode, 0, mehraban.stderr)
+            mb_file = write(tmp, "mb.txt", mehraban.stdout)
+            for flag in ([], ["--ranking-strategy", "experimental-v2"]):
+                proc = run_cli("reverse", *flag, str(mb_file))
+                self.assertEqual(proc.returncode, 0, proc.stderr)
+                records = [json.loads(line) for line in
+                           proc.stdout.splitlines() if line.strip()]
+                self.assertTrue(records)
+                self.assertTrue(all(rec["certain"] is False
+                                    for rec in records))
+
+    def test_reverse_ranking_strategy_rejects_unknown(self):
+        """An unknown --ranking-strategy value is rejected (argparse
+        choices), not silently ignored."""
+        proc = run_cli("reverse", "--ranking-strategy", "bogus", "-",
+                       stdin="x")
+        self.assertNotEqual(proc.returncode, 0)
+        self.assertIn("invalid choice", proc.stderr)
+
 
 class TestNormalize(unittest.TestCase):
     def test_normalize_lexicon_words(self):

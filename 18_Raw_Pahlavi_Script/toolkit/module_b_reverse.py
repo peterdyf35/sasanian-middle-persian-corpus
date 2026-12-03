@@ -58,6 +58,24 @@ fits in the cap of 8, it is emitted in mapping order with attested
 readings appended (nothing is hidden, so ranking adds nothing).
 Otherwise the phased construction above applies.
 
+Ranking strategies (2026-12-03, experimental-v2):
+  Reverser(strategy="baseline") is the default and reproduces the
+  ranking above byte-for-byte. Reverser(strategy="experimental-v2")
+  changes ONLY the ranking, in two ways: (a) the staged construction
+  (rank 0 -> 1 -> 2 -> 3) also applies to small words whose whole
+  candidate space fits the cap, instead of the mapping-order
+  enumeration; (b) rank-1 attested spellings are ordered by TITUS
+  frequency of their skeleton (descending), then fewest maters,
+  then alphabetically, instead of pure alphabetical order; rank 2
+  keeps fewest maters, then TITUS frequency. Tier order is
+  preserved in both strategies: documented kinds (rank 0/1) always
+  precede inferred kinds (rank 2/3); frequency only orders WITHIN
+  a tier. A rank-1/rank-2 merge (ordering attested spellings and
+  TITUS skeletons together by frequency) was considered and
+  REJECTED: it would let an inferred skeleton outrank a documented
+  spelling on frequency alone, violating condition 8 of the
+  ranking-improvement experiment.
+
 Usage:
     python3 module_b_reverse.py in.txt
     echo "..." | python3 module_b_reverse.py -
@@ -341,7 +359,13 @@ def load_exceptions(source_id: str, override: str | None):
 
 class Reverser:
     def __init__(self, source_id: str | None = None,
-                 exceptions_file: str | None = None):
+                 exceptions_file: str | None = None,
+                 strategy: str = "baseline"):
+        if strategy not in ("baseline", "experimental-v2"):
+            raise ValueError(
+                f"unknown ranking strategy {strategy!r}: expected "
+                f"'baseline' or 'experimental-v2'")
+        self.strategy = strategy
         self.tables = ReverseTables()
         self.attested = Attested(self.tables)
         self.spellings = load_attested_spellings()
@@ -409,7 +433,7 @@ class Reverser:
             return ["o", "ō"]
         return list(MATER.get(sign, []))
 
-    def _realizable_spellings(self, seqs):
+    def _realizable_spellings(self, seqs, experimental: bool = False):
         """Attested spellings (rank 1) whose letters match a sign
         sequence exactly, one sign per letter. Spellings are few (~1k),
         so a direct check is cheap. Order is alphabetical (sorted
@@ -419,7 +443,12 @@ class Reverser:
         (skeleton rank-1 47.8% -> 47.9%), so neither was kept — the
         binding weakness is structural (rank 1 outranks rank 2
         unconditionally, and the small-word path uses mapping order),
-        see ARCHITECTURE.md Module B."""
+        see ARCHITECTURE.md Module B. With experimental=True
+        (strategy experimental-v2, change (b)), rank 1 is instead
+        ordered by TITUS frequency of the spelling's skeleton
+        (descending), then fewest mater vowels, then alphabetically —
+        still strictly within rank 1, so no inferred reading can
+        outrank a documented one (condition 8)."""
         out = []
         for seq in seqs:
             n = len(seq)
@@ -430,6 +459,10 @@ class Reverser:
                 if all(sp[i] in per_sign[i] for i in range(n)):
                     if sp not in out:
                         out.append(sp)
+        if experimental:
+            out.sort(key=lambda sp: (-self.titus.get(skeleton(sp), 0),
+                                     sum(1 for ch in sp if ch in VOWELS),
+                                     sp))
         return out
 
     def _realizable_skeletons(self, seqs):
@@ -475,6 +508,8 @@ class Reverser:
 
         Small words (whole candidate space fits the cap): the full
         mapping-order enumeration, attested readings appended.
+        Under strategy="experimental-v2" the staged construction
+        below applies to small words too (change (a)).
         Larger words: candidates are CONSTRUCTED by rank, because blind
         enumeration in mapping order can stop (ENUM_CAP) before the true
         reading is ever generated (e.g. 'ofrgnh' for āfrīgānīh sits at
@@ -484,6 +519,11 @@ class Reverser:
           rank 2 TITUS skeletons realisable by the signs (fewest
                  maters first, then TITUS frequency);
           rank 3 mapping-order enumeration as filler.
+        Under strategy="experimental-v2" rank 1 is ordered by TITUS
+        skeleton frequency (descending), then fewest maters, then
+        alphabetically (change (b)); rank 2 keeps its order. The
+        rank-1/rank-2 merge is NOT applied: tiers stay strictly
+        ordered rank 0 > rank 1 > rank 2 > rank 3 (condition 8).
         """
         tables = self.tables
         # Mapping-order enumeration (capped) + exact combo count.
@@ -521,14 +561,24 @@ class Reverser:
 
         total_small = len(seen_set | set(attested))
         rank2_list: list = []
-        if complete and total_small <= CAP:
+        experimental = (self.strategy == "experimental-v2")
+        if complete and total_small <= CAP and not experimental:
             ordered = seen + [r for r in attested if r not in seen_set]
             truncated = False
             rank_of = {c: 3 for c in ordered}
             for r in attested:
                 rank_of[r] = 0
         else:
-            rank1 = self._realizable_spellings(seqs)
+            # Large words (both strategies), and small words under
+            # experimental-v2 (change (a)): staged construction
+            # rank 0 -> rank 1 -> rank 2 -> rank 3 filler. Change (b)
+            # is the rank-1 ordering inside _realizable_spellings.
+            # The rank-1/rank-2 merge is NOT applied here: it would
+            # let an inferred corpus skeleton outrank a documented
+            # spelling on frequency alone (condition 8), so the tiers
+            # stay strictly ordered rank 0 > rank 1 > rank 2 > rank 3.
+            rank1 = self._realizable_spellings(
+                seqs, experimental=experimental)
             rank2_list = self._realizable_skeletons(seqs)
             ordered_all: list[str] = []
             rank_of: dict[str, int] = {}
@@ -627,6 +677,11 @@ def main(argv=None) -> int:
     ap.add_argument("--exceptions-file", default=None,
                     help="override path for the source-exceptions registry "
                          "(tests); default unified/source_exceptions.json")
+    ap.add_argument("--ranking-strategy", default="baseline",
+                    choices=["baseline", "experimental-v2"],
+                    help="candidate ranking strategy (default baseline; "
+                         "experimental-v2 is the ranking experiment, "
+                         "see the module docstring)")
     ap.add_argument("-o", "--out", default=None, help="output file")
     a = ap.parse_args(argv)
     for s in (sys.stdout, sys.stderr):
@@ -639,7 +694,8 @@ def main(argv=None) -> int:
         print(f"module_b: cannot read input: {exc}", file=sys.stderr)
         return 2
     try:
-        reverser = Reverser(a.source, a.exceptions_file)
+        reverser = Reverser(a.source, a.exceptions_file,
+                            strategy=a.ranking_strategy)
     except ValueError as exc:
         print(f"module_b: {exc}", file=sys.stderr)
         return 2
