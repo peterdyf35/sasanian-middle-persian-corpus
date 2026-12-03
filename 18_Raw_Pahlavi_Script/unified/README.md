@@ -35,15 +35,40 @@ input file / stdin (UTF-8)
 
 Three Python runtimes exist because the dependencies live in different
 venvs; the wrapper picks them automatically. Paths are overridable via
-environment variables (`UNIFIED_VENV_HOME`, `UNIFIED_V3TEST_PY`,
-`UNIFIED_MP_LM_PY`, `UNIFIED_WORK_DIR`) so the project runs outside
-`~/workspace` — defaults keep the current behaviour on this machine.
+environment variables (see [Environment variables](#environment-variables))
+so the project runs outside `~/workspace` — defaults keep the current
+behaviour on this machine.
 
 | Runtime | Used for | Why |
 |---|---|---|
 | system `python3` | this wrapper + converter v3 | stdlib only |
 | `~/workspace/venvs/v3test/bin/python` | SVG rendering | has `uharfbuzz` + `fontTools` |
 | `~/workspace/venvs/mp-lm/bin/python` | ML prediction + tokenisation | has `torch` + `sentencepiece` |
+
+## Environment variables
+
+Each variable is read by exactly the script(s) listed — no other script
+reads it.
+
+| Variable | Read by | Purpose | Default |
+|---|---|---|---|
+| `UNIFIED_VENV_HOME` | `unified_convert.py` | Root of the two venvs; `V3TEST_PY` / `MP_LM_PY` derive from it unless overridden individually | `~/workspace/venvs` |
+| `UNIFIED_V3TEST_PY` | `unified_convert.py` | Absolute path of the Python with `uharfbuzz` (SVG rendering) | `<UNIFIED_VENV_HOME>/v3test/bin/python` (POSIX) · `<UNIFIED_VENV_HOME>\v3test\Scripts\python.exe` (Windows) |
+| `UNIFIED_MP_LM_PY` | `unified_convert.py` | Absolute path of the Python with `torch` + `sentencepiece` (ML + tokenisation) | `<UNIFIED_VENV_HOME>/mp-lm/bin/python` (POSIX) · `<UNIFIED_VENV_HOME>\mp-lm\Scripts\python.exe` (Windows) |
+| `UNIFIED_WORK_DIR` | `crosscheck_vyshantha.py`, `validate_pahgen.py` | Work dir for source staging (Vyshantha mapping/clone, PahGen sample) | `~/workspace/unified-sources-work` |
+
+Notes:
+
+- The absolute overrides `UNIFIED_V3TEST_PY` / `UNIFIED_MP_LM_PY` always
+  win over `UNIFIED_VENV_HOME`.
+- **`unified_convert.py` does NOT read `UNIFIED_WORK_DIR`** — it only
+  resolves interpreter paths. (An earlier version of this README listed
+  all four variables together, which wrongly implied the converter read
+  the work dir.)
+- Windows layout: on `win32` the venv interpreter is
+  `<venv>\Scripts\python.exe`, on POSIX `<venv>/bin/python` (helper
+  `_python_in_venv` in `unified_convert.py`; tested with an injected
+  platform, no Windows machine needed).
 
 ## Usage
 
@@ -62,6 +87,22 @@ python3 validate_pahgen.py                                          # aggregate 
 
 Exit codes: `0` success · `1` `--strict` with an unknown letter/gap ·
 `2` a required component is missing.
+
+## Pipelines (P0 stages — composable, each with its own provenance report)
+
+The P0 stages are standalone CLIs that compose with the converter via pipes
+(see `../toolkit/ARCHITECTURE.md` for the contracts):
+
+```bash
+# P0-1: č → c normalisation (opt-in; default: č stays `?`)
+python3 normalize_input.py in.txt --report-file norm.json | python3 unified_convert.py - --mode auto
+# P0-4: source-dependent exceptions (reading → written form)
+python3 source_exceptions.py --source textbook-p35 in.txt --report exc.json | python3 unified_convert.py - --mode translit
+# P0-2: divider identifier in signs output
+python3 unified_convert.py in.txt --target signs | python3 divider.py -
+# P0-2: triangular three-dot divider in SVG (on by default; --no-divider-triangle restores the font glyph)
+python3 unified_convert.py in.txt --format svg -o out.svg
+```
 
 ## Input / output matrix
 
@@ -99,8 +140,8 @@ set — inference only. `--format svg` requires `--target mehraban`.
 
 | Test | Result |
 |---|---|
-| Converter v3 `--test` (v3test venv, uharfbuzz) | **105/105** |
-| `test_unified.py` (`python3 -m unittest test_unified -v`) | **10/10** |
+| Converter v3 `--test` (v3test venv, uharfbuzz) | **112/112** |
+| `test_unified.py` (`python3 -m unittest test_unified -v`) | **15/15** |
 | Dēnkard VI opening, end to end | byte-identical to the converter alone; no `?`, no Latin left |
 | Page-35 line 1 as SVG | 21 paths, **exactly 2** dots (hakarč, hēč), 0 `<text>` |
 | Cross-check | runs; report records 10 match / 1 mismatch / 3 no-entry |
@@ -109,23 +150,35 @@ set — inference only. `--format svg` requires `--target mehraban`.
 | PahGen validation | 45/50 clean (90.0%), 8 gaps, all `č` |
 | `--ml` smoke (`kār`) | converts, 0 gaps (ML rewrote the word, lexicon kept `ud`) |
 | `--tokenize` (`drwd`) | `103 3956 3945` |
+| SVG renderer (`../svg-renderer/test_render_svg.py`) | **11/11** (6 base + 5 divider-triangle tests) |
+| `test_normalize_input.py` (P0-1) | **10/10** |
+| `test_divider.py` (P0-2) | **8/8** |
+| `test_source_exceptions.py` (P0-4) | **9/9** |
+| Toolkit (`../toolkit/test_toolkit.py`) | **17/17** (modules B, D, C-contract) |
 
-## Pending user decisions (all: awaiting the user's decision)
+## P0 decisions — decided by the user (2026-12-03, document `-__-__T-ba2fec7e.md`)
 
-| # | Decision | Current behaviour |
+| # | Decision | What was built |
 |---|---|---|
-| 1 | Alias for `č` (→ `c`/sadhe?) | `č` is unknown → `?` (U+003F). Nothing added to `mapping.json`. |
-| 2 | Sentence divider: U+003A or U+2026 | `.`/`,` render as U+003A (two stacked dots, approximation). U+2026 (…) has the right count but the wrong (horizontal) layout. The real mark is a three-dot triangle; Mehraban has no glyph for it. |
-| 3 | Add `u` to the lexicon | word-initial *u* is written with the bare waw sign, except for lexicon entries. |
-| 4 | Rule "r written with lamed" (from the Madan p. 35 print: `kʾl`, `klt`) | `r` maps to waw (U+0631) per MacKenzie/Pandey. The print contradicts this in at least those words; unclear whether it is a general rule or this print's convention. |
+| 1 | `č`: NO global alias; optional independent normalisation | `normalize_input.py` (opt-in `č → c`, original char + position logged in the report). `mapping.json` untouched; default `č` → `?`. |
+| 2 | Sentence divider: U+003A stays the text fallback; U+2026 NOT the main replacement | `DIVIDER-SENTENCE-END` identifier (`divider.py` maps the converter's `DIVIDER` signs token); the SVG renderer draws the real triangular three-dot mark (`render_svg.py`, on by default, `--no-divider-triangle` restores the font glyph). |
+| 3 | `u` → lexicon, transcription mode only | `converter/lexicon.json` entry `"u"` → `ʾwd`, sourced to the KOSH `ud` entry (id `8b2ad0…`). Forced translit still gives `?` (lexicon never consulted). |
+| 4 | `r` with lamed: NO general rule change | `source_exceptions.json` registry + `source_exceptions.py` stage; first source `textbook-p35` (the page-35 textbook print — **not** Madan 1911): `kār` → written `kʾl`, `kart` → written `klt`, reading and written form kept separately. |
 
 ## Honest gaps (still open)
 
 - **χ (x2)** has no font codepoint: `?` in Mehraban output, `LIGATURE-X2` in signs. Only Inscriptional/Psalter Pahlavi (~2,173 words) exist in Unicode at all.
 - **Ligatures are font-limited**: Mehraban carries only ~9 Pahlavi ligature pairs; most joined combinations (e.g. kaph+waw in `kār`) are just positional forms side by side, so joined words render "weakly" — a font limit, not a converter bug.
 - **Transcription mode is heuristic** (except lexicon words). The ML hybrid ceiling is **57.8%** (oracle ceiling 61.1% on the 90-word test); 70% is impossible with the current components.
-- **The divider problem**: printed texts carry ~4–5 dividers where TITUS encodes 1–2; a faithful rendering needs divider positions read from the print and marked in the input.
-- **OCR is not at threshold**: v1 reached 79.6% word accuracy on synthetic data but 1.7% on the real Madan print (scale ~2×, thicker letterforms); v2 (scale normalisation + diverse synthetic data) is in progress, threshold ~50% on real print.
+- **The divider problem (partly solved):** the SVG renderer now draws the
+  real triangular three-dot mark; text output still uses U+003A as a
+  fallback. Printed texts still carry ~4–5 dividers where TITUS encodes
+  1–2; a fully faithful rendering needs divider positions read from the
+  print and marked in the input.
+- **OCR reached NO-GO** (commit `bf2c7ff`, `ml-spelling/ocr/AUDIT.md` §5):
+  best real-print word-acc 3.3% over five checkpoints (synthetic 79.6% /
+  51.2% does not transfer); root cause is typeface shape, not scale.
+  Unblocker: labelled real-print words by a reader of Pahlavi.
 - **Medial bare vowels in translit mode**: a bare `a` in translit input (e.g. `ha`) also yields `?` — the converter only writes maters word-initially.
 - **Vyshantha `h` mismatch** and the **daleth/jeem** comment discrepancy are recorded, not resolved.
 - **Mehraban licence conflict** (GPL-3.0 vs CC BY-ND 4.0) and **PahGen's undeclared licence** are open; nothing ships with the font bundled until the first is clarified.
@@ -135,10 +188,16 @@ set — inference only. `--format svg` requires `--target mehraban`.
 | File | What it is |
 |---|---|
 | `unified_convert.py` | the orchestrator CLI (+ `signs_to_mehraban`) |
+| `normalize_input.py` | P0-1 č normalisation stage (opt-in) |
+| `divider.py` | P0-2 `DIVIDER` → `DIVIDER-SENTENCE-END` signs post-processing |
+| `source_exceptions.py` + `source_exceptions.json` | P0-4 source-dependent exceptions (reading → written) |
 | `crosscheck_vyshantha.py` | Vyshantha ↔ mapping.json comparison (report only) |
 | `crosscheck-report.md` | generated cross-check report |
 | `validate_pahgen.py` | PahGen sample validation (reads the sample from outside the repo) |
-| `test_unified.py` | 10 unified tests |
+| `test_unified.py` | 15 unified tests (11 base + 3 Windows/env + 1 kart-sentence P0-3) |
+| `test_normalize_input.py` | 10 tests (P0-1 č normalisation) |
+| `test_divider.py` | 8 tests (P0-2 divider identifier) |
+| `test_source_exceptions.py` | 9 tests (P0-4 source exceptions) |
 | `README.md` | this file |
 | `LICENSES.md` | licence of every source, with links |
 | `graph/` | Graphify knowledge graph of all components (see `graph/CONNECTIVITY.md`) |

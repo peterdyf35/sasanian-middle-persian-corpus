@@ -40,6 +40,7 @@ GOLDEN = [
     ("ohrmazd", ["0627", "0631", "0645", "0631", "0631", "0645", "0636", "0639"], "initial o -> ʾw mater"),
     ("ī", ["0639"], "standalone ī -> yodh mater"),
     ("ud", ["0627", "0631", "0639"], "ud 'and' — lexicon spelling ʾwd (KOSH/MPCD, trcEvid M: ʾwd)"),
+    ("u", ["0627", "0631", "0639"], "u 'and' — transcription-mode alias of lexicon entry 'ud' (KOSH/MPCD, trcEvid M: ʾwd)"),
     ("ud,", ["0627", "0631", "0639", "003A"], "ud + comma — lexicon applies with trailing punctuation"),
     ("dād", ["0639", "0627", "0639"], "dād — lexicon spelling dʾd (KOSH/MPCD, trcEvid M: dʾd)"),
     ("x", ["F0000"], "ligature x1"),
@@ -107,6 +108,14 @@ def check_properties():
     _lex = _json.loads((HERE / "lexicon.json").read_text(encoding="utf-8"))
     yield all(v.get("spelling") and v.get("source") for v in _lex["entries"].values()), "every lexicon entry has a spelling and a source", ""
     yield convert_text_ex("ud dād").lexicon == {"ud": 1, "dād": 1}, "lexicon hits are counted in the report", ""
+    # P0-3: 'u' is a transcription-mode input alias of the 'ud' lexicon
+    # entry — transcription/auto renders ʾwd, forced translit never
+    # consults the lexicon and reports the vowel letter as '?'.
+    yield convert_word("u") == convert_word("ud"), "u -> ʾwd in auto mode (lexicon alias of 'ud')", "P0-3"
+    yield convert_word("u", target="signs") == "ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH", "u signs == ʾwd signs", "P0-3"
+    yield convert_word("u", mode="translit") == "?", "forced translit: u -> '?' (lexicon never used)", "P0-3"
+    yield convert_text_ex("u", mode="translit").lexicon == {}, "forced translit: no lexicon hit for u", "P0-3"
+    yield convert_text_ex("u").lexicon == {"u": 1}, "auto mode: lexicon hit counted for u", "P0-3"
     # attached units: a hyphen BETWEEN letters means "written together" (no space,
     # no hyphen glyph) so the cursive font can join across the boundary
     yield convert_word("kt-bt") == convert_word("kt") + convert_word("bt"), "hyphen between letters -> units concatenated, no separator", "attached words"
@@ -157,7 +166,7 @@ def check_font():
         return
     face = hb.Face(font_path.read_bytes())
     font = hb.Font(face)
-    words = ["drwd", "zydʾn", "pws", "mrd", "šnāyišn", "dādār", "ohrmazd", "ud", "ī", "dād.", "ʾḥbdgy"]
+    words = ["drwd", "zydʾn", "pws", "mrd", "šnāyišn", "dādār", "ohrmazd", "ud", "u", "ī", "dād.", "ʾḥbdgy"]
     for w in words + list(T.CONSONANTS):
         s = convert_word(w)
         buf = hb.Buffer()

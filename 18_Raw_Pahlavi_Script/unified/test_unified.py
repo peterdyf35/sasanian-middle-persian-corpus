@@ -193,6 +193,81 @@ class TestUnified(unittest.TestCase):
         self.assertEqual(lines, ["/tmp/fake-v3test/bin/python",
                                  "/tmp/fake-mp-lm/bin/python"])
 
+    def test_venv_home_derives_interpreter_paths(self):
+        """(ii) UNIFIED_VENV_HOME derives V3TEST_PY / MP_LM_PY from its root.
+
+        The individual overrides (test i) still win when set; here they are
+        unset so the derivation from the venv root is what is exercised.
+        """
+        env = dict(os.environ)
+        env["UNIFIED_VENV_HOME"] = "/tmp/fake-venvs"
+        env.pop("UNIFIED_V3TEST_PY", None)
+        env.pop("UNIFIED_MP_LM_PY", None)
+        proc = subprocess.run(
+            [sys.executable, "-c",
+             "import unified_convert as u; "
+             "print(u.VENV_HOME); print(u.V3TEST_PY); print(u.MP_LM_PY)"],
+            capture_output=True, cwd=str(HERE), env=env)
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        lines = proc.stdout.decode("utf-8").strip().splitlines()
+        self.assertEqual(lines, ["/tmp/fake-venvs",
+                                 "/tmp/fake-venvs/v3test/bin/python",
+                                 "/tmp/fake-venvs/mp-lm/bin/python"])
+
+    def test_work_dir_override(self):
+        """(iii) UNIFIED_WORK_DIR is read by crosscheck + validate scripts.
+
+        With the variable set at import time, crosscheck's WORK and
+        validate's DEFAULT_SAMPLE both move under it. unified_convert.py
+        does NOT read it (no WORK attribute), which is why the README
+        documents the variable next to those two scripts only.
+        """
+        env = dict(os.environ)
+        env["UNIFIED_WORK_DIR"] = "/tmp/fake-work"
+        proc = subprocess.run(
+            [sys.executable, "-c",
+             "import crosscheck_vyshantha as c; "
+             "import validate_pahgen as v; "
+             "import unified_convert as u; "
+             "print(c.WORK); print(v.DEFAULT_SAMPLE); "
+             "print(hasattr(u, 'WORK'))"],
+            capture_output=True, cwd=str(HERE), env=env)
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        lines = proc.stdout.decode("utf-8").strip().splitlines()
+        self.assertEqual(lines, ["/tmp/fake-work",
+                                 "/tmp/fake-work/pahgen-sample.jsonl",
+                                 "False"])
+
+    def test_windows_venv_layout(self):
+        """(iv) Windows layout: resolver with platform='win32' returns
+        Scripts/python.exe — no Windows machine needed, platform injected."""
+        sys.path.insert(0, str(HERE))
+        from unified_convert import _python_in_venv
+        win = _python_in_venv(Path("/tmp/fake-venvs"), "v3test",
+                              platform="win32")
+        self.assertEqual(str(win),
+                         "/tmp/fake-venvs/v3test/Scripts/python.exe")
+        posix = _python_in_venv(Path("/tmp/fake-venvs"), "v3test",
+                                platform="posix")
+        self.assertEqual(str(posix), "/tmp/fake-venvs/v3test/bin/python")
+
+
+    def test_kart_sentence_u_is_lexicon_awd(self):
+        """(P0-3) the kart sentence renders `u` as ʾwd (lexicon alias).
+
+        Input (page-35 sentence 2, older transliteration): the conjunction
+        is written `u`; in auto mode it must resolve through the lexicon
+        entry `u` to the attested spelling ʾwd — signs
+        ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH.
+        """
+        proc = run([sys.executable, UNIFIED, "-", "--mode", "auto",
+                    "--target", "signs"],
+                   input_text="kart girān a-dātihā bār u framut saxt kār")
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        tokens = proc.stdout.decode("utf-8").strip().split()
+        self.assertEqual(len(tokens), 8, tokens)
+        self.assertEqual(tokens[4], "ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH")
+
 
 if __name__ == "__main__":
     unittest.main()

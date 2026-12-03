@@ -59,13 +59,24 @@ TOKENIZER_MODEL = REPO / "19_Tokenizer_Prototype" / "mp-bpe-4000.model"
 # Interpreter paths are overridable via environment variables so the project
 # runs outside ~/workspace (another checkout, Windows, CI). Defaults keep the
 # current behaviour on this machine. (Review of commit 0245261, 2026-12-03:
-# hardcoded venv paths blocked running anywhere else.)
+# hardcoded venv paths blocked running anywhere else.) Absolute overrides
+# always win over UNIFIED_VENV_HOME.
+def _python_in_venv(venv_home, name, platform=sys.platform):
+    """Interpreter path inside a venv: <venv>/Scripts/python.exe on
+    Windows (win32), <venv>/bin/python on POSIX. `platform` is injectable
+    so the Windows layout is testable without a Windows machine."""
+    venv_home = Path(venv_home)
+    if platform == "win32":
+        return venv_home / name / "Scripts" / "python.exe"
+    return venv_home / name / "bin" / "python"
+
+
 VENV_HOME = Path(os.environ.get("UNIFIED_VENV_HOME",
                                  Path.home() / "workspace" / "venvs"))
 V3TEST_PY = Path(os.environ.get("UNIFIED_V3TEST_PY",
-                                VENV_HOME / "v3test" / "bin" / "python"))
+                                _python_in_venv(VENV_HOME, "v3test")))
 MP_LM_PY = Path(os.environ.get("UNIFIED_MP_LM_PY",
-                               VENV_HOME / "mp-lm" / "bin" / "python"))
+                               _python_in_venv(VENV_HOME, "mp-lm")))
 
 GAP = "?"  # ASCII U+003F — what the v3 converter actually emits for gaps.
 VOWELS = set("aāeēiīoōuū")
