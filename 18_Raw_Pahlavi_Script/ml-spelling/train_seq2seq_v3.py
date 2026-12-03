@@ -257,24 +257,40 @@ def beam_decode_lp(enc, dec, src_ids, in_stoi, in_itos, out_itos, out_stoi,
 
 
 def signs_batched(texts, mode='translit'):
+    """Batch sign conversion via the converter subprocess.
+
+    BUG FIX (v5, 2026-12-03): the old version filtered blank lines
+    out of the converter output and then required len(lines) ==
+    len(texts). A single empty prediction ('' -- the model emits one
+    early in training) makes the converter drop that line, the counts
+    desync, and the WHOLE batch came back None -- one empty test
+    prediction zeroed the entire test sign score (observed: test
+    string 76/144 with sign 0/144 at epoch 25). Empty /
+    whitespace-only items are now kept out of the subprocess call
+    and mapped back to None individually; the metric definition is
+    unchanged (an empty prediction is sign-incorrect, as before).
+    """
     if not texts:
         return []
-    inp = '\n'.join(t if t else ' ' for t in texts) + '\n'
+    idx = [i for i, t in enumerate(texts) if t and t.strip()]
+    out = [None] * len(texts)
+    if not idx:
+        return out
+    inp = '\n'.join(texts[i] for i in idx) + '\n'
     r = subprocess.run(
         [sys.executable, str(CONV), '--mode', mode, '--target', 'signs',
          '--format', 'jsonl', '-'],
         input=inp, capture_output=True, text=True)
     if r.returncode != 0:
-        return [None] * len(texts)
+        return out
     lines = [l for l in r.stdout.splitlines() if l.strip()]
-    if len(lines) != len(texts):
-        return [None] * len(texts)
-    out = []
-    for t, l in zip(texts, lines):
+    if len(lines) != len(idx):
+        return out
+    for i, l in zip(idx, lines):
         try:
-            out.append(None if not t.strip() else json.loads(l)['signs'])
+            out[i] = json.loads(l)['signs']
         except Exception:
-            out.append(None)
+            out[i] = None
     return out
 
 
@@ -403,6 +419,9 @@ def main():
     ap.add_argument('--eval-every', type=int, default=25)
     ap.add_argument('--patience', type=int, default=4)
     ap.add_argument('--beam', type=int, default=5)
+    ap.add_argument('--data', default=str(DATA),
+                    help='dataset jsonl (default: kosh-pairs-v3.jsonl; '
+                         'v5 rebuild uses kosh-pairs-v5.jsonl)')
     ap.add_argument('--out', default=str(HERE / 'seq2seq_v3_checkpoint.pt'))
     ap.add_argument('--results',
                     default=str(HERE / 'seq2seq_v3_results.json'))
@@ -415,7 +434,7 @@ def main():
     device = torch.device('cpu')
     t0 = time.time()
 
-    train, dev, test = load_rows()
+    train, dev, test = load_rows(args.data)
     # Vocab: built from gold train + pretrain data (if any) so the
     # pre-training stage sees the same vocab.
     vocab_pairs = list(train)
@@ -578,7 +597,8 @@ def main():
                    'pretrain_pairs': len(pretrain_pairs),
                    'checkpoint_selection': 'best DEV string-exact-match; '
                                            'test never used for selection'},
-        'data': {'train': len(train), 'dev': len(dev), 'test': len(test),
+        'data': {'file': args.data,
+                 'train': len(train), 'dev': len(dev), 'test': len(test),
                  'in_vocab': len(in_stoi), 'out_vocab': len(out_stoi)},
         'train_string_exact_greedy': {
             'correct': n_tr_str, 'total': len(train),

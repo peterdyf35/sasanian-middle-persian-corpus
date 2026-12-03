@@ -1,0 +1,273 @@
+{
+ "version": "v5-lemma-disjoint",
+ "seed": 20261203,
+ "targets": {
+  "train": 0.75,
+  "dev": 0.1,
+  "test": 0.15
+ },
+ "target_pair_counts": {
+  "train": 717,
+  "dev": 96,
+  "test": 143
+ },
+ "pool": {
+  "raw_entries": 903,
+  "generated_pairs": 974,
+  "deduped_pairs": 956,
+  "counts": {
+   "generated": 980,
+   "editorial_marks": 14,
+   "dup_pair": 6,
+   "multi_gold_trc_deduped": 18,
+   "lemma_groups": 877,
+   "lemma_groups_multi_entry": 0,
+   "lemma_groups_multi_trc": 79,
+   "largest_lemma_group": 2
+  }
+ },
+ "splits": {
+  "train": 716,
+  "dev": 96,
+  "test": 144
+ },
+ "lemmas_per_split": {
+  "train": 662,
+  "dev": 84,
+  "test": 131
+ },
+ "total_lemma_groups": 877,
+ "flag_counts_per_split": {
+  "train": {
+   "in_documented_lexicon": 158,
+   "doc_lexicon_leakage": 13,
+   "in_converter_lexicon": 1,
+   "in_huzwaresh_lexicon": 14
+  },
+  "dev": {
+   "in_documented_lexicon": 20,
+   "doc_lexicon_leakage": 0,
+   "in_converter_lexicon": 0,
+   "in_huzwaresh_lexicon": 2
+  },
+  "test": {
+   "in_documented_lexicon": 41,
+   "doc_lexicon_leakage": 6,
+   "in_converter_lexicon": 1,
+   "in_huzwaresh_lexicon": 4
+  }
+ },
+ "dropped_multi_gold": [
+  {
+   "trc": "abar",
+   "kept": "ʾbr",
+   "dropped": [
+    "ʾbrg"
+   ],
+   "entry_ids": [
+    "4d897cb4f34bcdb9fe03820ff6ee9fac100c2469",
+    "4bec3244cc6014774cc3d265396dfe9b72b8155f"
+   ]
+  },
+  {
+   "trc": "abzār",
+   "kept": "ʾbcʾr",
+   "dropped": [
+    "ʾbzʾr"
+   ],
+   "entry_ids": [
+    "8d78ee90d05867a5faeb7cc3f79f6ac74cd667fb",
+    "6c709df6a1b0a83ad914383e6ad181f3d96de4cc"
+   ]
+  },
+  {
+   "trc": "ānōh",
+   "kept": "ʾnwh",
+   "dropped": [
+    "ʾwy"
+   ],
+   "entry_ids": [
+    "b0678e413ec2caef134a754115be4d32e006862a",
+    "b0678e413ec2caef134a754115be4d32e006862a"
+   ]
+  },
+  {
+   "trc": "ast",
+   "kept": "ʾst",
+   "dropped": [
+    "ʾstg"
+   ],
+   "entry_ids": [
+    "51b6f2e194f4c7397273882a64d2d923b17bc785",
+    "f541b46b1232d5c95da041aa9bac5ad42a548649"
+   ]
+  },
+  {
+   "trc": "az",
+   "kept": "ʾc",
+   "dropped": [
+    "zʾ"
+   ],
+   "entry_ids": [
+    "a51d0962307fddadced337f317a53cea31be26aa",
+    "a51d0962307fddadced337f317a53cea31be26aa"
+   ]
+  },
+  {
+   "trc": "āzarm",
+   "kept": "ʾʾzrm",
+   "dropped": [
+    "ʾʾzrm-"
+   ],
+   "entry_ids": [
+    "a1135f930019a3b5fc5a01c8cbbac854699f7086",
+    "8c3177eefbf04c844015521004e3151cd8a04cb5"
+   ]
+  },
+  {
+   "trc": "aziš",
+   "kept": "ʾcyš",
+   "dropped": [
+    "ʾzyš"
+   ],
+   "entry_ids": [
+    "4009c193ec6cf094b4eec8d7f330b2d4421cd75f",
+    "4009c193ec6cf094b4eec8d7f330b2d4421cd75f"
+   ]
+  },
+  {
+   "trc": "hamē",
+   "kept": "hmyw",
+   "dropped": [
+    "hmywyg"
+   ],
+   "entry_ids": [
+    "46177b488030148c115f53e46e08751533dabce3",
+    "f1bae1c8fa8caba2115d010e5e817827ebb49f11"
+   ]
+  },
+  {
+   "trc": "-īh",
+   "kept": "-yh",
+   "dropped": [
+    "-yy"
+   ],
+   "entry_ids": [
+    "6f08b3e044bcc53a1458a44d76a0ad5e76501d13",
+    "6f08b3e044bcc53a1458a44d76a0ad5e76501d13"
+   ]
+  },
+  {
+   "trc": "iz",
+   "kept": "-yc",
+   "dropped": [
+    "-yz"
+   ],
+   "entry_ids": [
+    "dac377afa30ce6693ff750cfaeb0bc0c28e60671",
+    "dac377afa30ce6693ff750cfaeb0bc0c28e60671"
+   ]
+  },
+  {
+   "trc": "meh",
+   "kept": "mhy",
+   "dropped": [
+    "myh"
+   ],
+   "entry_ids": [
+    "2014cd430aa78f6dd3a0a2bf9de8d55d2b39e832",
+    "2014cd430aa78f6dd3a0a2bf9de8d55d2b39e832"
+   ]
+  },
+  {
+   "trc": "rōšn",
+   "kept": "rwšn",
+   "dropped": [
+    "-ygr"
+   ],
+   "entry_ids": [
+    "e3e33f0afa88a221aa3ee31d6ccdf7cac5ab7b54",
+    "a9fe9b3dfa0bf50d121ae40ffe4094282bfafa5b"
+   ]
+  },
+  {
+   "trc": "sālār",
+   "kept": "sʾlʾr",
+   "dropped": [
+    "sʾrʾr"
+   ],
+   "entry_ids": [
+    "a5166b1da031386f599536fb7a0d6fa6b27d16d3",
+    "a5166b1da031386f599536fb7a0d6fa6b27d16d3"
+   ]
+  },
+  {
+   "trc": "spās",
+   "kept": "ʾs-",
+   "dropped": [
+    "spʾs"
+   ],
+   "entry_ids": [
+    "b21d50fbacf1356cbddac6ea795768330529bfeb",
+    "b21d50fbacf1356cbddac6ea795768330529bfeb"
+   ]
+  },
+  {
+   "trc": "spīz-",
+   "kept": "spyxtn",
+   "dropped": [
+    "spyz-"
+   ],
+   "entry_ids": [
+    "f9867da12424821d4dceb5432cdb0a2473a216d9",
+    "f9867da12424821d4dceb5432cdb0a2473a216d9"
+   ]
+  },
+  {
+   "trc": "uzīdan",
+   "kept": "ʾwzyd",
+   "dropped": [
+    "ʾwzyh-"
+   ],
+   "entry_ids": [
+    "74fe51b3437319785d49fd23593f2b44e272687c",
+    "74fe51b3437319785d49fd23593f2b44e272687c"
+   ]
+  },
+  {
+   "trc": "weh",
+   "kept": "why",
+   "dropped": [
+    "wyh"
+   ],
+   "entry_ids": [
+    "c7b4351e2bb320ea7a0b30fa83db9127f2e864c0",
+    "c7b4351e2bb320ea7a0b30fa83db9127f2e864c0"
+   ]
+  },
+  {
+   "trc": "wīr",
+   "kept": "wyyr",
+   "dropped": [
+    "wyr-"
+   ],
+   "entry_ids": [
+    "cee0555466880b629fd0a2fd018bae18bbee7f04",
+    "960dfe336adf4e98103b28b684d4b2d69fce8b94"
+   ]
+  }
+ ],
+ "verification": {
+  "no_lemma_across_splits": true,
+  "no_entry_id_across_splits": true,
+  "no_trc_across_splits": true,
+  "test_doc_lexicon_leakage_flagged": 6,
+  "all_splits_pairwise_lemma_disjoint": true
+ },
+ "historical_test_90": "kosh-pairs-v1-test-historical.jsonl (v1 verbatim, NOT a benchmark)",
+ "notes": [
+  "Checkpoint selection on DEV (validation) only; TEST for final eval only.",
+  "doc_lexicon_leakage words are flagged, not removed.",
+  "OpenAMPD spellings NOT imported as gold; TITUS has no spelling layer; KOSH M is exhausted -- pool cannot grow from these sources."
+ ]
+}

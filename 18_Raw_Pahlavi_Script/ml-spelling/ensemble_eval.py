@@ -42,6 +42,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('checkpoints', nargs='+')
     ap.add_argument('--beam', type=int, default=5)
+    ap.add_argument('--data', default=None,
+                    help='dataset jsonl (default: kosh-pairs-v3.jsonl)')
     ap.add_argument('--out', default=str(HERE / 'ensemble_results.json'))
     args = ap.parse_args()
     device = torch.device('cpu')
@@ -49,7 +51,7 @@ def main():
 
     models = [load_model(p, device) for p in args.checkpoints]
     print(f'loaded {len(models)} checkpoints', flush=True)
-    _, dev, test = load_rows()
+    _, dev, test = load_rows(args.data) if args.data else load_rows()
     lexicon = load_lexicon()
 
     def ensemble_predict(pairs):
@@ -128,6 +130,7 @@ def main():
     best_thr = max(thresholds, key=lambda th: (dev_scores[th], th))
     results = {
         'checkpoints': args.checkpoints,
+        'data': args.data or 'kosh-pairs-v3.jsonl (default)',
         'beam_width': args.beam,
         'dev': {'string_exact': {'correct': d_str, 'total': len(dev)},
                 'sign_exact': {'correct': d_sign, 'total': len(dev)},

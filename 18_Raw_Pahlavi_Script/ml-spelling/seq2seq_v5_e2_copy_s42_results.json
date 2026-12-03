@@ -1,0 +1,589 @@
+{
+ "tag": "e2_copy_s42",
+ "config": {
+  "model": "GRU encoder-decoder + Bahdanau attention, char-level + pointer-generator copy",
+  "embedding": 64,
+  "hidden": 128,
+  "dropout": 0.2,
+  "lr": 0.003,
+  "batch": 32,
+  "teacher_forcing": 0.5,
+  "epochs_run": 125,
+  "epochs_max": 400,
+  "eval_every": 25,
+  "patience_evals": 4,
+  "seed": 42,
+  "beam_width": 5,
+  "params": 243357,
+  "best_epoch": 25,
+  "copy": true,
+  "pretrain_data": null,
+  "pretrain_epochs": 0,
+  "pretrain_pairs": 0,
+  "checkpoint_selection": "best DEV string-exact-match; test never used for selection"
+ },
+ "data": {
+  "file": "kosh-pairs-v5.jsonl",
+  "train": 716,
+  "dev": 96,
+  "test": 144,
+  "in_vocab": 45,
+  "out_vocab": 28
+ },
+ "train_string_exact_greedy": {
+  "correct": 492,
+  "total": 716,
+  "accuracy": 0.6872
+ },
+ "dev": {
+  "greedy": {
+   "string_exact": {
+    "correct": 41,
+    "total": 96,
+    "accuracy": 0.4271
+   },
+   "sign_exact": {
+    "correct": 42,
+    "total": 96,
+    "accuracy": 0.4375
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 45,
+    "total": 96,
+    "accuracy": 0.4688
+   },
+   "sign_exact": {
+    "correct": 46,
+    "total": 96,
+    "accuracy": 0.4792
+   }
+  },
+  "hybrid": {
+   "threshold_dev_selected": -0.7,
+   "scores_by_threshold": {
+    "-99.0": 46,
+    "-3.0": 46,
+    "-2.0": 46,
+    "-1.5": 46,
+    "-1.0": 46,
+    "-0.7": 47,
+    "-0.5": 46,
+    "-0.3": 46
+   },
+   "correct": 47,
+   "total": 96,
+   "oracle": 48
+  }
+ },
+ "test": {
+  "greedy": {
+   "string_exact": {
+    "correct": 76,
+    "total": 144,
+    "accuracy": 0.5278
+   },
+   "sign_exact": {
+    "correct": 77,
+    "total": 144,
+    "accuracy": 0.5347
+   }
+  },
+  "beam": {
+   "string_exact": {
+    "correct": 79,
+    "total": 144,
+    "accuracy": 0.5486
+   },
+   "sign_exact": {
+    "correct": 80,
+    "total": 144,
+    "accuracy": 0.5556
+   }
+  },
+  "hybrid": {
+   "threshold": -0.7,
+   "correct": 82,
+   "total": 144,
+   "oracle": 86
+  }
+ },
+ "best_on_test_reference_only": {
+  "note": "test-selected, same methodology as v1; NOT the headline -- shown only for comparison",
+  "epoch": 25,
+  "test_str": 76,
+  "test_sign": 77
+ },
+ "failures": [
+  {
+   "trc": "-bed",
+   "gold": "-byd",
+   "pred": "-ydd",
+   "gold_signs": "-BETH+TOOTH+TOOTH",
+   "pred_signs": "-TOOTH+TOOTH+TOOTH"
+  },
+  {
+   "trc": "-āwand",
+   "gold": "-ʾwynd",
+   "pred": "ʾwwnn",
+   "gold_signs": "-ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH+TOOTH",
+   "pred_signs": "ALEPH-HETH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "Ard",
+   "gold": "ʾyrd",
+   "pred": "ʾrd",
+   "gold_signs": "ALEPH-HETH+TOOTH+WAW-NUN-AYIN-RESH+TOOTH",
+   "pred_signs": "ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH"
+  },
+  {
+   "trc": "Ardwahišt",
+   "gold": "ʾrdywhyšt",
+   "pred": "ʾrdwyšt",
+   "gold_signs": "ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH+WAW-NUN-AYIN-RESH+HE+TOOTH+SHIN+TAW",
+   "pred_signs": "ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH+TOOTH+SHIN+TAW"
+  },
+  {
+   "trc": "Azdahāg",
+   "gold": "ʾzdhʾg",
+   "pred": "ʾcdhʾg",
+   "gold_signs": "ALEPH-HETH+ZAYIN+TOOTH+HE+ALEPH-HETH+TOOTH",
+   "pred_signs": "ALEPH-HETH+SADHE+TOOTH+HE+ALEPH-HETH+TOOTH"
+  },
+  {
+   "trc": "Day",
+   "gold": "dyy",
+   "pred": "<unk>y",
+   "gold_signs": "TOOTH+TOOTH+TOOTH",
+   "pred_signs": "<?WAW-NUN-AYIN-RESH+KAPH>TOOTH"
+  },
+  {
+   "trc": "abāz",
+   "gold": "ʾbʾc",
+   "pred": "ʾbʾz",
+   "gold_signs": "ALEPH-HETH+BETH+ALEPH-HETH+SADHE",
+   "pred_signs": "ALEPH-HETH+BETH+ALEPH-HETH+ZAYIN"
+  },
+  {
+   "trc": "ardīkkar",
+   "gold": "ʾrdyqr",
+   "pred": "ʾrdykr",
+   "gold_signs": "ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH+MEM-QOPH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH+KAPH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "bazakkar",
+   "gold": "bzkr",
+   "pred": "bzkkr",
+   "gold_signs": "BETH+ZAYIN+KAPH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "BETH+ZAYIN+KAPH+KAPH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "bizešk",
+   "gold": "bzyšk",
+   "pred": "byzš",
+   "gold_signs": "BETH+ZAYIN+TOOTH+SHIN+KAPH",
+   "pred_signs": "BETH+TOOTH+ZAYIN+SHIN"
+  },
+  {
+   "trc": "bištan",
+   "gold": "byšt",
+   "pred": "byštn",
+   "gold_signs": "BETH+TOOTH+SHIN+TAW",
+   "pred_signs": "BETH+TOOTH+SHIN+TAW+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "deh",
+   "gold": "dyh",
+   "pred": "ʾhy",
+   "gold_signs": "TOOTH+TOOTH+HE",
+   "pred_signs": "ALEPH-HETH+HE+TOOTH"
+  },
+  {
+   "trc": "drōz-",
+   "gold": "drwz-",
+   "pred": "drwc-",
+   "gold_signs": "TOOTH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+ZAYIN-",
+   "pred_signs": "TOOTH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+SADHE-"
+  },
+  {
+   "trc": "drāyīdan",
+   "gold": "drʾyst",
+   "pred": "drʾyydn",
+   "gold_signs": "TOOTH+WAW-NUN-AYIN-RESH+ALEPH-HETH+TOOTH+SAMEKH+TAW",
+   "pred_signs": "TOOTH+WAW-NUN-AYIN-RESH+ALEPH-HETH+TOOTH+TOOTH+TOOTH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "dušmen",
+   "gold": "dwšmnyʾdyh",
+   "pred": "dwšmyn",
+   "gold_signs": "TOOTH+WAW-NUN-AYIN-RESH+SHIN+MEM-QOPH+WAW-NUN-AYIN-RESH+TOOTH+ALEPH-HETH+TOOTH+TOOTH+HE",
+   "pred_signs": "TOOTH+WAW-NUN-AYIN-RESH+SHIN+MEM-QOPH+TOOTH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "dānistan",
+   "gold": "dʾn-ystn",
+   "pred": "dʾnyst",
+   "gold_signs": "TOOTH+ALEPH-HETH+WAW-NUN-AYIN-RESH~TOOTH+SAMEKH+TAW+WAW-NUN-AYIN-RESH",
+   "pred_signs": "TOOTH+ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH+SAMEKH+TAW"
+  },
+  {
+   "trc": "dār",
+   "gold": "dʾr-",
+   "pred": "dʾr",
+   "gold_signs": "TOOTH+ALEPH-HETH+WAW-NUN-AYIN-RESH-",
+   "pred_signs": "TOOTH+ALEPH-HETH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "dō",
+   "gold": "dw",
+   "pred": "",
+   "gold_signs": "TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": null
+  },
+  {
+   "trc": "estādan",
+   "gold": "yst-ʾdn",
+   "pred": "ʾssʾd",
+   "gold_signs": "TOOTH+SAMEKH+TAW~ALEPH-HETH+TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "ALEPH-HETH+SAMEKH+SAMEKH+ALEPH-HETH+TOOTH"
+  },
+  {
+   "trc": "framūdan",
+   "gold": "prmʾdn",
+   "pred": "prmwdd",
+   "gold_signs": "PE+WAW-NUN-AYIN-RESH+MEM-QOPH+ALEPH-HETH+TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "PE+WAW-NUN-AYIN-RESH+MEM-QOPH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH"
+  },
+  {
+   "trc": "frēstag",
+   "gold": "prystg",
+   "pred": "pryst",
+   "gold_signs": "PE+WAW-NUN-AYIN-RESH+TOOTH+SAMEKH+TAW+TOOTH",
+   "pred_signs": "PE+WAW-NUN-AYIN-RESH+TOOTH+SAMEKH+TAW"
+  },
+  {
+   "trc": "gardan",
+   "gold": "grdn",
+   "pred": "grdd",
+   "gold_signs": "TOOTH+WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "TOOTH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH"
+  },
+  {
+   "trc": "griftan",
+   "gold": "grypt",
+   "pred": "gryfpt",
+   "gold_signs": "TOOTH+WAW-NUN-AYIN-RESH+TOOTH+PE+TAW",
+   "pred_signs": "TOOTH+WAW-NUN-AYIN-RESH+TOOTH+PE+PE+TAW"
+  },
+  {
+   "trc": "gīr-",
+   "gold": "gyr-",
+   "pred": "gyr--",
+   "gold_signs": "TOOTH+TOOTH+WAW-NUN-AYIN-RESH-",
+   "pred_signs": "TOOTH+TOOTH+WAW-NUN-AYIN-RESH--"
+  },
+  {
+   "trc": "gōgird",
+   "gold": "gwgyrd",
+   "pred": "gwgyrdd",
+   "gold_signs": "TOOTH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH+WAW-NUN-AYIN-RESH+TOOTH",
+   "pred_signs": "TOOTH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH"
+  },
+  {
+   "trc": "handarz",
+   "gold": "ʾndrz",
+   "pred": "hndr",
+   "gold_signs": "ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH+ZAYIN",
+   "pred_signs": "HE+WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "ka",
+   "gold": "kʾ",
+   "pred": "q",
+   "gold_signs": "KAPH+ALEPH-HETH",
+   "pred_signs": "MEM-QOPH"
+  },
+  {
+   "trc": "kard",
+   "gold": "kyrd",
+   "pred": "kydd",
+   "gold_signs": "KAPH+TOOTH+WAW-NUN-AYIN-RESH+TOOTH",
+   "pred_signs": "KAPH+TOOTH+TOOTH+TOOTH"
+  },
+  {
+   "trc": "karzang",
+   "gold": "kyrzng",
+   "pred": "krzng",
+   "gold_signs": "KAPH+TOOTH+WAW-NUN-AYIN-RESH+ZAYIN+WAW-NUN-AYIN-RESH+TOOTH",
+   "pred_signs": "KAPH+WAW-NUN-AYIN-RESH+ZAYIN+WAW-NUN-AYIN-RESH+TOOTH"
+  },
+  {
+   "trc": "mādayān",
+   "gold": "mʾdyʾn",
+   "pred": "mʾdyyn",
+   "gold_signs": "MEM-QOPH+ALEPH-HETH+TOOTH+TOOTH+ALEPH-HETH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "MEM-QOPH+ALEPH-HETH+TOOTH+TOOTH+TOOTH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "mēwag",
+   "gold": "myw",
+   "pred": "mywg",
+   "gold_signs": "MEM-QOPH+TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "MEM-QOPH+TOOTH+WAW-NUN-AYIN-RESH+TOOTH"
+  },
+  {
+   "trc": "owōn",
+   "gold": "ʾʾwn",
+   "pred": "ʾwnn",
+   "gold_signs": "ALEPH-HETH+ALEPH-HETH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "ALEPH-HETH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "parist-",
+   "gold": "pryst-",
+   "pred": "pryst",
+   "gold_signs": "PE+WAW-NUN-AYIN-RESH+TOOTH+SAMEKH+TAW-",
+   "pred_signs": "PE+WAW-NUN-AYIN-RESH+TOOTH+SAMEKH+TAW"
+  },
+  {
+   "trc": "parzīn",
+   "gold": "prcyn",
+   "pred": "przyn",
+   "gold_signs": "PE+WAW-NUN-AYIN-RESH+SADHE+TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "PE+WAW-NUN-AYIN-RESH+ZAYIN+TOOTH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "pād-rōzag",
+   "gold": "pʾdrwcg",
+   "pred": "pʾddwzg",
+   "gold_signs": "PE+ALEPH-HETH+TOOTH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+SADHE+TOOTH",
+   "pred_signs": "PE+ALEPH-HETH+TOOTH+TOOTH+WAW-NUN-AYIN-RESH+ZAYIN+TOOTH"
+  },
+  {
+   "trc": "pāsbān",
+   "gold": "pʾsbʾn",
+   "pred": "pʾs-wn",
+   "gold_signs": "PE+ALEPH-HETH+SAMEKH+BETH+ALEPH-HETH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "PE+ALEPH-HETH+SAMEKH~WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "pīl",
+   "gold": "pyl",
+   "pred": "yl",
+   "gold_signs": "PE+TOOTH+LAMEDH",
+   "pred_signs": "TOOTH+LAMEDH"
+  },
+  {
+   "trc": "raftan",
+   "gold": "rptn",
+   "pred": "rpt",
+   "gold_signs": "WAW-NUN-AYIN-RESH+PE+TAW+WAW-NUN-AYIN-RESH",
+   "pred_signs": "WAW-NUN-AYIN-RESH+PE+TAW"
+  },
+  {
+   "trc": "spīz-",
+   "gold": "spyxtn",
+   "pred": "spyz-",
+   "gold_signs": "SAMEKH+PE+TOOTH+LIGATURE-X1+TAW+WAW-NUN-AYIN-RESH",
+   "pred_signs": "SAMEKH+PE+TOOTH+ZAYIN-"
+  },
+  {
+   "trc": "stāy-",
+   "gold": "stʾy",
+   "pred": "stʾy-",
+   "gold_signs": "SAMEKH+TAW+ALEPH-HETH+TOOTH",
+   "pred_signs": "SAMEKH+TAW+ALEPH-HETH+TOOTH-"
+  },
+  {
+   "trc": "stūdan",
+   "gold": "stwd",
+   "pred": "stwdn",
+   "gold_signs": "SAMEKH+TAW+WAW-NUN-AYIN-RESH+TOOTH",
+   "pred_signs": "SAMEKH+TAW+WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "sōzāg",
+   "gold": "swcʾgyn",
+   "pred": "swcʾg",
+   "gold_signs": "SAMEKH+WAW-NUN-AYIN-RESH+SADHE+ALEPH-HETH+TOOTH+TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "SAMEKH+WAW-NUN-AYIN-RESH+SADHE+ALEPH-HETH+TOOTH"
+  },
+  {
+   "trc": "taxtan",
+   "gold": "txtn",
+   "pred": "txt",
+   "gold_signs": "TAW+LIGATURE-X1+TAW+WAW-NUN-AYIN-RESH",
+   "pred_signs": "TAW+LIGATURE-X1+TAW"
+  },
+  {
+   "trc": "tis",
+   "gold": "-yc",
+   "pred": "tys",
+   "gold_signs": "-TOOTH+SADHE",
+   "pred_signs": "TAW+TOOTH+SAMEKH"
+  },
+  {
+   "trc": "uzwārdan",
+   "gold": "zwʾrdn",
+   "pred": "ʾwʾr-ydn",
+   "gold_signs": "ZAYIN+WAW-NUN-AYIN-RESH+ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "ALEPH-HETH+WAW-NUN-AYIN-RESH+ALEPH-HETH+WAW-NUN-AYIN-RESH~TOOTH+TOOTH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "waštan",
+   "gold": "wštn",
+   "pred": "štn",
+   "gold_signs": "WAW-NUN-AYIN-RESH+SHIN+TAW+WAW-NUN-AYIN-RESH",
+   "pred_signs": "SHIN+TAW+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "wardišn",
+   "gold": "wrdyšn",
+   "pred": "wrdyšš",
+   "gold_signs": "WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH+SHIN+WAW-NUN-AYIN-RESH",
+   "pred_signs": "WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+TOOTH+TOOTH+SHIN+SHIN"
+  },
+  {
+   "trc": "wimēhgen",
+   "gold": "wymyh-",
+   "pred": "wymyg",
+   "gold_signs": "WAW-NUN-AYIN-RESH+TOOTH+MEM-QOPH+TOOTH+HE-",
+   "pred_signs": "WAW-NUN-AYIN-RESH+TOOTH+MEM-QOPH+TOOTH+TOOTH"
+  },
+  {
+   "trc": "winārdan",
+   "gold": "wynʾr-dn",
+   "pred": "wynʾrr",
+   "gold_signs": "WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH+ALEPH-HETH+WAW-NUN-AYIN-RESH~TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH+ALEPH-HETH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "wirāstan",
+   "gold": "wyrʾst",
+   "pred": "wrʾs-",
+   "gold_signs": "WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH+ALEPH-HETH+SAMEKH+TAW",
+   "pred_signs": "WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+ALEPH-HETH+SAMEKH-"
+  },
+  {
+   "trc": "wirāy-",
+   "gold": "wyrʾy-",
+   "pred": "wrʾyy-",
+   "gold_signs": "WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH+ALEPH-HETH+TOOTH-",
+   "pred_signs": "WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+ALEPH-HETH+TOOTH+TOOTH-"
+  },
+  {
+   "trc": "wizend",
+   "gold": "wzynd",
+   "pred": "wcynd",
+   "gold_signs": "WAW-NUN-AYIN-RESH+ZAYIN+TOOTH+WAW-NUN-AYIN-RESH+TOOTH",
+   "pred_signs": "WAW-NUN-AYIN-RESH+SADHE+TOOTH+WAW-NUN-AYIN-RESH+TOOTH"
+  },
+  {
+   "trc": "wizāy-",
+   "gold": "wyzʾy-",
+   "pred": "wccʾy-",
+   "gold_signs": "WAW-NUN-AYIN-RESH+TOOTH+ZAYIN+ALEPH-HETH+TOOTH-",
+   "pred_signs": "WAW-NUN-AYIN-RESH+SADHE+SADHE+ALEPH-HETH+TOOTH-"
+  },
+  {
+   "trc": "wīr",
+   "gold": "wyyr",
+   "pred": "wyr",
+   "gold_signs": "WAW-NUN-AYIN-RESH+TOOTH+TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "xōn",
+   "gold": "xwn",
+   "pred": "wn",
+   "gold_signs": "LIGATURE-X1+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "āfrīn",
+   "gold": "ʾpryn",
+   "pred": "ʾpwr-",
+   "gold_signs": "ALEPH-HETH+PE+WAW-NUN-AYIN-RESH+TOOTH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "ALEPH-HETH+PE+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH-"
+  },
+  {
+   "trc": "āhīd",
+   "gold": "ʾʾhyd",
+   "pred": "ʾʾyyd",
+   "gold_signs": "ALEPH-HETH+ALEPH-HETH+HE+TOOTH+TOOTH",
+   "pred_signs": "ALEPH-HETH+ALEPH-HETH+TOOTH+TOOTH+TOOTH"
+  },
+  {
+   "trc": "āhōg",
+   "gold": "ʾʾhwg",
+   "pred": "ʾʾwwg",
+   "gold_signs": "ALEPH-HETH+ALEPH-HETH+HE+WAW-NUN-AYIN-RESH+TOOTH",
+   "pred_signs": "ALEPH-HETH+ALEPH-HETH+WAW-NUN-AYIN-RESH+WAW-NUN-AYIN-RESH+TOOTH"
+  },
+  {
+   "trc": "āstār",
+   "gold": "ʾstʾr",
+   "pred": "ʾʾstʾr",
+   "gold_signs": "ALEPH-HETH+SAMEKH+TAW+ALEPH-HETH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "ALEPH-HETH+ALEPH-HETH+SAMEKH+TAW+ALEPH-HETH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "āškārag",
+   "gold": "ʾšqʾrg",
+   "pred": "ʾʾškʾrg",
+   "gold_signs": "ALEPH-HETH+SHIN+MEM-QOPH+ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH",
+   "pred_signs": "ALEPH-HETH+ALEPH-HETH+SHIN+KAPH+ALEPH-HETH+WAW-NUN-AYIN-RESH+TOOTH"
+  },
+  {
+   "trc": "čašmagāh",
+   "gold": "cšmgʾh",
+   "pred": "cšmgʾhh",
+   "gold_signs": "SADHE+SHIN+MEM-QOPH+TOOTH+ALEPH-HETH+HE",
+   "pred_signs": "SADHE+SHIN+MEM-QOPH+TOOTH+ALEPH-HETH+HE+HE"
+  },
+  {
+   "trc": "čihr",
+   "gold": "cyhr",
+   "pred": "cyr",
+   "gold_signs": "SADHE+TOOTH+HE+WAW-NUN-AYIN-RESH",
+   "pred_signs": "SADHE+TOOTH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "čē",
+   "gold": "cy",
+   "pred": "c",
+   "gold_signs": "SADHE+TOOTH",
+   "pred_signs": "SADHE"
+  },
+  {
+   "trc": "šakar",
+   "gold": "šqr",
+   "pred": "škr",
+   "gold_signs": "SHIN+MEM-QOPH+WAW-NUN-AYIN-RESH",
+   "pred_signs": "SHIN+KAPH+WAW-NUN-AYIN-RESH"
+  },
+  {
+   "trc": "škōh",
+   "gold": "škwh",
+   "pred": "šwh",
+   "gold_signs": "SHIN+KAPH+WAW-NUN-AYIN-RESH+HE",
+   "pred_signs": "SHIN+WAW-NUN-AYIN-RESH+HE"
+  },
+  {
+   "trc": "šustan",
+   "gold": "šwst",
+   "pred": "šwsst",
+   "gold_signs": "SHIN+WAW-NUN-AYIN-RESH+SAMEKH+TAW",
+   "pred_signs": "SHIN+WAW-NUN-AYIN-RESH+SAMEKH+SAMEKH+TAW"
+  },
+  {
+   "trc": "šēb-",
+   "gold": "šyb",
+   "pred": "šyb-",
+   "gold_signs": "SHIN+TOOTH+BETH",
+   "pred_signs": "SHIN+TOOTH+BETH-"
+  }
+ ]
+}

@@ -1,0 +1,2455 @@
+{
+ "checkpoints": [
+  "seq2seq_v5_e2_copy_s42_checkpoint.pt",
+  "seq2seq_v5_e2_copy_s7_checkpoint.pt",
+  "seq2seq_v5_e2_copy_s123_checkpoint.pt"
+ ],
+ "data": "kosh-pairs-v5.jsonl",
+ "beam_width": 5,
+ "dev": {
+  "string_exact": {
+   "correct": 53,
+   "total": 96
+  },
+  "sign_exact": {
+   "correct": 54,
+   "total": 96
+  },
+  "hybrid": {
+   "threshold_dev_selected": -0.5,
+   "scores_by_threshold": {
+    "-99.0": 55,
+    "-3.0": 55,
+    "-2.0": 55,
+    "-1.5": 55,
+    "-1.0": 55,
+    "-0.7": 55,
+    "-0.5": 55,
+    "-0.3": 54
+   },
+   "correct": 55,
+   "total": 96,
+   "oracle": 57
+  }
+ },
+ "test": {
+  "string_exact": {
+   "correct": 86,
+   "total": 144
+  },
+  "sign_exact": {
+   "correct": 87,
+   "total": 144
+  },
+  "hybrid": {
+   "threshold": -0.5,
+   "correct": 88,
+   "total": 144,
+   "oracle": 89
+  }
+ },
+ "test_rows": [
+  {
+   "trc": "-ag",
+   "gold": "-g",
+   "pred": "-g",
+   "beam_ok": true,
+   "beam_lp": -0.09160734282340854,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "-bed",
+   "gold": "-byd",
+   "pred": "-byd",
+   "beam_ok": true,
+   "beam_lp": -0.0013401140495261643,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "-āwand",
+   "gold": "-ʾwynd",
+   "pred": "-ʾwnd",
+   "beam_ok": false,
+   "beam_lp": -0.26813683172222225,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "-īdan",
+   "gold": "-ydn",
+   "pred": "-ydn",
+   "beam_ok": true,
+   "beam_lp": -0.01737949365709331,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "Ard",
+   "gold": "ʾyrd",
+   "pred": "ʾrd",
+   "beam_ok": false,
+   "beam_lp": -0.08506151055917144,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "Ardwahišt",
+   "gold": "ʾrdywhyšt",
+   "pred": "ʾrdwyšt",
+   "beam_ok": false,
+   "beam_lp": -0.18125395512158451,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "Azdahāg",
+   "gold": "ʾzdhʾg",
+   "pred": "ʾcdhʾg",
+   "beam_ok": false,
+   "beam_lp": -0.05239998198157991,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "Day",
+   "gold": "dyy",
+   "pred": "ʾy",
+   "beam_ok": false,
+   "beam_lp": -0.7110633891097677,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "aband",
+   "gold": "ʾbnd",
+   "pred": "ʾbnd",
+   "beam_ok": true,
+   "beam_lp": -0.10616080620093271,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "abārīg",
+   "gold": "ʾbʾryg",
+   "pred": "ʾbʾryg",
+   "beam_ok": true,
+   "beam_lp": -0.12138061282035373,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "abāz",
+   "gold": "ʾbʾc",
+   "pred": "ʾbʾz",
+   "beam_ok": false,
+   "beam_lp": -0.09188699554943014,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "any",
+   "gold": "ʾny",
+   "pred": "ʾny",
+   "beam_ok": true,
+   "beam_lp": -0.1402744288352551,
+   "heur_ok": true,
+   "in_lexicon": true,
+   "lex_ok": true
+  },
+  {
+   "trc": "ardīkkar",
+   "gold": "ʾrdyqr",
+   "pred": "ʾrdykr",
+   "beam_ok": false,
+   "beam_lp": -0.060363503128883174,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ast",
+   "gold": "ʾst",
+   "pred": "ʾst",
+   "beam_ok": true,
+   "beam_lp": -0.10928600167486971,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "awestād",
+   "gold": "ʾwystʾd",
+   "pred": "ʾwystʾd",
+   "beam_ok": true,
+   "beam_lp": -0.020715607902231915,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "bahr",
+   "gold": "bhr",
+   "pred": "bhr",
+   "beam_ok": true,
+   "beam_lp": -0.07469544553896412,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "bazakkar",
+   "gold": "bzkr",
+   "pred": "bzkkr",
+   "beam_ok": false,
+   "beam_lp": -0.06618461894104256,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "bizešk",
+   "gold": "bzyšk",
+   "pred": "byšk",
+   "beam_ok": false,
+   "beam_lp": -0.04037480807164684,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "bištan",
+   "gold": "byšt",
+   "pred": "byštn",
+   "beam_ok": false,
+   "beam_lp": -0.0806808682665178,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "bēš-",
+   "gold": "byš-",
+   "pred": "byš-",
+   "beam_ok": true,
+   "beam_lp": -0.03904715629710154,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "brāz-",
+   "gold": "brʾz-",
+   "pred": "brʾz-",
+   "beam_ok": true,
+   "beam_lp": -0.026710017877834013,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "brēzan",
+   "gold": "bryzn",
+   "pred": "bryz-",
+   "beam_ok": false,
+   "beam_lp": -0.01521864793030545,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "burd",
+   "gold": "bwrd",
+   "pred": "bwrd",
+   "beam_ok": true,
+   "beam_lp": -0.02169328113298737,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "darmān",
+   "gold": "drmʾn",
+   "pred": "drmʾn",
+   "beam_ok": true,
+   "beam_lp": -0.06493586684712985,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "deh",
+   "gold": "dyh",
+   "pred": "yh",
+   "beam_ok": false,
+   "beam_lp": -0.47831929568201303,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "druxtan",
+   "gold": "drwxt",
+   "pred": "drwxt",
+   "beam_ok": true,
+   "beam_lp": -0.133545753188082,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "drōz-",
+   "gold": "drwz-",
+   "pred": "drwc-",
+   "beam_ok": false,
+   "beam_lp": -0.03670785145289604,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "drāy-",
+   "gold": "drʾy-",
+   "pred": "drʾy-",
+   "beam_ok": true,
+   "beam_lp": -0.0268831892286471,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "drāyīdan",
+   "gold": "drʾyst",
+   "pred": "drʾyydn",
+   "beam_ok": false,
+   "beam_lp": -0.11688764400293751,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dušmen",
+   "gold": "dwšmnyʾdyh",
+   "pred": "dwšmyn",
+   "beam_ok": false,
+   "beam_lp": -0.09895872644195454,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dwār-",
+   "gold": "dwʾr-",
+   "pred": "dwʾr-",
+   "beam_ok": true,
+   "beam_lp": -0.16218501349479386,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dād",
+   "gold": "dʾd",
+   "pred": "dʾd",
+   "beam_ok": true,
+   "beam_lp": -0.0024241349625905664,
+   "heur_ok": true,
+   "in_lexicon": true,
+   "lex_ok": true
+  },
+  {
+   "trc": "dānistan",
+   "gold": "dʾn-ystn",
+   "pred": "dʾnyst",
+   "beam_ok": false,
+   "beam_lp": -0.08485408560712433,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dār",
+   "gold": "dʾr-",
+   "pred": "dʾr",
+   "beam_ok": false,
+   "beam_lp": -0.04543468887762477,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dārūg",
+   "gold": "dʾrwg",
+   "pred": "dʾrwg",
+   "beam_ok": true,
+   "beam_lp": -0.07839807553623358,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dō",
+   "gold": "dw",
+   "pred": "dw",
+   "beam_ok": true,
+   "beam_lp": -0.037737677615950815,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "estādan",
+   "gold": "yst-ʾdn",
+   "pred": "sstʾdn",
+   "beam_ok": false,
+   "beam_lp": -0.19562126190551984,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "framāy-",
+   "gold": "prmʾy-",
+   "pred": "prmʾy-",
+   "beam_ok": true,
+   "beam_lp": -0.06603367103768203,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "framūdan",
+   "gold": "prmʾdn",
+   "pred": "prmwdn",
+   "beam_ok": false,
+   "beam_lp": -0.04906407916860189,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "frāy",
+   "gold": "prʾy",
+   "pred": "prʾy",
+   "beam_ok": true,
+   "beam_lp": -0.08377127053032989,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "frēstag",
+   "gold": "prystg",
+   "pred": "pryst-",
+   "beam_ok": false,
+   "beam_lp": -0.06734930637079135,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "gardan",
+   "gold": "grdn",
+   "pred": "grdn",
+   "beam_ok": true,
+   "beam_lp": -0.06844687355442147,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "garān",
+   "gold": "grʾn",
+   "pred": "grʾn",
+   "beam_ok": true,
+   "beam_lp": -0.05030009412318274,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "griftan",
+   "gold": "grypt",
+   "pred": "gryptn",
+   "beam_ok": false,
+   "beam_lp": -0.11686327068552298,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "gīr-",
+   "gold": "gyr-",
+   "pred": "gyr-",
+   "beam_ok": true,
+   "beam_lp": -0.024548507079430237,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "gōgird",
+   "gold": "gwgyrd",
+   "pred": "gwgyrdd",
+   "beam_ok": false,
+   "beam_lp": -0.08677654006092846,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "gōwāg",
+   "gold": "gwʾg",
+   "pred": "gwʾg",
+   "beam_ok": true,
+   "beam_lp": -0.06376768140125932,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "handarz",
+   "gold": "ʾndrz",
+   "pred": "hndr",
+   "beam_ok": false,
+   "beam_lp": -0.2191064148209989,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "hangār-",
+   "gold": "hngʾr-",
+   "pred": "hngʾr-",
+   "beam_ok": true,
+   "beam_lp": -0.044442641993858466,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "harrōb-",
+   "gold": "hrwb-",
+   "pred": "hrwb-",
+   "beam_ok": true,
+   "beam_lp": -0.13449418890482626,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "hušnūd",
+   "gold": "hwšnwd",
+   "pred": "hwšnwd",
+   "beam_ok": true,
+   "beam_lp": -0.1603699628637211,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "hōy",
+   "gold": "hwy",
+   "pred": "hwy",
+   "beam_ok": true,
+   "beam_lp": -0.08371661215611918,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ka",
+   "gold": "kʾ",
+   "pred": "qy",
+   "beam_ok": false,
+   "beam_lp": -0.48680409137159586,
+   "heur_ok": false,
+   "in_lexicon": true,
+   "lex_ok": true
+  },
+  {
+   "trc": "kard",
+   "gold": "kyrd",
+   "pred": "kyrd",
+   "beam_ok": true,
+   "beam_lp": -0.014049864555772729,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "karzang",
+   "gold": "kyrzng",
+   "pred": "kyrzng",
+   "beam_ok": true,
+   "beam_lp": -0.16904482239442586,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "kirbag",
+   "gold": "kyrbg",
+   "pred": "kyrbg",
+   "beam_ok": true,
+   "beam_lp": -0.07905642340701888,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "kunišn",
+   "gold": "kwnyšn",
+   "pred": "kwnyšn",
+   "beam_ok": true,
+   "beam_lp": -0.1550066980222861,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "mar",
+   "gold": "mr",
+   "pred": "mr",
+   "beam_ok": true,
+   "beam_lp": -0.2972694495692849,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "mihr",
+   "gold": "myhr",
+   "pred": "mhr",
+   "beam_ok": false,
+   "beam_lp": -0.021094102140826482,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "mādayān",
+   "gold": "mʾdyʾn",
+   "pred": "mʾdyʾn",
+   "beam_ok": true,
+   "beam_lp": -0.005133398125584184,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "māhīg",
+   "gold": "mʾhyg",
+   "pred": "mʾhyg",
+   "beam_ok": true,
+   "beam_lp": -0.013347172386177893,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "mēnōg",
+   "gold": "mynwg",
+   "pred": "mywwg",
+   "beam_ok": true,
+   "beam_lp": -0.0344991741454578,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "mēwag",
+   "gold": "myw",
+   "pred": "mywg",
+   "beam_ok": false,
+   "beam_lp": -0.004215454853844373,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "niyāz",
+   "gold": "nyʾz",
+   "pred": "nyʾz",
+   "beam_ok": true,
+   "beam_lp": -0.019908898151300036,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "nišēm",
+   "gold": "nšym",
+   "pred": "nšym",
+   "beam_ok": true,
+   "beam_lp": -0.037204374209977686,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "owōn",
+   "gold": "ʾʾwn",
+   "pred": "ʾwwn",
+   "beam_ok": false,
+   "beam_lp": -0.063924062416163,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "padiš",
+   "gold": "pdyš",
+   "pred": "pdyš",
+   "beam_ok": true,
+   "beam_lp": -0.028946732555747683,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "pahikar",
+   "gold": "phykr",
+   "pred": "phykr",
+   "beam_ok": true,
+   "beam_lp": -0.05852921559226161,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "parisp",
+   "gold": "prysp",
+   "pred": "prysp",
+   "beam_ok": true,
+   "beam_lp": -0.052206323341427684,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "parist-",
+   "gold": "pryst-",
+   "pred": "pryst",
+   "beam_ok": false,
+   "beam_lp": -0.044253593440589614,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "parzīn",
+   "gold": "prcyn",
+   "pred": "przyn",
+   "beam_ok": false,
+   "beam_lp": -0.042023959296784597,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "paymān",
+   "gold": "pymʾn",
+   "pred": "pymʾn",
+   "beam_ok": true,
+   "beam_lp": -0.007302595085153977,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "payrāyag",
+   "gold": "pyrʾyg",
+   "pred": "pyrʾyg",
+   "beam_ok": true,
+   "beam_lp": -0.009425571207430037,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "pād-rōzag",
+   "gold": "pʾdrwcg",
+   "pred": "pʾd-wg",
+   "beam_ok": false,
+   "beam_lp": -0.10838991208038351,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "pādifrāh",
+   "gold": "pʾdyprʾh",
+   "pred": "pʾdprʾh",
+   "beam_ok": false,
+   "beam_lp": -0.020158580707045206,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "pāsbān",
+   "gold": "pʾsbʾn",
+   "pred": "pʾybʾn",
+   "beam_ok": false,
+   "beam_lp": -0.1174051758986631,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "pēšār",
+   "gold": "pyšʾr",
+   "pred": "pyšʾr",
+   "beam_ok": true,
+   "beam_lp": -0.009814901475450218,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "pīl",
+   "gold": "pyl",
+   "pred": "yl",
+   "beam_ok": false,
+   "beam_lp": -0.07464270107448101,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "radag",
+   "gold": "rdg",
+   "pred": "rdg",
+   "beam_ok": true,
+   "beam_lp": -0.011118408574677436,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "raftan",
+   "gold": "rptn",
+   "pred": "rptn",
+   "beam_ok": true,
+   "beam_lp": -0.032294909804477356,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "raw-",
+   "gold": "rw-",
+   "pred": "rw-",
+   "beam_ok": true,
+   "beam_lp": -0.010159718931794891,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "rustan",
+   "gold": "rwst",
+   "pred": "rwstn",
+   "beam_ok": false,
+   "beam_lp": -0.013287361473339842,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "rōy-",
+   "gold": "rwy-",
+   "pred": "rwy-",
+   "beam_ok": true,
+   "beam_lp": -0.04179821172844337,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ruwān",
+   "gold": "rwʾn",
+   "pred": "rwʾn",
+   "beam_ok": true,
+   "beam_lp": -0.043565326325430455,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "rēz-",
+   "gold": "ryz-",
+   "pred": "ryz-",
+   "beam_ok": true,
+   "beam_lp": -0.0064818238841629254,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "rōd",
+   "gold": "rwd",
+   "pred": "rwd",
+   "beam_ok": true,
+   "beam_lp": -0.005138018583642811,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "rōy",
+   "gold": "rwy",
+   "pred": "rwy",
+   "beam_ok": true,
+   "beam_lp": -0.14474554393867342,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "sarw",
+   "gold": "srw",
+   "pred": "srw",
+   "beam_ok": true,
+   "beam_lp": -0.12640106920419686,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "spar",
+   "gold": "spr",
+   "pred": "spr",
+   "beam_ok": true,
+   "beam_lp": -0.09571504663391454,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "spīz-",
+   "gold": "spyxtn",
+   "pred": "spyz-",
+   "beam_ok": false,
+   "beam_lp": -0.061377993202768266,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "srōd",
+   "gold": "srwd",
+   "pred": "srwd",
+   "beam_ok": true,
+   "beam_lp": -0.026764713304222216,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "stabr",
+   "gold": "stbr",
+   "pred": "stbr",
+   "beam_ok": true,
+   "beam_lp": -0.02469094021701797,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "staft",
+   "gold": "stpt",
+   "pred": "stpt",
+   "beam_ok": true,
+   "beam_lp": -0.11473602477963141,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "stāy-",
+   "gold": "stʾy",
+   "pred": "stʾy-",
+   "beam_ok": false,
+   "beam_lp": -0.017489192359789737,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "stūdan",
+   "gold": "stwd",
+   "pred": "stwdn",
+   "beam_ok": false,
+   "beam_lp": -0.01682081421422481,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "sāhīgān",
+   "gold": "sʾhygʾn",
+   "pred": "sʾhygʾn",
+   "beam_ok": true,
+   "beam_lp": -0.06809915785977085,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "sōzāg",
+   "gold": "swcʾgyn",
+   "pred": "swcʾg",
+   "beam_ok": false,
+   "beam_lp": -0.03987217122576112,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "tar",
+   "gold": "tr",
+   "pred": "tr",
+   "beam_ok": true,
+   "beam_lp": -0.024009253829717636,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "taxtan",
+   "gold": "txtn",
+   "pred": "txt",
+   "beam_ok": false,
+   "beam_lp": -0.08792827944893765,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "taz-",
+   "gold": "tz-",
+   "pred": "tz-",
+   "beam_ok": true,
+   "beam_lp": -0.024251257864307263,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "tigr",
+   "gold": "tygr",
+   "pred": "tygr",
+   "beam_ok": true,
+   "beam_lp": -0.055590587871847674,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "tis",
+   "gold": "-yc",
+   "pred": "tys",
+   "beam_ok": false,
+   "beam_lp": -0.007669170658725004,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "tōhm",
+   "gold": "twhm",
+   "pred": "twhm",
+   "beam_ok": true,
+   "beam_lp": -0.024287809676934558,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "uzwārdan",
+   "gold": "zwʾrdn",
+   "pred": "ʾwʾrdd",
+   "beam_ok": false,
+   "beam_lp": -0.18850244171032196,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wahišt",
+   "gold": "whyšt",
+   "pred": "whyšt",
+   "beam_ok": true,
+   "beam_lp": -0.03968353270259589,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ward-",
+   "gold": "wrd-",
+   "pred": "wrd-",
+   "beam_ok": true,
+   "beam_lp": -0.033708808241499355,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "waštan",
+   "gold": "wštn",
+   "pred": "wštn",
+   "beam_ok": true,
+   "beam_lp": -0.04999017266345618,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wardišn",
+   "gold": "wrdyšn",
+   "pred": "wrdyšn",
+   "beam_ok": true,
+   "beam_lp": -0.04697426260827342,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wimēhgen",
+   "gold": "wymyh-",
+   "pred": "wymgg",
+   "beam_ok": false,
+   "beam_lp": -0.10848534273391124,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wind-",
+   "gold": "wynd-",
+   "pred": "wynd-",
+   "beam_ok": true,
+   "beam_lp": -0.10829586514737459,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "windādan",
+   "gold": "wyndʾd",
+   "pred": "wyndʾd",
+   "beam_ok": true,
+   "beam_lp": -0.17583962401840836,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wināh-",
+   "gold": "wynʾh-",
+   "pred": "wynʾh-",
+   "beam_ok": true,
+   "beam_lp": -0.08522158273505435,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "winārdan",
+   "gold": "wynʾr-dn",
+   "pred": "wynʾrdn",
+   "beam_ok": false,
+   "beam_lp": -0.04848783843252542,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wirāstan",
+   "gold": "wyrʾst",
+   "pred": "wyrʾst",
+   "beam_ok": true,
+   "beam_lp": -0.10873103774510028,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wirāy-",
+   "gold": "wyrʾy-",
+   "pred": "wyrʾy-",
+   "beam_ok": true,
+   "beam_lp": -0.0942019774358616,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wisbed",
+   "gold": "wysbyd",
+   "pred": "wysbyd",
+   "beam_ok": true,
+   "beam_lp": -0.03714338716478475,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wizend",
+   "gold": "wzynd",
+   "pred": "wcnnd",
+   "beam_ok": false,
+   "beam_lp": -0.10600248645641841,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wizāy-",
+   "gold": "wyzʾy-",
+   "pred": "wcʾy-",
+   "beam_ok": false,
+   "beam_lp": -0.14478615848347545,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wīr",
+   "gold": "wyyr",
+   "pred": "wyr",
+   "beam_ok": false,
+   "beam_lp": -0.01839189138263464,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xōn",
+   "gold": "xwn",
+   "pred": "wn",
+   "beam_ok": false,
+   "beam_lp": -0.536890539486194,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "yazad",
+   "gold": "yzd",
+   "pred": "yzd",
+   "beam_ok": true,
+   "beam_lp": -0.06390526797182852,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "zandbed",
+   "gold": "zndbyd",
+   "pred": "zndbyd",
+   "beam_ok": true,
+   "beam_lp": -0.09776338413939811,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "zāmyād",
+   "gold": "zʾmyʾd",
+   "pred": "zʾmyʾd",
+   "beam_ok": true,
+   "beam_lp": -0.0811120033977204,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "zīwēn-",
+   "gold": "zywyn-",
+   "pred": "zywyn-",
+   "beam_ok": true,
+   "beam_lp": -0.018710316508279194,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āfrīn",
+   "gold": "ʾpryn",
+   "pred": "ʾpwr-",
+   "beam_ok": false,
+   "beam_lp": -0.21643650750629603,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āhīd",
+   "gold": "ʾʾhyd",
+   "pred": "ʾhyd",
+   "beam_ok": false,
+   "beam_lp": -0.15095931115562658,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āhōg",
+   "gold": "ʾʾhwg",
+   "pred": "ʾhwg",
+   "beam_ok": false,
+   "beam_lp": -0.15308759162932498,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āstār",
+   "gold": "ʾstʾr",
+   "pred": "ʾʾstʾr",
+   "beam_ok": false,
+   "beam_lp": -0.05584271828006928,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āškārag",
+   "gold": "ʾšqʾrg",
+   "pred": "ʾʾškʾrg",
+   "beam_ok": false,
+   "beam_lp": -0.09408128249943577,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "čarag",
+   "gold": "crg",
+   "pred": "crg",
+   "beam_ok": true,
+   "beam_lp": -0.030940471200867455,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "čašmagāh",
+   "gold": "cšmgʾh",
+   "pred": "cšmgʾh",
+   "beam_ok": true,
+   "beam_lp": -0.005370831044274382,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "čihr",
+   "gold": "cyhr",
+   "pred": "cyr",
+   "beam_ok": false,
+   "beam_lp": -0.2233911580212104,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "čē",
+   "gold": "cy",
+   "pred": "cy",
+   "beam_ok": true,
+   "beam_lp": -0.017057996155926958,
+   "heur_ok": false,
+   "in_lexicon": true,
+   "lex_ok": true
+  },
+  {
+   "trc": "ēr-kaš",
+   "gold": "ʾyrkš",
+   "pred": "yr-yš",
+   "beam_ok": false,
+   "beam_lp": -0.10726600288180635,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šakar",
+   "gold": "šqr",
+   "pred": "škr",
+   "beam_ok": false,
+   "beam_lp": -0.10392762551459278,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šast",
+   "gold": "šst",
+   "pred": "šst",
+   "beam_ok": true,
+   "beam_lp": -0.0073157883275093314,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "škōh",
+   "gold": "škwh",
+   "pred": "škwh",
+   "beam_ok": true,
+   "beam_lp": -0.059824562467838405,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šnūg",
+   "gold": "šnwg",
+   "pred": "šnwg",
+   "beam_ok": true,
+   "beam_lp": -0.0486447629164104,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šustan",
+   "gold": "šwst",
+   "pred": "šwstn",
+   "beam_ok": false,
+   "beam_lp": -0.025134591211099178,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šōy-",
+   "gold": "šwy-",
+   "pred": "šwy-",
+   "beam_ok": true,
+   "beam_lp": -0.022354422511246714,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šād",
+   "gold": "šʾd",
+   "pred": "šʾd",
+   "beam_ok": true,
+   "beam_lp": -0.012988805787851257,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šāh",
+   "gold": "šʾh",
+   "pred": "šʾh",
+   "beam_ok": true,
+   "beam_lp": -0.010037271838882589,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šēb-",
+   "gold": "šyb",
+   "pred": "šyb-",
+   "beam_ok": false,
+   "beam_lp": -0.01949819333094638,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ǰadag",
+   "gold": "jdg",
+   "pred": "jdg",
+   "beam_ok": true,
+   "beam_lp": -0.004189188603454063,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  }
+ ],
+ "dev_rows": [
+  {
+   "trc": "1 wāy-",
+   "gold": "wʾy-",
+   "pred": "<unk><unk>ʾy-",
+   "beam_ok": false,
+   "beam_lp": -0.28298290943639587,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "2 xwāh-",
+   "gold": "xwʾh-",
+   "pred": "<unk><unk>xwh-",
+   "beam_ok": false,
+   "beam_lp": -0.15549107441984233,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xwāstan",
+   "gold": "xwʾstn",
+   "pred": "xwʾst",
+   "beam_ok": false,
+   "beam_lp": -0.0721197303289955,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "a-",
+   "gold": "ʾ-",
+   "pred": "ʾ-",
+   "beam_ok": true,
+   "beam_lp": -0.14588899142108858,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "a-gumēg",
+   "gold": "ʾgwmyg",
+   "pred": "ʾgwmyg",
+   "beam_ok": true,
+   "beam_lp": -0.07273598204655073,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "abesar",
+   "gold": "ʾbysr",
+   "pred": "ʾbysr",
+   "beam_ok": true,
+   "beam_lp": -0.059847421686572484,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ahrāftan",
+   "gold": "ʾhrʾptn",
+   "pred": "ʾhrʾptn",
+   "beam_ok": true,
+   "beam_lp": -0.040114937984201654,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ahrām-",
+   "gold": "ʾhrʾm-",
+   "pred": "ʾhrʾm-",
+   "beam_ok": true,
+   "beam_lp": -0.03990729870846129,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "an-āmurzid",
+   "gold": "ʾnʾmwrzʾyd",
+   "pred": "ʾnʾmwrz",
+   "beam_ok": false,
+   "beam_lp": -0.22648909950761922,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "arzān",
+   "gold": "ʾrzʾn",
+   "pred": "ʾrzʾn",
+   "beam_ok": true,
+   "beam_lp": -0.029353881415833408,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "az",
+   "gold": "ʾc",
+   "pred": "ʾc",
+   "beam_ok": true,
+   "beam_lp": -0.4447018664213829,
+   "heur_ok": false,
+   "in_lexicon": true,
+   "lex_ok": true
+  },
+  {
+   "trc": "ašnawāg",
+   "gold": "ʾšnwʾg",
+   "pred": "ʾšnwʾg",
+   "beam_ok": true,
+   "beam_lp": -0.041586687536058285,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "band-",
+   "gold": "bn-",
+   "pred": "bnd-",
+   "beam_ok": false,
+   "beam_lp": -0.029728097826591693,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "bastan",
+   "gold": "bstn",
+   "pred": "bstn",
+   "beam_ok": true,
+   "beam_lp": -0.06329871811976773,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dahibed",
+   "gold": "dhybyd",
+   "pred": "dhybyd",
+   "beam_ok": true,
+   "beam_lp": -0.07730875240758905,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "daw-",
+   "gold": "dw-",
+   "pred": "dw-",
+   "beam_ok": true,
+   "beam_lp": -0.07552671352823381,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "drō",
+   "gold": "drw",
+   "pred": "ww",
+   "beam_ok": false,
+   "beam_lp": -0.0648381533101201,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "drōd",
+   "gold": "drwd",
+   "pred": "drwd",
+   "beam_ok": true,
+   "beam_lp": -0.020540049211983085,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dāmād",
+   "gold": "dʾmʾd",
+   "pred": "dʾmʾd",
+   "beam_ok": true,
+   "beam_lp": -0.016618434812820243,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dār-",
+   "gold": "dʾr-",
+   "pred": "dʾr-",
+   "beam_ok": true,
+   "beam_lp": -0.0416365534661054,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dāštan",
+   "gold": "dʾštn",
+   "pred": "dʾštt",
+   "beam_ok": false,
+   "beam_lp": -0.04361612299708213,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "dāyag",
+   "gold": "dʾyg-",
+   "pred": "dʾyg",
+   "beam_ok": false,
+   "beam_lp": -0.04089556984627052,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "framuštan",
+   "gold": "prʾmwšt",
+   "pred": "prʾmwš",
+   "beam_ok": false,
+   "beam_lp": -0.07293322884167235,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "framōš-",
+   "gold": "prʾmwš-",
+   "pred": "prʾmwš-",
+   "beam_ok": true,
+   "beam_lp": -0.021543786865160137,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "frašgird",
+   "gold": "pršygyrd",
+   "pred": "fršygyrd",
+   "beam_ok": true,
+   "beam_lp": -0.07065535631500097,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "gard-",
+   "gold": "grd-",
+   "pred": "grd-",
+   "beam_ok": true,
+   "beam_lp": -0.0716572944378034,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "h",
+   "gold": "h-",
+   "pred": "hyh",
+   "beam_ok": false,
+   "beam_lp": -0.14728577435016632,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "hambār-",
+   "gold": "hmbʾr-",
+   "pred": "hmbʾr-",
+   "beam_ok": true,
+   "beam_lp": -0.061392628162543074,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "hamābēr",
+   "gold": "hʾmʾbyr",
+   "pred": "hmʾbyr",
+   "beam_ok": false,
+   "beam_lp": -0.012583595744217746,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "handāz-",
+   "gold": "hndʾc-",
+   "pred": "hndʾz-",
+   "beam_ok": false,
+   "beam_lp": -0.08754170724084058,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "handēš-",
+   "gold": "hndyš-",
+   "pred": "hndyš-",
+   "beam_ok": true,
+   "beam_lp": -0.009757535778741536,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "hāmkišwar",
+   "gold": "-wr",
+   "pred": "hʾmyšwr",
+   "beam_ok": false,
+   "beam_lp": -0.06440403673436126,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "hōš-",
+   "gold": "hwš-",
+   "pred": "hwš-",
+   "beam_ok": true,
+   "beam_lp": -0.06954629157568586,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "iz",
+   "gold": "-yc",
+   "pred": "yz",
+   "beam_ok": false,
+   "beam_lp": -0.07762435407494195,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "kandan",
+   "gold": "knd",
+   "pred": "kndd",
+   "beam_ok": false,
+   "beam_lp": -0.17095488603808917,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "kanīzag",
+   "gold": "knycg",
+   "pred": "knyzg",
+   "beam_ok": false,
+   "beam_lp": -0.15860181372263468,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "kas",
+   "gold": "ks",
+   "pred": "qs",
+   "beam_ok": false,
+   "beam_lp": -0.18236271489877254,
+   "heur_ok": true,
+   "in_lexicon": true,
+   "lex_ok": true
+  },
+  {
+   "trc": "kištan",
+   "gold": "kyšt",
+   "pred": "kyštn",
+   "beam_ok": false,
+   "beam_lp": -0.045428354964678876,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "kār-",
+   "gold": "kʾr-",
+   "pred": "kʾr-",
+   "beam_ok": true,
+   "beam_lp": -0.15076161096537058,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "kuš-",
+   "gold": "kwš-",
+   "pred": "qwšcyhr",
+   "beam_ok": false,
+   "beam_lp": -0.3410104607963668,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "kuštan",
+   "gold": "kwšt",
+   "pred": "kwšt",
+   "beam_ok": true,
+   "beam_lp": -0.14081731555052102,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "madan",
+   "gold": "mdn",
+   "pred": "mdn",
+   "beam_ok": true,
+   "beam_lp": -0.045195889793426945,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "marg",
+   "gold": "mrg",
+   "pred": "mrg",
+   "beam_ok": true,
+   "beam_lp": -0.11025916148597995,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "marw",
+   "gold": "mrw",
+   "pred": "myww",
+   "beam_ok": false,
+   "beam_lp": -0.05699524145165924,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "morwārīd",
+   "gold": "mwrwʾryd",
+   "pred": "mwrwʾryd",
+   "beam_ok": true,
+   "beam_lp": -0.06765767079741636,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "namak",
+   "gold": "nmyhk",
+   "pred": "nmkk",
+   "beam_ok": false,
+   "beam_lp": -0.24393641280585143,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "nay-",
+   "gold": "ny-",
+   "pred": "ny-",
+   "beam_ok": true,
+   "beam_lp": -0.04061204492134291,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "nīdan",
+   "gold": "nyydn",
+   "pred": "nyydn",
+   "beam_ok": true,
+   "beam_lp": -0.07056945010408526,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "nibēg",
+   "gold": "nbyg",
+   "pred": "nbyg",
+   "beam_ok": true,
+   "beam_lp": -0.008581293832264691,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "nixwār-",
+   "gold": "nyxwʾr-",
+   "pred": "nxwʾr-",
+   "beam_ok": false,
+   "beam_lp": -0.04217786648951005,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "nō",
+   "gold": "nwh",
+   "pred": "nw",
+   "beam_ok": false,
+   "beam_lp": -0.1181367461103946,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "padisāy",
+   "gold": "pdysʾy",
+   "pred": "pdysʾy",
+   "beam_ok": true,
+   "beam_lp": -0.009444736437924602,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "padīriftan",
+   "gold": "pdyr-yptn",
+   "pred": "pdyrytn",
+   "beam_ok": false,
+   "beam_lp": -0.013407999816633622,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "paydāg",
+   "gold": "pydʾg",
+   "pred": "pydʾg",
+   "beam_ok": true,
+   "beam_lp": -0.0037698587413918477,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "paymōxtan",
+   "gold": "pymwxt",
+   "pred": "pymwxt",
+   "beam_ok": true,
+   "beam_lp": -0.08192522791280984,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "paymōz-",
+   "gold": "pymwc-",
+   "pred": "pymwc-",
+   "beam_ok": true,
+   "beam_lp": -0.04615153150861159,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "petyārag",
+   "gold": "ptyʾr",
+   "pred": "pyyʾrg",
+   "beam_ok": false,
+   "beam_lp": -0.024023750231814727,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "pērōz",
+   "gold": "pyrwz",
+   "pred": "pyrwc",
+   "beam_ok": false,
+   "beam_lp": -0.007466797883853359,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "rēm",
+   "gold": "rym",
+   "pred": "rym",
+   "beam_ok": true,
+   "beam_lp": -0.08809377864099588,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "rōn",
+   "gold": "rwn",
+   "pred": "rwn",
+   "beam_ok": true,
+   "beam_lp": -0.008617443060049683,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "rōzēn-",
+   "gold": "rwcyn-",
+   "pred": "rwcn-",
+   "beam_ok": false,
+   "beam_lp": -0.01832858483903692,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "sahīg",
+   "gold": "shyg",
+   "pred": "shyg",
+   "beam_ok": true,
+   "beam_lp": -0.08163121968785465,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "saxwan",
+   "gold": "sxwn",
+   "pred": "sxwn",
+   "beam_ok": true,
+   "beam_lp": -0.07296227739675487,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "sōgand",
+   "gold": "swgnd",
+   "pred": "swgnd",
+   "beam_ok": true,
+   "beam_lp": -0.06484032870694137,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "tanūr",
+   "gold": "tnwr",
+   "pred": "tnwr",
+   "beam_ok": true,
+   "beam_lp": -0.023578252667905513,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "tuxšāg",
+   "gold": "twxšʾg",
+   "pred": "twxšʾg",
+   "beam_ok": true,
+   "beam_lp": -0.03514596599850645,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wāy",
+   "gold": "wʾy",
+   "pred": "wʾy",
+   "beam_ok": true,
+   "beam_lp": -0.03221175539207858,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wēhm",
+   "gold": "wyhm",
+   "pred": "wymm",
+   "beam_ok": false,
+   "beam_lp": -0.26224374445155263,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "wēnāg",
+   "gold": "wynʾg",
+   "pred": "wynʾg",
+   "beam_ok": true,
+   "beam_lp": -0.02513727339101024,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xastan",
+   "gold": "xst",
+   "pred": "xstn",
+   "beam_ok": false,
+   "beam_lp": -0.04473683721789712,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xrīdan",
+   "gold": "xryd",
+   "pred": "xryd",
+   "beam_ok": true,
+   "beam_lp": -0.04538824023097732,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xrīn-",
+   "gold": "xryn-",
+   "pred": "xryn-",
+   "beam_ok": true,
+   "beam_lp": -0.04573503636147507,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xwamn",
+   "gold": "xwmn",
+   "pred": "xwmn",
+   "beam_ok": true,
+   "beam_lp": -0.02621505897013776,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xwandan",
+   "gold": "xwnd",
+   "pred": "xwndn",
+   "beam_ok": false,
+   "beam_lp": -0.05413591373944654,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xwān-",
+   "gold": "xwʾn-",
+   "pred": "xwʾn-",
+   "beam_ok": true,
+   "beam_lp": -0.027099270154333985,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xwār",
+   "gold": "xwʾr",
+   "pred": "xwʾr",
+   "beam_ok": true,
+   "beam_lp": -0.022985846567962653,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "xūb",
+   "gold": "xwb",
+   "pred": "xwb",
+   "beam_ok": true,
+   "beam_lp": -0.012076855176625637,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "yaz-",
+   "gold": "yz-",
+   "pred": "yz-",
+   "beam_ok": true,
+   "beam_lp": -0.04951246956751574,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "zofāy",
+   "gold": "zwpʾy",
+   "pred": "zwwpʾy",
+   "beam_ok": false,
+   "beam_lp": -0.03723840443065759,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "zīšn",
+   "gold": "zyyšn",
+   "pred": "zywyn",
+   "beam_ok": false,
+   "beam_lp": -0.037457992363488304,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ābus",
+   "gold": "ʾbwws",
+   "pred": "ʾbws",
+   "beam_ok": false,
+   "beam_lp": -0.05550807777490263,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āgenēn",
+   "gold": "ʾʾgynyn",
+   "pred": "ʾgynyn",
+   "beam_ok": false,
+   "beam_lp": -0.03990230282064052,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āmadan",
+   "gold": "ʾmdn",
+   "pred": "ʾmdd",
+   "beam_ok": false,
+   "beam_lp": -0.10738693301482272,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āy-",
+   "gold": "ʾʾy-",
+   "pred": "ʾy-",
+   "beam_ok": false,
+   "beam_lp": -0.04359360942908097,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ārešn",
+   "gold": "ʾʾryšn-",
+   "pred": "ʾryšn",
+   "beam_ok": false,
+   "beam_lp": -0.05616725331638008,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āwarišn",
+   "gold": "ʾwryšn",
+   "pred": "ʾwryšn",
+   "beam_ok": true,
+   "beam_lp": -0.0784888107577899,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "āyaft",
+   "gold": "ʾʾypt",
+   "pred": "ʾypt",
+   "beam_ok": false,
+   "beam_lp": -0.05638062948730749,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "čang",
+   "gold": "šnng",
+   "pred": "cng",
+   "beam_ok": false,
+   "beam_lp": -0.046983776714114356,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ēdar",
+   "gold": "ʾydr",
+   "pred": "ʾydr",
+   "beam_ok": true,
+   "beam_lp": -0.3266441768282675,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ōftādan",
+   "gold": "ʾwptʾd",
+   "pred": "ʾwptʾd",
+   "beam_ok": true,
+   "beam_lp": -0.06620994639464091,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šaš",
+   "gold": "šš",
+   "pred": "šš",
+   "beam_ok": true,
+   "beam_lp": -0.01885616824324643,
+   "heur_ok": true,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "škarwīdan",
+   "gold": "škrw-st",
+   "pred": "škrwydn",
+   "beam_ok": false,
+   "beam_lp": -0.12599086487413538,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šāy-",
+   "gold": "šʾy-",
+   "pred": "šʾy-",
+   "beam_ok": true,
+   "beam_lp": -0.024771349981165258,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "šīrēn",
+   "gold": "šyryn",
+   "pred": "šyyryn",
+   "beam_ok": false,
+   "beam_lp": -0.1347428019366311,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ǰang",
+   "gold": "jnng",
+   "pred": "jng",
+   "beam_ok": false,
+   "beam_lp": -0.03038500770344399,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  },
+  {
+   "trc": "ǰādag",
+   "gold": "jʾdg",
+   "pred": "jʾdg",
+   "beam_ok": true,
+   "beam_lp": -0.004076003941918316,
+   "heur_ok": false,
+   "in_lexicon": false,
+   "lex_ok": false
+  }
+ ]
+}
