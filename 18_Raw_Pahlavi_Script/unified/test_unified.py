@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Unified converter tests (run: python3 -m unittest test_unified -v).
+
+Every test exercises the real components by subprocess — the v3 converter,
+the SVG renderer (v3test venv), the cross-check, the PahGen validator and
+the ML predictor — never a re-implementation of them.
+
+  (a) Dēnkard VI opening sentence, end to end, against the converter's
+      own pinned output (codepoints, never typed Arabic by hand).
+  (b) Page-35 line 1 as SVG: exactly 2 dots under sadhe, no <text>.
+  (c) Cross-check runs and builds its report.
+  (d) signs_to_mehraban for TOOTH and WAW-NUN-AYIN-RESH.
+  (e) č is a RECORDED gap: output contains '?' (ASCII U+003F) and
+      --strict exits 1. The alias is NOT fixed here — it awaits the user.
+  (f) PahGen validation: 50 sentences, 45 clean (90.0%), 8 gaps, all č.
+  (g) --ml smoke test on one transcription word (skipped if the E2
+      checkpoint is missing).
+  (h) --tokenize returns integer token IDs.
+"""
+
+import re
+import subprocess
+import sys
+import unittest
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+BASE = HERE.parent
+REPO = BASE.parent
+CONVERTER = BASE / "converter" / "translit_to_book_pahlavi.py"
+UNIFIED = HERE / "unified_convert.py"
+CROSSCHECK = HERE / "crosscheck_vyshantha.py"
+VALIDATE = HERE / "validate_pahgen.py"
+ML_CHECKPOINT = BASE / "ml-spelling" / "seq2seq_v3_e2_copy_checkpoint.pt"
+TOKENIZER_MODEL = REPO / "19_Tokenizer_Prototype" / "mp-bpe-4000.model"
+
+DENKARD = ("(pad nām ī yazd) šnāyišn ī dādār ohrmazd, frāz āfrīgānīh "
+           "ī dēn ī mazdēsnān-iz ud pōryōtkēšān dād.")
+# Pinned converter output (auto mode), as codepoints — captured from the
+# v3 converter itself (105/105 checks passing) on 2026-12-03.
+DENKARD_CPS = [
+    0x28, 0x67e, 0x639, 0x20, 0x631, 0x645, 0x20, 0x639, 0x20, 0x639,
+    0x636, 0x639, 0x29, 0x20, 0x633, 0x639, 0x639, 0x631, 0x639, 0x633,
+    0x639, 0x639, 0x631, 0x20, 0x639, 0x20, 0x639, 0x639, 0x631, 0x20,
+    0x627, 0x631, 0x645, 0x631, 0x631, 0x645, 0x636, 0x639, 0x3a, 0x20,
+    0x67e, 0x631, 0x636, 0x20, 0x627, 0x67e, 0x631, 0x639, 0x631, 0x645,
+    0x631, 0x20, 0x639, 0x20, 0x639, 0x631, 0x20, 0x639, 0x20, 0x645,
+    0x636, 0x639, 0x62b, 0x631, 0x631, 0x639, 0x636, 0x20, 0x627, 0x631,
+    0x639, 0x20, 0x67e, 0x631, 0x639, 0x62a, 0x6a9, 0x633, 0x639, 0x639,
+    0x631, 0x20, 0x639, 0x627, 0x639, 0x3a,
+]
+PAGE35_LINE1 = "hklc ʾyc kʾl Y nywk Lʾ klt"  # translit, exact spelling
+
+
+def run(cmd, input_text=None, cwd=None):
+    return subprocess.run([str(c) for c in cmd],
+                          input=(input_text.encode("utf-8")
+                                 if input_text is not None else None),
+                          capture_output=True, cwd=cwd)
+
+
+class TestUnified(unittest.TestCase):
+    def test_denkard_end_to_end(self):
+        """(a) Dēnkard VI opening through the unified CLI == pinned output."""
+        proc = run([sys.executable, UNIFIED, "-", "--mode", "auto"],
+                   input_text=DENKARD)
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        out = proc.stdout.decode("utf-8")
+        expected = "".join(chr(c) for c in DENKARD_CPS)
+        self.assertEqual(out, expected)
+        self.assertNotIn("?", out)
+        self.assertNotRegex(out, r"[A-Za-z]")  # no Latin survives
+
+    def test_denkard_matches_converter_directly(self):
+        """(a) Unified output is byte-identical to the converter alone."""
+        uni = run([sys.executable, UNIFIED, "-", "--mode", "auto"],
+                  input_text=DENKARD)
+        direct = run([sys.executable, CONVERTER, "-", "--mode", "auto"],
+                     input_text=DENKARD)
+        self.assertEqual(uni.stdout, direct.stdout)
+
+    def test_page35_svg_two_dots(self):
+        """(b) Page-35 line 1 as SVG: 21 paths, exactly 2 dots, no <text>."""
+        proc = run([sys.executable, UNIFIED, "-", "--mode", "translit",
+                    "--format", "svg"], input_text=PAGE35_LINE1)
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        root = ET.fromstring(proc.stdout.decode("utf-8"))
+        ns = {"s": "http://www.w3.org/2000/svg"}
+        paths = root.findall(".//s:path", ns)
+        ellipses = root.findall(".//s:ellipse", ns)
+        texts = root.findall(".//s:text", ns)
+        self.assertEqual(len(paths), 21, "glyph paths")
+        self.assertEqual(len(ellipses), 2, "one dot per sadhe (hakarč, hēč)")
+        self.assertEqual(len(texts), 0, "font-independent: no <text>")
+
+    def test_crosscheck_builds_report(self):
+        """(c) Cross-check runs and its report records the discrepancies."""
+        report = HERE / "crosscheck-report.md"
+        if report.exists():
+            report.unlink()
+        proc = run([sys.executable, CROSSCHECK])
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        self.assertTrue(report.is_file())
+        text = report.read_text(encoding="utf-8")
+        self.assertIn("DALETH", text)
+        self.assertIn("TOOTH", text)
+        self.assertIn("Match: **10** · Mismatch: **1**", text)
+        self.assertIn("newline", text)  # the `f` bug
+
+    def test_signs_to_mehraban(self):
+        """(d) Sign names -> Mehraban codepoints via the inverted mapping."""
+        sys.path.insert(0, str(HERE))
+        from unified_convert import signs_to_mehraban
+        self.assertEqual(signs_to_mehraban("TOOTH"), "\u0639")
+        self.assertEqual(signs_to_mehraban("WAW-NUN-AYIN-RESH"), "\u0631")
+        self.assertEqual(signs_to_mehraban("TOOTH WAW-NUN-AYIN-RESH"),
+                         "\u0639 \u0631")
+        self.assertEqual(signs_to_mehraban("TOOTH+WAW-NUN-AYIN-RESH"),
+                         "\u0639\u0631")
+        unknown: list = []
+        self.assertEqual(signs_to_mehraban("LIGATURE-X2", unknown), "?")
+        self.assertEqual(unknown, ["LIGATURE-X2"])
+
+    def test_signs_flag_end_to_end(self):
+        """(d) --from-signs through the CLI."""
+        proc = run([sys.executable, UNIFIED, "--from-signs", "-"],
+                   input_text="TOOTH WAW-NUN-AYIN-RESH")
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        self.assertEqual(proc.stdout.decode("utf-8"), "\u0639 \u0631")
+
+    def test_c_gap_is_recorded_not_fixed(self):
+        """(e) č -> '?' (ASCII U+003F); --strict exits 1. Gap, not a fix."""
+        proc = run([sys.executable, UNIFIED, "-", "--mode", "translit"],
+                   input_text="č")
+        self.assertEqual(proc.returncode, 0)
+        out = proc.stdout.decode("utf-8")
+        self.assertEqual(out, "?")
+        self.assertEqual([hex(ord(c)) for c in out if c == "?"], ["0x3f"])
+        strict = run([sys.executable, UNIFIED, "-", "--mode", "translit",
+                      "--strict"], input_text="č")
+        self.assertEqual(strict.returncode, 1)
+
+    def test_validate_pahgen_stats(self):
+        """(f) PahGen: 50 sentences, 45 clean, 8 gaps, all č."""
+        proc = run([sys.executable, VALIDATE])
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        out = proc.stdout.decode("utf-8")
+        self.assertIn("45/50 clean (90.0%)", out)
+        self.assertIn("8 gap(s) total", out)
+        self.assertIn("'č': 8", out)
+
+    def test_ml_smoke(self):
+        """(g) --ml rewrites one transcription word and still converts."""
+        if not ML_CHECKPOINT.is_file():
+            self.skipTest("E2 checkpoint missing")
+        proc = run([sys.executable, UNIFIED, "-", "--mode", "auto", "--ml"],
+                   input_text="kār")
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        out = proc.stdout.decode("utf-8")
+        self.assertNotIn("?", out)
+        self.assertNotRegex(out, r"[A-Za-z]")
+
+    def test_tokenize(self):
+        """(h) --tokenize prints integer token IDs."""
+        if not TOKENIZER_MODEL.is_file():
+            self.skipTest("tokenizer model missing")
+        proc = run([sys.executable, UNIFIED, "-", "--tokenize"],
+                   input_text="drwd")
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode())
+        ids = proc.stdout.decode("utf-8").strip().split()
+        self.assertTrue(ids, "no token IDs printed")
+        self.assertTrue(all(i.lstrip("-").isdigit() for i in ids), ids)
+        self.assertEqual(ids, ["103", "3956", "3945"])
+
+
+if __name__ == "__main__":
+    unittest.main()
