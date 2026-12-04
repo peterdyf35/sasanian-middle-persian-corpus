@@ -1,0 +1,15 @@
+{
+ "n": 6838,
+ "base_exact1": 0.4099151798771571,
+ "lm_exact1": 0.4398947060544019,
+ "top5": 0.5558642878034513,
+ "seen_n": 6324,
+ "seen_base": 0.44323213156230234,
+ "seen_lm": 0.4756483238456673,
+ "unseen_n": 514,
+ "unseen_base": 0.0,
+ "unseen_lm": 0.0,
+ "changed": 2358,
+ "changed_right": 387,
+ "changed_wrong": 182
+}

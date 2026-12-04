@@ -1,0 +1,517 @@
+{
+ "best": {
+  "order": 3,
+  "discount": 0.5,
+  "beta": 0.5,
+  "residual": true,
+  "dev_lm_exact1": 0.4505613908004346,
+  "dev_base_exact1": 0.4241216950380297,
+  "oracle_top10": 0.6312930097790656
+ },
+ "grid": [
+  {
+   "acc": 0.4505613908004346,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.5,
+   "residual": true
+  },
+  {
+   "acc": 0.4454907642158638,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.3,
+   "residual": true
+  },
+  {
+   "acc": 0.44476638898949655,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.3,
+   "residual": true
+  },
+  {
+   "acc": 0.44331763853676204,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.5,
+   "residual": true
+  },
+  {
+   "acc": 0.440420137631293,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.2,
+   "residual": true
+  },
+  {
+   "acc": 0.43969576240492575,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.3,
+   "residual": true
+  },
+  {
+   "acc": 0.437522636725824,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.5,
+   "residual": true
+  },
+  {
+   "acc": 0.437522636725824,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.5,
+   "residual": true
+  },
+  {
+   "acc": 0.43716044911264035,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.2,
+   "residual": true
+  },
+  {
+   "acc": 0.4364360738862731,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.3,
+   "residual": true
+  },
+  {
+   "acc": 0.4328141977544368,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 1.0,
+   "residual": true
+  },
+  {
+   "acc": 0.4324520101412532,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.1,
+   "residual": true
+  },
+  {
+   "acc": 0.43208982252806954,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.1,
+   "residual": true
+  },
+  {
+   "acc": 0.4313654473017023,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.2,
+   "residual": true
+  },
+  {
+   "acc": 0.43064107207533503,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.1,
+   "residual": true
+  },
+  {
+   "acc": 0.4291923216226005,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.1,
+   "residual": true
+  },
+  {
+   "acc": 0.4291923216226005,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.2,
+   "residual": true
+  },
+  {
+   "acc": 0.42846794639623326,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 1.0,
+   "residual": true
+  },
+  {
+   "acc": 0.4241216950380297,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.0,
+   "residual": false
+  },
+  {
+   "acc": 0.4241216950380297,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.0,
+   "residual": false
+  },
+  {
+   "acc": 0.4241216950380297,
+   "order": 2,
+   "discount": 0.75,
+   "beta": 0.0,
+   "residual": false
+  },
+  {
+   "acc": 0.4241216950380297,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.0,
+   "residual": false
+  },
+  {
+   "acc": 0.4241216950380297,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.0,
+   "residual": false
+  },
+  {
+   "acc": 0.4241216950380297,
+   "order": 3,
+   "discount": 0.75,
+   "beta": 0.0,
+   "residual": false
+  },
+  {
+   "acc": 0.42339731981166245,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.05,
+   "residual": false
+  },
+  {
+   "acc": 0.42339731981166245,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.1,
+   "residual": false
+  },
+  {
+   "acc": 0.42339731981166245,
+   "order": 3,
+   "discount": 0.75,
+   "beta": 0.05,
+   "residual": false
+  },
+  {
+   "acc": 0.4226729445852952,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.05,
+   "residual": false
+  },
+  {
+   "acc": 0.4226729445852952,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.2,
+   "residual": false
+  },
+  {
+   "acc": 0.4226729445852952,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.3,
+   "residual": false
+  },
+  {
+   "acc": 0.42231075697211157,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.15,
+   "residual": false
+  },
+  {
+   "acc": 0.42231075697211157,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.05,
+   "residual": false
+  },
+  {
+   "acc": 0.42194856935892794,
+   "order": 2,
+   "discount": 0.75,
+   "beta": 0.05,
+   "residual": false
+  },
+  {
+   "acc": 0.4215863817457443,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.05,
+   "residual": false
+  },
+  {
+   "acc": 0.4204998189061934,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.1,
+   "residual": false
+  },
+  {
+   "acc": 0.41941325606664254,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.15,
+   "residual": false
+  },
+  {
+   "acc": 0.41941325606664254,
+   "order": 3,
+   "discount": 0.75,
+   "beta": 0.1,
+   "residual": false
+  },
+  {
+   "acc": 0.41832669322709165,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.3,
+   "residual": false
+  },
+  {
+   "acc": 0.41832669322709165,
+   "order": 3,
+   "discount": 0.75,
+   "beta": 0.15,
+   "residual": false
+  },
+  {
+   "acc": 0.4176023180007244,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.1,
+   "residual": false
+  },
+  {
+   "acc": 0.41724013038754076,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.1,
+   "residual": false
+  },
+  {
+   "acc": 0.41724013038754076,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.2,
+   "residual": false
+  },
+  {
+   "acc": 0.41687794277435714,
+   "order": 2,
+   "discount": 0.75,
+   "beta": 0.1,
+   "residual": false
+  },
+  {
+   "acc": 0.4161535675479899,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 0.5,
+   "residual": false
+  },
+  {
+   "acc": 0.4161535675479899,
+   "order": 3,
+   "discount": 0.75,
+   "beta": 0.3,
+   "residual": false
+  },
+  {
+   "acc": 0.415067004708439,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 0.5,
+   "residual": false
+  },
+  {
+   "acc": 0.415067004708439,
+   "order": 3,
+   "discount": 0.75,
+   "beta": 0.2,
+   "residual": false
+  },
+  {
+   "acc": 0.4139804418688881,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.15,
+   "residual": false
+  },
+  {
+   "acc": 0.4128938790293372,
+   "order": 2,
+   "discount": 0.75,
+   "beta": 0.15,
+   "residual": false
+  },
+  {
+   "acc": 0.4114451285766027,
+   "order": 3,
+   "discount": 0.75,
+   "beta": 0.5,
+   "residual": false
+  },
+  {
+   "acc": 0.4110829409634191,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.2,
+   "residual": false
+  },
+  {
+   "acc": 0.4099963781238682,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.15,
+   "residual": false
+  },
+  {
+   "acc": 0.4085476276711337,
+   "order": 2,
+   "discount": 0.75,
+   "beta": 0.2,
+   "residual": false
+  },
+  {
+   "acc": 0.40818544005795004,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.2,
+   "residual": false
+  },
+  {
+   "acc": 0.4078232524447664,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.3,
+   "residual": false
+  },
+  {
+   "acc": 0.4074610648315828,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.5,
+   "residual": false
+  },
+  {
+   "acc": 0.40709887721839916,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 0.3,
+   "residual": false
+  },
+  {
+   "acc": 0.4045635639261137,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 1.0,
+   "residual": true
+  },
+  {
+   "acc": 0.40239043824701193,
+   "order": 2,
+   "discount": 0.75,
+   "beta": 0.3,
+   "residual": false
+  },
+  {
+   "acc": 0.39913074972835927,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 0.5,
+   "residual": false
+  },
+  {
+   "acc": 0.39876856211517564,
+   "order": 2,
+   "discount": 0.75,
+   "beta": 0.5,
+   "residual": false
+  },
+  {
+   "acc": 0.3929735603042376,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 1.0,
+   "residual": false
+  },
+  {
+   "acc": 0.39116262223831944,
+   "order": 3,
+   "discount": 0.75,
+   "beta": 1.0,
+   "residual": false
+  },
+  {
+   "acc": 0.3908004346251358,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 1.0,
+   "residual": true
+  },
+  {
+   "acc": 0.38355668236146323,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 1.0,
+   "residual": false
+  },
+  {
+   "acc": 0.3821079319087287,
+   "order": 2,
+   "discount": 0.75,
+   "beta": 1.0,
+   "residual": false
+  },
+  {
+   "acc": 0.38029699384281057,
+   "order": 2,
+   "discount": 0.5,
+   "beta": 2.0,
+   "residual": true
+  },
+  {
+   "acc": 0.3792104310032597,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 1.0,
+   "residual": false
+  },
+  {
+   "acc": 0.3542194856935893,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 1.0,
+   "residual": false
+  },
+  {
+   "acc": 0.34987323433538575,
+   "order": 3,
+   "discount": 0.5,
+   "beta": 2.0,
+   "residual": true
+  },
+  {
+   "acc": 0.33936979355306046,
+   "order": 2,
+   "discount": 0.1,
+   "beta": 2.0,
+   "residual": true
+  },
+  {
+   "acc": 0.31293009779065556,
+   "order": 3,
+   "discount": 0.1,
+   "beta": 2.0,
+   "residual": true
+  }
+ ]
+}
