@@ -24,6 +24,16 @@ and what would actually fix them). The +2.2pp decoder gain comes from a
 different, larger class of words — the vowel-initial words the soft EM
 learned — not from nām/šāh-type words.
 
+**Clarification — what the +2.2pp is (added in the regression check,
+`REGRESSION-REPORT.md` §1.6).** The +2.2pp is the *decoder-only* gain at
+λ=0.25 on test: v3 43.21% vs v2 40.99% (43.21 − 40.99 = 2.22pp;
+`lm_eval_v3.json`, `test_lam0.25.base_exact1` = 0.43214). It is **not** the
+headline gain. The headline combined-system gain is **+3.41pp**: v3+LM
+47.40% vs v2+LM 43.99% (λ=0.5, β=0.5). Decoder-only at λ=0.5 is +1.45pp
+(42.44% vs 40.99%). Note the λ=0.25 comparison pits v3-at-λ=0.25 against
+v2-at-λ=0.5 (v2 was never run at λ=0.25 on test); the like-for-like dev
+figure is +3.48pp (45.71% vs 42.23%).
+
 ## 1. Method and initializations tried
 
 **The v2 failure mode (diagnosed before retraining).** The v2 EM is hard

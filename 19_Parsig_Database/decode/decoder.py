@@ -7,15 +7,17 @@ lexicon.
 
 Scoring: for each candidate word, the score is the max over monotonic
 alignments of the pair-HMM score from the decode step (emission probs from
-``codepoint_map.json`` + fixed skip probs), plus a unigram prior::
+``codepoint_map_v3.json`` (frozen main map; v2 kept in ``codepoint_map.json``)
++ fixed skip probs), plus a unigram prior::
 
     score(word) = max_align [ sum log P(signs | word) ] + lam * log P(word)
 
 The max-alignment search is a beam search over a trie of the lexicon, so all
 candidates are scored in one pass (no per-candidate Viterbi).
 
-Emission table: built from the committed ``codepoint_map.json`` (top-5 chars
-per (codepoint, position) key). Characters outside a key's top-5 get a
+Emission table: built from the committed ``codepoint_map_v3.json`` (frozen
+main map since 2026-12-05; v2 kept in ``codepoint_map.json`` as fallback)
+(top-5 chars per (codepoint, position) key). Characters outside a key's top-5 get a
 Dirichlet-style floor 0.5 / (n_alignments + 0.5 * A), A = alphabet size, and
 each row is renormalised. Keys never seen in training fall back to another
 position of the same codepoint, then to uniform.
@@ -42,7 +44,7 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_MAP = HERE / "codepoint_map.json"
+DEFAULT_MAP = HERE / "codepoint_map_v3.json"  # frozen main map (2026-12-05); v2 kept in codepoint_map.json
 DEFAULT_LEXICON = HERE / "lexicon_train.json"
 
 SHORT_VOW = set("aeiouə")
