@@ -1,0 +1,886 @@
+[
+ {
+  "Code": "152001000",
+  "Sequence": 0,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "^ ثآ‌سصل‌فقثآ‌ا‌ : ضل‌ثآ‌غی‌ا‌ سثآ‌ا‌ئ ا‌ ثآ‌ا‌ع سثآ‌ا‌ئ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "abar gumēzišn ī spēnāg-mēnōg ud gannāg-mēnōg. (Anklesaria, 1964, p. 1)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "دربارۀ آمیزش سپندمینو (= اورمزد) و گناگ‌مینو (= اهریمن). (راشدمحصل، 1385، ص 33)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Sur l’état de mélange du Bon Esprit et du Mauvais Esprit (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001001",
+  "Sequence": 1,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "غآ‌ه‌ت‌ا‌ فل‌ا‌ا‌ صقآ‌ا‌ غآ‌ثآ‌ا‌ فل‌صت‌غی‌ عط جا‌فقثآ‌ا‌صقث خل‌فل‌ج ا‌ ت‌غجظ‌صقث خل‌ئج خل‌فقفقثآ‌ا‌ سخقثآ‌ی‌ا‌ : ی‌ا‌غ ثب ا‌ا‌فقفـت‌ی‌صقث صقثآ‌ا‌ا‌ت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "hād pad dēn ōwōn paydāg kū: rōšnīh azabar ud tārīkīh azēr, u-šān mayānag ī har dō wišādagīh būd. (Anklesaria, 1964, pp. 1-2)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پس در دین چنان پیدا است (= تصریح شده است) که روشنی بالا و تاریکی زیر و میانۀ هر دوشان گشادگی (= فضای باز) بود. (راشدمحصل، 1385، ص 33)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Il est ainsi révélé dans la Religion que la lumière (était) au-dessus et la ténèbre au-dessous, et entre les deux il y avait un espace ouvert. (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": "یادداشت: «پس» برگردان hād است (در اوستایی āat به معنی «پس، آنگاه») که در آغاز یک بخش از کتاب و یا شروع مطلبی می‌آید. (← راشدمحصل، 1385، ص 267)"
+ },
+ {
+  "Code": "152001002",
+  "Sequence": 2,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "غآغآسغ % جا‌فقثآ‌ا‌صقث @ % ت‌غجظ‌صقث ا‌ غآغآسغ [ه]‌ غصت‌ا‌صقث : @ س‌ت‌ا‌ا‌چ‌ ا# فل‌ت‌ی‌غج غی‌غصق @ ه‌ غصت‌ا‌صقث جا‌فقثآ‌ا‌صقث : غآغآسغ جغ غی‌غصق صقثآ‌ا‌ا‌ت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ohrmazd andar rōšnīh, ahreman andar tārīkīh, ud ohrmazd [az] astīh [ī] ahreman, madan-iz ō pahikār āgāh. ahreman, az astīh, rōšnīh [ī] ohrmazd nē āgāh būd. (Anklesaria, 1964, p. 2) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اورمزد در روشنی، اهریمن در تاریکی [بود] و اورمزد از هستی (= وجود) اهریمن [و] نیز آمدن [او] به پیکار آگاه بود. اهریمن از هستی [و] روشنی اورمزد آگاه نبود. (راشدمحصل، 1385، ص 33) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Ohrmazd (se trouvait) dans la lumière, Ahreman dans la ténèbre, et Ohrmazd connaissait l’existence d’Ahreman et (savait) aussi qu’il viendrait (le) combattre, (mais) Ahreman ne connaissait pas I’existence de la lumière et d’Ohrmazd. (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": "یادداشت: astīh را راشدمحصل (1385، ص 163) hastīh آوانویسی کرده است. "
+ },
+ {
+  "Code": "152001003",
+  "Sequence": 3,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "خقثجه‌ا‌ % ت‌م ت‌غجظ‌صقث ا# فل‌جا‌ا‌ت‌ا‌ا‌ ی‌ا‌ضت‌غآ‌ غشع ضقفت‌ا‌ا‌ت‌ا‌ : غآ‌صـل‌فقثآ‌ظ جغجغ ا# ^ صـت‌ا‌ا‌ت‌ا‌ خل‌فقث ت‌ع‌ب : جا‌فقثآ‌ا‌صقث فل‌ا‌خل‌ غئصت‌ا‌ا‌ت‌ا‌ ا‌ ثآ‌صت‌ا‌ ثآ‌خقثجصقث : غآ‌ب‌فقث جع ت‌ا‌غفقثصت‌ا‌ عط غآ‌ب‌فقث صقثمت‌ا‌ا‌صت‌ خل‌فقث غم‌ غآ‌ثآ‌ا‌غ فل‌ت‌فقث % ی‌غشی‌ا‌غجصقثصت‌ا‌ چ‌صقآ‌ا‌ فل‌ا‌ا‌چ‌ ت‌غجغآ‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ahreman andar tom, tārīkīh ō *frōd kustān hamē raft. ī handāzišnīg ul ō abar āmad. u-š *tēx ī rōšnīh frāz dīd ud ǰud-gōhrīh ī awiš rāy, tuxšīd kū awiš rasēd, u-š ham-ōwōn *pad-iš andar kāmgārīhēd čiyōn pad-iz tārān. (Anklesaria, 1964, p. 2) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اهریمن در تیرگی [و] تاریکی به فروسوی‌ها (= سمت پایین؛ قعر) همی رفت. برای حمله، به سوی بالا آمد و تیغ (= پرتو، شعاع) روشنی را فراز دید، به‌سبب جداگوهری (= تضاد ذاتی، ناهم‌نژادی) با او، کوشید که بدو رسد و همان‌گونه بر او پیروز شود که بر تاران (= آفریدگان اهریمنی) نیز [پیروز شده بود]. (راشدمحصل، 1385، ص 33) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Ahreman vivait dans les ténèbres, dans les régions inférieures, alors il monta, par hasard, vers les régions supérieures, et il vit un rayon de lumière; et en raison de la différence de nature par rapport à la sienne, il s’efforça de l’atteindre, et d’avoir le pouvoir sur elle de la même façon que sur les ténèbres. (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": "یادداشت: راشدمحصل (1385، ص 33) handāzišnīg را در متن «حمله» و در واژه‌نامه «آماده کردن» معنی کرده است، شاید به این معنی: «... همی رفت، و [با] آمادگی به سوی بالا بر آمد». شاید این واژه به معنی «به همان قیاس، به همان ترتیب» است: «... به فرودست‌ها رفت، به همان ترتیب بالا آمد ....»"
+ },
+ {
+  "Code": "152001004",
+  "Sequence": 4,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "غمت‌ فل‌ا‌خل‌ ا# ا‌ثه‌ا‌ئ س‌ت‌ا‌ غآغآسغ جغآ‌غج صقثفقفت‌ا‌ا‌ : @ ه‌ ا‌فل‌فقثه‌ ا‌فقفت‌ا‌ جع فل‌ا‌خل‌ ا# غشجغآ‌صقث س‌ت‌ا‌ خل‌فقث فل‌ا‌ا‌ خل‌صل‌ی‌ا‌ ثآ‌ب‌فقثآ‌ا‌ [:] صقفت‌ظ‌ا‌ ضت‌نت‌ی‌ا‌ ی‌ا‌ت‌ا‌ خل‌فقث جغآ‌غج ا# ت‌ا‌م جشصت‌ا‌ا‌ت‌ا‌ فل‌غئئفل‌غآ‌صقث ه‌ ئجا‌چ‌ا‌ جع سثآ‌ا‌ئصـقث % غآ‌ ب‌جئضت‌ا‌ سثآ‌ا‌ئ : غضقمقثآ‌ سصقث ثشظ‌ا‌ سصقث غآ‌جا‌ج ثآ‌ضل‌ا‌ئ غآ‌فقثآ‌ت‌غ ا‌ خت‌غفقث ب‌جصـقآ‌صت‌ا‌ خل‌فقث ع‌جط فقثآ‌ت‌ا‌ جغآ‌غج صقثفقفت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ka frāz ō wimand mad, ohrmazd, abāz-dāštan ī ahreman az xwēš *šahr rāy, frāz ō ham-rānīh mad, u-š pad abēzag gōwišn [ī] yazadīg stardag kard, u-š abāz ō tom abgand. pāsbānīh az druz rāy, mēnōgīhā andar ō *bālist mēnōg [ī] asmān, āb, zamīg, <āb> urwar, gōspand, mardōm ud ātaxš brēhēnīd. u-š se-hazār sāl abāz dāšt. (Anklesaria, 1964, p. 2-3) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "هنگامی که به مرز فراز آمد، اورمزد برای باز داشتن اهریمن از شهر (= کشور) خویش، برای نبرد فراز آمد، و او را به گفتار ویژه (= پاک) ایزدی بیهوش کرد و دوباره او را به تیرگی افکند. برای نگهداری [آفرینش] از دروغ (= اهریمن) در بالا، به مینوی (= به حالت غیر مادی)، آسمان، آب، زمین، گیاه، گوسپند، مردم، و آتش را آفرید و سه هزار سال [به همان‌گونه] نگاه داشت. (راشدمحصل، 1385، ص 34) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Quand il arriva à la limite, Ohrmazd, en vue de repousser Ahreman de son propre royaume, se présenta à la bataille, et par une parole pure et divine, il le confondit et le rejeta dans la ténèbre. En vue de se protéger de la Druz, il créa dans l’état mēnōg au (lieu) le plus élevé, le mēnōg du ciel, de l’eau, de la terre, des plantes, du bétail, de l’homme et du feu, et il (les) conserva pendant trois mille ans. (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": "یادداشت: شاید abāz dāšt را باید «باز داشت، دور نگه داشت»، یعنی «[اهریمن را از آفرینش مینوی] دور نگه داشت» باید معنی کرد. در یکی از نسخه‌های گزیده‌های زادسپرم (ک35) abāz نیامده است، شاید ترجمۀ حاضر بر اساس آن نسخه باشد (← راشدمحصل، 1385، ص 268). "
+ },
+ {
+  "Code": "152001005",
+  "Sequence": 5,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "@چ‌ % ت‌ا‌م خل‌گغج غشع غجغضت‌ا‌ فل‌ا‌ا‌ ئئج : عجط فقثآ‌ت‌ا‌ جغآ‌غج ا# ا‌ثه‌ا‌ئ صـت‌ا‌ا‌ت‌ا‌ فل‌ت‌ئضت‌خت‌ا‌ ا‌ ئجغصت‌ا‌ عط سغصت‌ا‌ا‌م جی‌ سغصت‌ا‌ا‌م صقثمقثآ‌ : جی‌ جع صقثم صقثب‌ا‌ا‌ت‌ا‌ [:] سثآ‌ا‌ع [:] جی‌ ه‌ا‌ ضل‌ثآ‌غی سثآ‌ا‌ئ غآ‌ه‌ثب‌ غجا‌ئئفل‌ا‌ فل‌ا‌ا‌ ة‌ ب‌ا‌غ سجا‌چ‌ثآ‌م/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ahreman-iz andar tom abzār hamē ārāst. pad sar ī se-hazār sāl abāz ō wimand āmad, padistād ud *drāyīd kū: zanēm tō, zanēm dāmān ī tō rāy, dām-dād [ī] mēnōgīg [ī] tō kē spenāg-mēnōg hē, harwisp pad ān be murnǰēnēm. (Anklesaria, 1964, p. 3) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اهریمن نیز در تیرگی، ابزار (= نیرو) آراست. در سر (= پایان) سه هزار سال دوباره به مرز آمد، تهدید کرد و گفت که: «تو را بکشم، آفریدگان تو را نابود کنم، آفرینش مینوی تو را، که سپندمینویی، همه را با آن [نیرو] نابود کنم». (راشدمحصل، 1385، ص 34) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Ahreman aussi préparait dans la ténèbre des moyens. À la fin des trois mille ans, il revint à la limite, et menaça en disant: «Je te frapperai, je frapperai tes créatures, les créatures que tu as créées dans l’état mēnōg, toi qui es le Bon Esprit, je détruirai tout avec cela». (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001006",
+  "Sequence": 6,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "غآغآسغ فل‌غضقثآ‌ا‌ثآ‌صت‌ا‌ عط جغ ئجا‌چ‌ا‌ غجا‌ئئفل‌ا ‌ی‌ا‌ت‌غج غآ‌ه‌ثب‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ohrmazd passoxēnīd kū: nē druz harwisp-kardār hē. (Anklesaria, 1964, p. 3)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اورمزد پاسخ داد: «ای دروغ! همه‌کردار (= بر هر کار توانا) نیستی». (راشدمحصل، 1385، ص 34) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Ohrmazd répondit: «Non, ô Druz, tu n’es pas tout-puissant!». (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001007",
+  "Sequence": 7,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "ت‌ا‌ئ @ فل‌ت‌ئضت‌خت‌ا‌ عط ب‌ا‌غ خـل‌ثم غجا‌ئئفل‌ا‌ خقثآ‌ : غضت‌غآ‌ه‌ا‌ئ ا# خقآ‌ضت‌صقث : جی‌ ثآ‌ضت‌صقث : ج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "did ahreman padistād kū: be hāzēm harwisp axw ī astōmand ō adōstīh ī tō, dōstīh ī man. (Anklesaria, 1964, p. 3) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اهریمن دوباره تهدید کرد که: «همه جهان مادی را بر دوستی خودم [و] دشمنی تو برانگیزم!». (راشدمحصل، 1385، ص 34) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "De nouveau Ahreman (le) menaça : «Je pousserai tout être osseux à te haïr et à m’aimer». (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001008",
+  "Sequence": 8,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "غآغآسغ فل‌ا‌ا‌ سثآ‌ا‌ئ غنت‌صقث غئصت‌ا‌ا‌ت‌ا‌ عط ة‌چ‌ ظ @ فل‌ت‌ئضت‌خت‌ا‌ ت‌ا‌ب‌غآ‌ظ فل‌ا‌ا‌ ی‌ا‌ت‌ا‌ خت‌ جغ ب‌نقآ‌غآ‌ه‌ئ گمقثآ‌ی‌ا‌ : ی‌ا‌غفقثفقثآ‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ohrmazd pad mēnōg-xradīh dīd kū ān-iz *ī ahreman padistād tuwānīg pad kardan agar nē brīnōmand zamānag ī kōxšišn. (Anklesaria, 1964, p. 3-4) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اورمزد با خرد مینوی دید که: اگر زمان ستیز بریده (= مشخص، تعیین‌شده) نباشد، اهریمن بر انجام دادن آن تهدید کرد، توانا است». (راشدمحصل، 1385، ص 34) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Ohrmazd dans (sa) sagesse ménogienne vit que Ahreman était capable de faire cela même qu’il avait menacé (d’accomplir), si le temps du combat n’était pas limité. (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001009",
+  "Sequence": 9,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "خل‌فقث ب‌ا‌غ خل‌فقث ا‌ثآ‌غ ب‌ا‌غ ا# غصقب‌غجصقث ب‌ا‌صقثآ‌ا‌ضت‌ا‌ سه‌فقث غئصت‌ا‌ا‌ت‌ا‌ عط @ فل‌ا‌ا‌ سخقثآ‌چ‌ظصقث : غصل‌ا‌ جا‌فقثآ‌ا‌صقث ^ جغ ظ‌ا‌ثه‌ا‌صت‌ گمقثآ‌ غصت‌ا‌ ی‌ا‌غ ثب‌غآ‌ فل‌ا‌ غشغصقب‌غجصقث جغضت‌ا‌ جغصقآ‌صت‌غجصقث غآ‌ب‌فقث ا‌خـل‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "u-š <bē az-iš> zamān be ō ayārīh xwāst, čē-š dīd kū ahreman pad mayānǰīgīh ī ēč rōšnīh abar nē ēstēd. zamān ast har dōān. *pad ham-ayārīh, rāst-rāyēnīdārīh, awiš niyāz. (Anklesaria, 1964, p. 4) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پس زمان را به یاری خواست، چه دید که اهریمن با میانجیگری هیچ روشنی برنایستد (= هم‌داستان نباشد). زمان [برای] هر دو است. [و] در همیاری و راست رایانیدن (= رهبری درست) بدو نیاز است. (راشدمحصل، 1385، ص 34) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "En conséquence il appela à l’aide le Temps, car il voyait qu’Ahreman ne serait d’accord avec le jugement d’aucun luminaire. Le temps est pour les deux (parties) et il est nécessaire pour la coopération et un equitable arrangement, (Gignoux and Tafazzoli, 1993, p. 31)"
+   }
+  ],
+  "Note": "یادداشت: آنکلساریا و راشدمحصل عبارت bē az-iš را حذف کرده‌اند.ژینییو-تفضلی واژۀ rōšnīh را به‌صورت rōšnān تصحیح کرده‌اند."
+ },
+ {
+  "Code": "152001010",
+  "Sequence": 10,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "خل‌فقث فل‌ا‌ا‌ غب گمقثآ‌ اخقآا‌‌ت‌ا‌ : ی‌ا‌غ گمقثآ‌ب غب خل‌غجی‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "u-š pad se zamān kard, ī har zaman-ē se hazārag. (Anklesaria, 1964, p. 4) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "طول نبرد را به سه زمان (= دوره) [بخش] کرد که هر زمانی سه هزاره است. (راشدمحصل، 1385، ص 34) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "et (Ohrmazd) le divisa en trois périodes, chaque période (étant) de trois millénaires. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": "یادداشت: [طول نبرد را] در متن پهلوی نیامده است."
+ },
+ {
+  "Code": "152001011",
+  "Sequence": 11,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "@ ^ ظ‌ا‌ثه‌ا‌خت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ahreman abar ēstād. (Anklesaria, 1964, p. 4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اهریمن بر ایستاد (= همداستان شد). (راشدمحصل، 1385، ص 34) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Ahreman fut d’accord. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001012",
+  "Sequence": 12,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "غآغآسغ غئصت‌ا‌ا‌ت‌ا‌ عط غمت‌ @ فل‌جا‌ضت‌ی‌ا‌ ی‌ا‌ت‌ا‌ا‌ جغ فقفقثصت‌ غشع غمت‌ ب‌ا‌صقثآ‌ا‌صت‌ جغآ‌غج ا# ا‌فل‌فقثه‌ ب‌ا‌صقثآ‌ا‌ضت‌ا‌ : ت‌غجظ‌صقث ا‌گجا‌ا‌صت‌ا‌ خل‌گغج ا‌ئفقث غجغصقثصت‌ا‌ غفل‌نل‌غم فل‌ت‌ی‌غج صقثآ‌ا‌ا‌صت‌ خل‌فقث خقث# ه‌ گمقثآ‌ اخقآا‌ت‌ا‌ خقثآ‌ا‌ج فل‌ا‌خل‌ ئئجا‌ت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ohrmazd dīd kū: ka ahreman parwastag kardan nē šāyēd, hamē ka xwāhēd abāz ō xwēš *buništ ī tārīkīh šawēd; abzār wēš *ārāyēd, afrazām pahikār bawēd; u-š pas az zamān kardan ahunawar frāz srūd. (Anklesaria, 1964, p. 4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اورمزد دید که: اگر محصور کردن اهریمن را نتواند، همین که خواهد، باز به جایگاه خود که تاریکی است، رود، نیروی بیشتر آراید و پیکار بی‌فرجام باشد؛ پس از زمان کردن (= وقت تعیین کردن) اهونور را خواند. (راشدمحصل، 1385، ص 34)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Ohrmazd vit que, puisqu’il n’était pas possible d’encercler Ahreman, (car) chaque fois qu’il (le) voudrait, il retournerait à son fond ténébreux, beaucoup de moyens seraient préparés et que le combat serait sans fin; alors après avoir fixé le temps, il récita l’Ahunawar. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001013",
+  "Sequence": 13,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "خل‌فقث فل‌ا‌ا‌ خقآ‌ا‌ا‌ج غب خقآ‌ثآ‌ی‌ا‌ غآ‌ب‌فقث ا‌ه‌ت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "u-š pad *ahunawar se ēwēnag awiš nimūd. (Anklesaria, 1964, p. 4) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و با اهونور سه ویژگی را بدو (= اهریمن) نمود (= نشان داد). (راشدمحصل، 1385، ص 34): "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Et par l’Ahunawar il lui fut montré trois sones (de choses). (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001014",
+  "Sequence": 14,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "فل‌نت‌ا‌م عط ی‌ا‌غ ه‌ثآم ة‌ فل‌جغجا‌ا‌ا‌ : غآغآسغ ی‌غم/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "fradom kū: har tis ān frārōn ī ohrmazd kām. (Anklesaria, 1964, p. 4) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "نخست که: هر آن چیز نیک است که خواست اورمزد است. (راشدمحصل، 1385، ص 34) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Premièrement, que tout ce qui est bien est la volonté d’Ohrmazd. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001015",
+  "Sequence": 15,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "ه‌ ثآ‌م فل‌صت‌غی‌ا‌ عط غمت‌ ة‌ فل‌جغجا‌ا‌ا‌ : غآغآسغ ی‌غم فل‌صت‌غی‌ا‌ عط ه‌ثآم غصت‌ا‌ : جغ % ی‌غم : غآغآسغ خل‌غج ة‌ ه‌ا‌ ب‌ا‌صقثئصقثصت‌ا‌ [:] ا‌ا‌ع : ثآ‌صت‌ ثآ‌خقثج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "az ēn paydāg kū ka ān frārōn ī ohrmazd kām, paydāg kū tis ast ī nē andar kām ī ohrmazd, ačār ān *az *buništ [ī] *way ī ǰud-gōhr. (Anklesaria, 1964, p. 4-5) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "از این پیدا است که چیز[ی] هست که خواست اورمزد نیست و ناچار آن از اصل «وای بدگوهر» است. (راشدمحصل، 1385، ص 34-35) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "De ceci il est clair que si le bien est la volonté d’Ohrmazd, il est clair qu’il y a une chose qui n’est pas selon la volonté d’Ohrmazd, inévitablement celle-ci (vient) d’un principe d’une substance différente. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": "یادداشت: عبارت ka ān frārōn ī ohrmazd kām در ابتدای این بند، در ترجمه راشد محصل نیست، شاید این عبارت تکرار بخشی از بند پیشین باشد. ژینیو-تفضلی عبارت آخر این بند را چنین ترجمه کرده‌اند: «... ناچار از اصلی دیگر است» (راشدمحصل، 1385، ص 113). شاید بتوان این بند را چنین ترجمه کرد: از این پیدا است که اگر آن [چیز] نیک [است] که خواست اورمزد است، آشکار [است] که چیز[ی] است که در خواست اورمزد نه[است]، ناچار آن از اصل «وای بدگوهر» [است]. "
+ },
+ {
+  "Code": "152001016",
+  "Sequence": 16,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "صت‌ظ‌ج ثآ‌ه‌ عط ه‌ا‌ ة‌ اخقآا‌%‌ : غآغآسغ ی‌غم خقث سگئ فل‌خت‌صقثفقثآ‌ا‌ غآ‌ئفقثظ اجه‌ ه‌ا‌ جغ ة‌ اخقآا%‌ ه‌ا‌ غآغآسغ ی‌غم خل‌فقث فل‌ا‌غج فل‌خت‌فل‌جغصق ا‌فل‌فقثه/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "dudīgar ēn kū kē ān kunēd ī ohrmazd kām, ā-š mizd pādāšn xwēšīg. ōy kē nē ān kunēd kē ohrmazd kām, u-š puhl pādifrāh xwēš. (Anklesaria, 1964, p. 5) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "دیگر اینکه: کسی که آن کند که خواست اورمزد است، آنگاه مزد و پاداش از آن او است. کسی که آن کند که خواست اورمزد نیست، از آنِ او پادافراهِ پل است. (راشدمحصل، 1385، ص 35) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Deuxièmement, (il y a) ceci que, celui qui fait la volonté d’Ohrmazd, possédera récompense et rétribution, (mais) celui qui ne fait pas la volonté d’Ohrmazd, possédera châtiment et punition. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": "یادداشت: شاید جمله دوم این بند را بتوان چنین ترجمه کرد: «...کسی که آن نکند (= انجام ندهد) که خواست اورمزد است...»"
+ },
+ {
+  "Code": "152001017",
+  "Sequence": 17,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "ه‌ ثآ‌ه‌ ا‌سغصقثصت‌ا‌ ی‌ا‌فل‌ی‌ئجغآ‌ا‌ سگئ ا‌ ا‌ا‌غصقی‌غجغآ‌ا‌ فل‌خت‌فل‌جغصق ا‌ سخت‌خقثآ‌ا‌ [:] ا‌غفقفت‌ا‌ [ا]‌ ثآ‌فقفقثآ‌ا‌ خل‌فقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "az ēn *nimāyīhēd kirbakkarān mizd ud wināhgārān pādifrāh ud mādayān ī wahišt ud dušox az-iš. (Anklesaria, 1964, p. 5) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "[و] از اینجا نموده می‌شود (= نشان داده می‌شود) [که] ثوابکاران را مزد و گناهکاران را پادافراه است و اصل بهشت و دوزخ از آن است. (راشدمحصل، 1385، ص 35) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Par là est manifestée la récompense des vertueux et la punition des pécheurs, et la raison d’être du paradis et de l’enfer, par laquelle s’explique l’aptitude à l’opposition. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001018",
+  "Sequence": 18,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "ضت‌ظ‌ج ا‌ه‌ت‌ا‌ عط غآ‌ت‌عصقث : غآغآسغ اجه‌ خل‌گغصقآ‌صت‌ : ا# ئنقآ‌فقفقثآ‌ ا‌چ‌غجصقثصت‌ فل‌صت‌ئصقثجی‌غآ‌ه‌ئصقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "sidīgar nimūd kū xwadāyīh ī ohrmazd ōy abzāyēnēd ī ō driyōšān wizārīhēd petyāragomandīh. (Anklesaria, 1964, p. 5) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "سوم نمود که خدایی اورمزد، آن کس افزاید که بلا را از درویشان دور گرداند. (راشدمحصل، 1385، ص 35) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Troisièmement, il fut montré que celui qui [donne protection] aux pauvres accroît le royaume d’Ohrmazd. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": "یادداشت: فعل wizārīhēd مجهول است ولی معلوم ترجمه شده است. راشدمحصل (1385، ص114) توضیح داده است اینگونه ساخت فعل در گزیده‌های زادسپرم دیده می‌شود. "
+ },
+ {
+  "Code": "152001019",
+  "Sequence": 19,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "گئفقث ا‌ه‌ت‌ا‌ عط غصت‌ا‌ چ‌ب‌ا‌ا‌غآ‌ ا# ا‌خـلظ چ‌ب‌ا‌ا‌غآ‌ غصقب‌غج صقثآ‌ا‌ا‌فقثآ‌ا‌ چ‌صقآ‌ا‌ غی‌غصق‌‌ صقثفقثآ‌غآ‌ ا# غآ‌غی‌غصقصقثآ‌ا‌ غه‌خت‌ا‌ا‌ ت‌ا‌ب‌غآ‌ظ ‍‌غآ‌غضت‌ی‌غآ‌ ا# ا‌خـل‌ظ‌ا ‌غآ‌غضت‌ی‌غآ‌ جخت‌صـقث صقثب‌ا‌ا‌ت‌ا‌ا‌ : ا‌فل‌فقثه‌ فل‌جخـت‌ ئضت‌ : غآغآسغ صقثمقثآ‌ا‌ خقآ‌ی‌ ا# ت‌ا‌ئ % ی‌ا‌غفقثفقثآ‌ظ‌ا‌ غنت‌ظ‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ī-š nimūd kū ast-xīrān ō niyāzīg-xīrān ayār bawišn, čiyōn āgāh-dahišnān ō *anāgāhān hammōxtan, tuwānīg-xwāstagān ō niyāzīg-xwāstagān rādīhā dādan ī *xwad frayād-dast ī ohrmazd dāmān ēk ō did andar kōxšišnīg ardīg. (Anklesaria, 1964, p. 5-6) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "یعنی نشان داد که چیزداران بی‌چیزان را یار باید بودن، هم‌چنانکه آگاهان، ناآگاهان را [باید] آموختن، توانگران، نیازمندان را [باید] به رادی بدهند که [این] خود دست کمک آفریدگان اورمزد با یکدیگر در نبرد [و] تلاش [زندگی] است. (راشدمحصل، 1385، ص 35) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Il a montré que les riches doivent aider les nécessiteux, comme les gens instruits enseigner les ignorants, ceux qui (sont) riches de biens donner généreusement à ceux qui en ont besoin, c’est-à-dire le secours des créatures d’Ohrmazd, lune à l’autre, dans une lutte énergique. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": "یادداشت: āgāh-dahišnān را  āgāh-dānišnān نیز می‌توان خواند. عبارت kōxšišnīg ardīg  را شاید بتوان «نبرد مجاهدانه» نیز معنا کرد."
+ },
+ {
+  "Code": "152001020",
+  "Sequence": 20,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "چ‌صقآ‌ا‌ فل‌جفقثی‌ا‌ت‌غجصقث فل‌ا‌ا‌ ثآ‌ه‌ غب ه‌ثآم فقفقثصت‌ا‌ صقثآ‌ا‌ا‌ت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čiyōn *frašgirdīh pad ēn se tis šāyēd būdan. (Anklesaria, 1964, p. 6): "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "چنانکه فرشگردی (= بازسازی جهان در پایان) [نیز] بدین سه چیز ممکن است که: (راشدمحصل، 1385، ص 35): "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Ainsi l’accomplissement de la Rénovation peut se faire par ces trois choses: (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": "یادداشت: املای معمول fraškardārīh به صورت frašagird-kardārīh است. "
+ },
+ {
+  "Code": "152001021",
+  "Sequence": 21,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "غصت‌ا‌ فل‌نت‌ا‌م جغضت‌ا‌ صقآ‌ا‌صقث : ب‌ا‌فل‌فقثه‌ غآ‌ضت‌ب‌غآ‌صقث : ^ ثب ب‌ا‌ا‌ئفقفت‌ی‌صقث فل‌ا‌ا‌ ة‌ جئضت‌ی‌ا‌ ب‌جخقثم عط غآغآسغ غشغی‌ فقثفل‌ئجصقث غئئجصت‌جصقث خل‌فقث ی‌غم ا‌ضل‌ا ‌فل‌جغجا‌ا‌ا‌ @ ا‌ضل‌ا‌ ئئجصت‌جصقث غفقثفل‌ئجصقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ast fradom rāst-dēnīh, ī xwad āstawānīh ī abar dō-buništagīh, pad ān ristag brahm kū ohrmazd hamāg-wehīh awattarīh, u-š kām wisp-frārōn, ahreman wisp-wattarīh awehīh. (Anklesaria, 1964, p. 6) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "نخست راست‌دینی است، که خود ایمان بر دوبنی است بدان شیوه و روش که اورمزد همه نیکی است بی‌بدی، و خواست او همه نیکی است. اهریمن همه بدی است، بدون نیکی. (راشدمحصل، 1385، ص 35)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Premièrement, la religion droite qui (est) elle-même profession de deux principes, de cette façon et manière qu’Ohrmazd (est) toute bonté et dénué de méchanceté, et sa volonté est tout bien, (tandis qu’)Ahreman (est) toute méchanceté et dénué de bonté. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001022",
+  "Sequence": 22,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "صت‌ظ‌ج غثشصت‌ا‌ : سگئ فل‌خت‌صقثفقثآ‌ا‌ : ی‌ا‌فل‌ی‌ئجغآ‌ ب‌ثم : ه‌ فل‌ا‌غج فل‌خت‌فل‌جغصق : ب‌ا‌چ‌ی‌ئجغآ‌ا‌ ت‌ا‌غفقثصت‌ا‌ : فل‌ا‌ا‌ ی‌ا‌فل‌ی‌ا‌ فل‌خقثجصـت‌ا‌ : ه‌ ا‌ا‌غصق/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "dudīgar ēmēd ī mizd, pādāšn ī kirbakkarān, bīm ī az puhl, pādifrāh [ī] bazakkarān, *tuxšišn ī pad kirbag, pahrēxtan ī az wināh. (Anklesaria, 1964, p. 6)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "دیگر امید مزد [که] پاداش ثوابکاران [و] بیم از پل که پادافراه بزه‌گران است، [و موجب] کوشیدن به ثواب و پرهیز از گناه است. (راشدمحصل، 1385، ص 35) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Deuxièmement, l’espoir de la récompense et de la rétribution chez les vertueux, la crainte du châtiment et de la punition chez les pécheurs, et l’effort vers la bonne action et l’abstention du péché. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001023",
+  "Sequence": 23,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "ضت‌ظ‌ج غشغصقب‌غجصقث صقثآ‌ا‌ا‌ت‌ا‌‌ : صقثمقثآ‌ا‌ خقآ‌ی‌ا‌ جا‌ت‌ه‌ ئ ا‌ ه‌ غشغصقب‌غجصقث غشضل‌خقثصقث ه‌ غشضل‌خقثصقث فل‌ئجا‌چ‌صقث : ^ ثآ‌فقثه‌ صقثآ‌ا‌ا‌صت‌ا‌ : ا‌فل‌فقثه‌ فل‌جفقثی‌ا‌ت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "sidīgar *ham-ayār būdan ī dāmān ēk abāg *did ud az ham-ayārīh ham-spāhīh, az ham-spāhīh pērōzīh ī abar dušman bawēd ī *xwad frašagird. (Anklesaria, 1964, p. 6) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "سوم، همیار بودن آفریدگان [با] یکدیگر است؛ و از همیاری، هم‌سپاهی (= اتفاق)؛ از هم‌سپاهی پیروزی بر دشمن باشد (= ممکن شود) که خود (= در حقیقت) فرشگرد است. (راشدمحصل، 1385، ص 35) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Troisièmement, la collaboration des créatures, les unes avec les autres, et de l’aide mutuelle (résulte) une armée conjointe, de l’armée conjointe (résulte) la victoire sur l’ennemi qui est elle-même la Rénovation. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": "یادداشت: برای معنی «باشد (= ممکن شود)« می‌توان معنی «حاصل شود» را نیز گفت. "
+ },
+ {
+  "Code": "152001024",
+  "Sequence": 24,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ ثآ‌ه‌ ثآ‌ب‌فقثآ‌ا‌ ضت‌نت‌ا‌ صقثآ‌ا‌ا‌ت‌ا‌ جغآ‌غج ا# ت‌ا‌م غآ‌فل‌ضت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad ēn gōwišn stard būd, abāz ō tom ōbast. (Anklesaria, 1964, p. 7) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "با این گفتار، [اهریمن] بیهوش شد و باز به تیرگی افتاد. (راشدمحصل، 1385، ص 35) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Par ces paroles il [Ahreman] fut confondu et retomba dans la ténèbre. (Gignoux and Tafazzoli, 1993, p. 33)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001025",
+  "Sequence": 25,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "غآغآسغ صقثم ت‌ا‌ا‌غآ‌ه‌ئصـقث ب‌ا‌غ ا# ئصت‌خقث صقثب‌ا‌ا‌ت‌ا فل‌نت‌ا‌م غضقمقثآ‌ا‌ صت‌ظ‌ج سصقث ضت‌ظ‌ج ثشظ‌ا‌ عب‌ا‌م غآ‌جا‌ج ا‌ فل‌ا‌چ‌ا‌م ثآ‌ضل‌ا‌ئ غب‌غب‌ا‌م غآ‌فقثآ‌ت‌غ ا‌ خت‌غفقث % ا‌ضل‌ا‌ صقثآ‌ا‌ا‌ت‌ا‌ فل‌نقآ‌ظ ی‌خقه‌ا‌ فل‌ا‌ا‌ غب‌غب ثآ‌خقثجی‌ا‌ : ی‌ا‌غ ثآ‌خقثجی‌اع ئجا‌ا‌ئ : فل‌ا‌ا‌ ^ صقثب‌ا‌ا‌ت‌ا‌ غآ‌ئ ب‌ا‌ت‌ا‌ ثآ‌فل‌ت‌ا‌ ظ‌اثه‌ا‌صت‌ چ‌ا‌ئ سصل‌ا‌ع : غمت‌ خقآ‌ی‌ا‌ فل‌ا‌ا‌ ت‌ا‌ئ فل‌جا‌ت‌ا‌ غآ‌خت‌ا‌ا‌ئ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ohrmazd dām tanōmandīhā be ō gētīg dād. fradom asmān, dudīgar āb, sidīgar zamīg, čahārom urwar ud panǰom gōspand, šašom mardōm, ud ātaxš andar wisp būd pargandag; hammis pad šaš gōhrag, ī har gōhrag-ē drang ī pad abar dādan and būd, guft ēstēd, čand miǰ-ē ī ka ēk pad did frōd nihēnd. (Anklesaria, 1964, p. 7) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اورمزد آفرینش را تندار (= دارای تن، مادی) در گیتی آفرید. نخست آسمان، دوم آب، سوم، زمین، چهارم گیاه و پنجم گوسپند، ششم مردم و آتش در همه پراکنده بود؛ همه به شش سرشت، که گفته‌اند: درنگ (= توقف) در آفرینشِ هر سرشت چندان بود که مژه‌ای بر یکدیگر فرو نهند (= زمان آفرینش هر یک از این شش سرشت به اندازۀ یک چشم برهم زدن بود). (راشدمحصل، 1385، ص 35-36) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Ohrmazd créa les créatures avec un corps dans l’état gētīg: premièrement, le ciel; deuxièmement, l’eau ; troisièmement, la terre; quatrièmement, les plantes; cinquièmement, le bétail : sixièmement, l’homme, et le feu était en tous, disséminé partout, tous comme six substances dont la durée de création fut autant, est-il dit, que (le temps) d’abaisser l’une sur l’autre une paupière. (Gignoux and Tafazzoli, 1993, p. 33, 35)"
+   }
+  ],
+  "Note": "یادداشت: در بندهش (TD2: 17/7-8) دربارۀ آفرینش آسمان آمده است: u-š, nazdist, asmān dād pad abāz-dārišnīh, ast kē fradom gōwēd: «و نخست (=nazdist) آسمان را آفرید برای باز داشتن [اهریمن]، کسی بود که نخست (=fradom) گفت»؛ شاید به fradom در گزیده‌های زادسپرم اشاره دارد: ohrmazd dām tanōmandīhā be ō gētīg dād. fradom asmān"
+ },
+ {
+  "Code": "152001026",
+  "Sequence": 26,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "ع‌جط فقثآ‌ت‌ صقثم ت‌ا‌ا‌غآ‌ه‌ئ ا‌ غفل‌ا‌خل ‌جفل‌ت‌غج صقثآ‌ا‌ا‌ت‌ا‌ غآ‌جفقثصت‌ا‌ سخقث ضت‌جغآ‌ا‌ ظ‌ا‌ثه‌ا‌صت‌ا‌ غآ‌ه‌ا‌ئ % ب‌غجئضت‌ا‌ غآ‌چ‌فقثآ‌ظ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "se-hazār sāl dām tanōmand ud afrāz-raftār būd. xwaršēd, māh, starān ēstīd hēnd andar bālist awazišnīg. (Anklesaria, 1964, p. 7) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "سه هزار سال آفرینش تنومند (= مادی) و ساکن بود. خورشید، ماه، ستارگان بی‌جنبش در بالا ایستادند. (راشدمحصل، 1385، ص 36) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Pendant trois mille ans, la création fut douée d’un corps mais sans mouvement. Le soleil, la lune et les étoiles se tenaient sans bouger dans la hauteur. (Gignoux and Tafazzoli, 1993, p. 35)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "152001027",
+  "Sequence": 27,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ گمقثآ‌ی‌ا‌ ئئج غآغآسغ ا‌ی‌ئجصت‌ا‌ عط سه‌ صقآ‌ت‌ا‌ غصت‌ا‌ : ه‌ صقثب‌ا‌ا‌ت‌ا‌ : صقثم غمت‌ خل‌ا‌ئفقثآظ غجا‌ب‌فقثآ‌ظ غآ‌چ‌فقثآ‌ظ خل‌فقث فل‌ا‌ا‌ غصقب‌غجصقث : ضل‌خقثج ا‌ گا‌جا‌غآ‌ صقثم فل‌ا‌خل‌ ب‌جصـقآ‌صت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad zamānag sar, ohrmazd nigerīd kū: čē sūd ast ī az dādan ī dām ka ačandišnīg, arawišnīg, awazišnīg. u-š pad ayārīh ī spihr ud zurwān dām frāz brēhēnīd. (Anklesaria, 1964, p. 7) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "در سر زمان (= پایان وقت) اورمزد نگریست که: «چه سود است از آفریدن مخلوق اگر بی‌چَندش (= بی‌تکان، بی‌حرکت)، بی‌رفتار، [و] بی‌جنبش [باشد]؛ و پس به یاری سپهر و زروان آفرینش را [فراز رفتار (= متحرک)] آفرید. (راشدمحصل، 1385، ص 36) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "À la fin de la période, Ohrazd observa: «Quel est l’avantage de créer des créatures si elles (sont) incapables de courir, de marcher, de bouger?». Et avec l’aide du Firmament et de Zurwân, il créa la création. (Gignoux and Tafazzoli, 1993, p. 35)"
+   }
+  ],
+  "Note": "یادداشت: شاید معنی ast ī را «باشدی» بتوان گفت، یعنی «.. چه سود باشدی از آفریدن مخلوق اگر ....». «بی‌رفتار» در ترجمه واژه arawišnīg آمده است و به معنای «بی‌حرکت، ساکن، ثابت» است."
+ },
+ {
+  "Code": "152001028",
+  "Sequence": 28,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "گا‌جا‌غآ‌ خت‌ا‌ی‌ا‌ صقثآ‌ا‌ا‌ت‌ا‌ عط‌فقث صقثم : غآغآسغ جا‌ب‌غی‌ا‌ ی‌ا‌ت‌ا‌ ب‌ا‌غ ه‌ جا‌ب‌غی‌صقث : خقثجه‌ا‌ صقثم سه‌ ب‌ا‌ا‌ئفقفت‌غآ‌ خقآ‌ی‌ا‌ ا# ت‌ا‌ئ ا‌ئگغئفقثآ‌ظ فل‌ت‌ئجی‌ا ‌ئضت‌فقثآ‌ظ ب‌ا‌ت‌ا‌ غآ‌ه‌ا‌ئ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "zurwān ādūg būd kū-š dām ī ohrmazd rawāg kard bē az rawāgīh ī ahreman dām, čē buništān ēk ō did wizāyišnīg, padīrag-ēstišnīg būd hēnd. (Anklesaria, 1964, p. 8) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زروان توانا بود که آفرینش اورمزد را حرکت بخشد، بی آنکه آفرینش اهریمن را به حرکت درآورد، زیرا اصل یکی دیگری را زیان‌رسان و متضاد بود. (راشدمحصل، 1385، ص 36) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Zurwān fut incapable de faire avancer les créatures d’Ohrmazd sans qu’avancent (aussi) les créatures d’Ahreman, car les Principes étaient préjudiciables et s’opposant l’un à l’autre. (Gignoux and Tafazzoli, 1993, p. 35)"
+   }
+  ],
+  "Note": "یادداشت: ترجمه تحت‌اللفظی این قطعه: «زروان توانا بود که آفرینش اورمزد را به حرکت درآورد، بدونِ حرکت [بخشیدن]ِ آفرینش اهریمن، زیرا اصل [آن دو] نسبت به یکدیگر آسیب‌رسان و متضاد بودند»."
+ },
+ {
+  "Code": "152001029",
+  "Sequence": 29,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "خل‌فقث فل‌نل‌غم ا‌ی‌ئجصـقث خل‌گغج‌ب : ه‌ ب‌ا‌فل‌فقثه‌ ثآ‌خقثج : ت‌غجظ‌صقث ه‌ا‌فقث ا‌ئجا‌ی‌ا‌ : گا‌جا‌غآ‌ظ‌ا‌ فل‌ت‌فقث فل‌ت‌ا‌ضت‌ا‌ی‌ا‌ ا‌ فل‌ضت‌ا‌ خقآ‌ثآ‌ی‌ا‌ ة‌ظ ا‌ ا‌ی‌صـقث ا‌ خت‌ا‌ا‌ا‌غضت‌نقآ‌ا‌ فل‌ا‌خل‌ ا# @ ب‌ا‌نت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "u-š frazām-nigerīhā abzār-ē ī az xwad gohr [ī] tārīkīh, kē-š nērōg ī zurwānīg pad-iš paywastag ud past-ēwēnag *wazagīg ud *syā ud *ādurestarēn frāz ō ahreman burd. (Anklesaria, 1964, p. 8) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "او (= زروان) فرجام‌نگرانه، نیروی از سرشت خودِ اهریمن، یعنی تاریکی، که نیروی زروانی بدان پیوسته [بود] و پست، وزغی و سیاه و خاکستری بود، به سوی اهریمن فراز برد. (راشدمحصل، 1385، ص 36) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Et considérant la fin (des temps), il [Zurwān] remit à Ahreman un instrument de la même essence de la ténèbre auquel était liée la force de Zurwān et qui était comme la peau de grenouille, noire et couleur de cendre. (Gignoux and Tafazzoli, 1993, p. 35)"
+   }
+  ],
+  "Note": "یادداشت: اهریمن، در متن پهلوی نیامده است (ترجمه تحت‌اللفظی: ابزاری (=سلاحی) از سرشتِ خودِ تاریکی). واژه past-ēwēnag را ژینییو و تفضلی بر اساس نسخه K35، به‌صورت pōst-ēwēnag خوانده‌اند (← راشدمحصل، 1385، ص 270). "
+ },
+ {
+  "Code": "152001030",
+  "Sequence": 30,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "خل‌فقث فل‌ا‌ا‌ فل‌ا‌خل‌ ب‌جفقثآ‌ا‌صقث ثآ‌فل‌ت‌ا‌ عط فل‌ا‌ا‌ اجه‌فقفقثآ‌ا‌ گغب خل‌غی‌صقث : خل‌ا‌ غآ‌غ : جی‌ ب‌ا‌غ ثآ‌ئصت‌ا‌ غآ‌ت‌ا‌ فل‌ا‌ا‌ صقآ‌ئ فل‌جا‌ت‌ا‌ ثشصت‌ا‌ا‌صت‌ خت‌ا‌ فل‌ا‌ا‌ ئئج : ئئئ ئئئ ئئئ جط فقثآ‌ت‌ا‌ چ‌صقآ‌ا‌ا‌ت‌ فل‌ت‌ا‌ئضت‌صت‌ا‌ا‌ فل‌فقفت‌ا‌ ^ ی‌ا‌ت‌ا‌ ا‌ثآ‌غ ^ اخقآا‌ت‌ا‌ جغ فل‌نل‌غمقآ‌صت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "u-š pad frāz-barišnīh guft kū: pad ōyšān zay abāgīh <ī> āz ēd ī tō be ǰōyēd, xwad pad suy frōd mīrēd, agar pad sar ī nō-hazār sāl, čiyōn-it *padistād, pašt abar kard, zaman abar kard, nē *frazāmēnē. (Anklesaria, 1964, p. 8) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "در [هنگام] فراز بردن گفت که: «اگر در سر نه هزار سال چنانکه تهدید کردی، پیمان کردی [و] زمان کردی به پایان نرسانی [دیو] آز با این سلاح، آفرینش تو را بخورد و خود [نیز] به گرسنگی فرو میرد. (راشدمحصل، 1385، ص 36) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Et en le (lui) remettant, il dit: «À l’aide de ces armes Āz dévorera ce qui t’appartient, et mourra elle-même de faim si, à la fin des neuf mille ans, tu n’accomplis pas ce que tu as menacé (de faire), après que le pacte a étè fait et le temps déterminé». (Gignoux and Tafazzoli, 1993, p. 35)"
+   }
+  ],
+  "Note": "یادداشت: واژه «آفرینش» در متن پهلوی نیامده است، مترجم آن را به جای ضمیر اشاره ēd در عبارت āz ēd ī tō be ǰōyēd در ترجمه افزوده است. شاید ēd ī را بتوان «اینچنین، به این ترتیب» معنا کرد: «به وسیلۀ آن سلاح (= نیرو)، آز اینچنین تو را بخورد ...»؛ در بند قبل به «ابزاری از سرشت خود اهریمن» اشاره شده که احتمالا منظور از «سلاح»، همان ابزار است. "
+ },
+ {
+  "Code": "152001031",
+  "Sequence": 31,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ غم ا‌ثآ‌غ @ ه‌ غشگا‌غجغآ‌ ی‌خقه‌ا‌ ب‌ا‌غ ا# ضت‌جفل‌خقثظ صـت‌ا‌ا‌ت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad ham zamān ahreman az ham-zūrān hammis be ō star-*pāyag āmad. (Anklesaria, 1964, p. 8) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "در همان زمان، اهریمن جدا از هم‌زوران (= نیروهای اهریمنی) به ستاره‌پایه آمد. (راشدمحصل، 1385، ص 36) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Sur le champ, Ahreman avec ses complices vint dans la sphère des étoiles. (Gignoux and Tafazzoli, 1993, p. 35)"
+   }
+  ],
+  "Note": "یادداشت: شاید اینجا az…hammis به معنای «همراه با» باشد، به معنایِ «در همان زمان، اهریمن همراه با هم‌زوران (=نیروهای اهریمنی) به ستاره‌پایه آمد."
+ },
+ {
+  "Code": "152001032",
+  "Sequence": 32,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "ب‌ا‌ا‌ : غصقمقثآ‌ا‌ فل‌ا‌ا‌ ضت‌جفل‌خقثظ صقثفقفت‌ا‌ ه‌ ت‌سه‌ فل‌جا‌ت‌ا‌ ا# ت‌ا‌خقثظ‌صقث خــت‌ا‌ : ا‌ئجا‌ب ب‌ا‌ا‌ئفقفت‌ا‌ : جا‌فقثآ‌غآ‌ا‌ ا‌ ت‌غجغآ‌ ا‌ صقآ‌غی‌ا‌ : غنت‌ظااا‌ا‌ ه‌ا‌فقث ت‌چ‌فقثآ‌ا‌ : ی‌ا‌غ ثب‌غآ‌ فل‌ت‌فقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "bun ī asmān pad star-pāyag dāšt, az ānōh frōd ō tuhīgīh āhixt, ī *andarag buništ ī rōšnān ud tārān ud gyāg ī ardīg, kē-š tazišn ī har dōān pad-iš. (Anklesaria, 1964, p. 9) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "بن آسمان را که در ستاره‌پایه نگه داشته بود، از آنجا به تهیگی (= خلاء) فرو کشید، که میان جایگاه روشنان (= آفریدگان اورمزد) و تاران (= آفریدگان اهریمن)و جای نبرد [بود] و تازش هر دو در آن [بود]. (راشدمحصل، 1385، ص 36) "
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Il tira de là en bas dans le vide la base du ciel qui était placée dans la sphère des étoiles (vide), qui est externe au fondement des (régions) de lumière et à (celui des régions) de ténèbres, et le lieu du combat dans lequel tous deux s’attaqueront. (Gignoux and Tafazzoli, 1993, p. 35)"
+   }
+  ],
+  "Note": "یادداشت: ترجمه دیگر، «بن آسمان را [که] در ستاره‌پایه نگه داشته می‌شد...»."
+ },
+ {
+  "Code": "152001033",
+  "Sequence": 33,
+  "ChapterCode": "152001",
+  "Text": [
+   {
+    "Section": "خل‌فقث ت‌غجظ‌صقث : جا‌ت‌ه‌ ا‌فل‌فقثه‌ صقثفقفت‌ا‌ا‌ % ا# غصقمقثآ‌ا‌ صقثصت‌ثآ‌ا‌ت‌ا‌ غصقمقثآ‌ا‌ غآ‌ثآ‌ا‌ ا# ت‌ا‌م خــت‌ا‌ عط غآ‌ئجا‌ا‌ا‌ : غفقثی‌ا‌فل‌ : غصقمقثآ‌ا‌ چ‌ا‌ئ غب‌ خقآ‌ی‌ا‌ع خل‌فل‌ج ضت‌جفل‌خقثظ ب‌ا‌غ صقثمت‌ا‌ا‌خت/‌"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "u-š tārīkīh [ī] abāg xwēš *dāšt andar ō asmān āwurd, asmān ōwōn ō tom āhixt kū andarōn ī aškōb ī asmān čand se ēk-ē azabar star-pāyag be *rasīd. (Anklesaria, 1964, p. 9) "
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "تاریکی که با خویش داشت، درون آسمان آورد، آسمان را آنگونه به تاریکی کشید که اندازه یک‌سوم، اندرون اشکوب آسمان [تا] بالای ستاره‌پایه برسید. (راشدمحصل، 1385، ص 36)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Et les ténèbres qu’il tenait avec lui, il les emporta dans le ciel. Il a ainsi tiré le ciel vers les ténèbres, de sorte qu’à l’intérieur du toit du ciel la proportion d’un tiers parvint au-dessus de la sphère des étoiles. (Gignoux and Tafazzoli, 1993, p. 35)"
+   }
+  ],
+  "Note": "یادداشت: ترجمه دیگر، «و او تاریکی را [که] با خویش داشت...». اَشکوب به معنی «سقف» است."
+ }
+]

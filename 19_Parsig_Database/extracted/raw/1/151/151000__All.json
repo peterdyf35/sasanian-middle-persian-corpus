@@ -1,0 +1,1262 @@
+[
+ {
+  "Code": "151000000",
+  "Sequence": 0,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ فقثم ا‌ ا‌ئجا‌ی‌ ا‌ غصقب‌غجصقث : صـت‌غج غآغآسغ ا‌ غمقثآ‌ضل‌ا‌صقثآ‌ا‌ غآ‌ت‌غصقثآ‌ غآ‌صقثفقثآ‌ ا‌ غشغی‌ صـقثآا : سثآ‌ا‌صقثآ‌ ا‌ صـقثآا : ئصت‌خقثآ‌ فل‌ا‌ا‌ ا‌ثآ‌ی‌ صقثفقثآ‌ا‌ غآ‌فل‌ ه‌جا‌غی‌ صقثآ‌ا‌ا‌خت‌ا‌ ظ‌ت‌ثب‌ا‌ا‌م صقثآ‌غی‌ا‌ : سثآ‌ا‌ئ : غنت‌ا‌ فل‌ا‌ا‌ صـقثآ ی‌غم/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad nām ud nērōg ud ayārīh ī dādār ohrmazd ud amahraspandān, xwadāyān hudahišn ud hamāg yazadān ī mēnōgān ud yazadān ī gētīgān, pad nēk ǰahišn xūb murwāg (bawād) nibēsēm *dādestān ī mēnōg ī xrad pad yazadān kām. (Anklesaria, 1913, p.1)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "[مقدمۀ ناسخ:] به نام و نیرو و یاری آفریدگار اورمزد و امشاسپندان، سروران خوب نیکوکار، و همۀ ایزدان مینو و ایزدان گیتی، به بخت نیک و فال (=مروای) خوب، می‌نویسم «دادستان مینوی خرد» را به کام ایزدان. (تفضلی، 1379، ص 16)"
+   }
+  ],
+  "Note": "یادداشت: این مقدمه در یکی از نسخه‌های پهلوی مینوی خرد (K43) آمده است. نسخۀ دیگر (TD2) هفت صفحه ابتدای متن را ندارد. bawād را انکساریا بر اساس نسخه پازند به متن افزوده است. واژۀ nibēsēm تصحیح انکلساریاست، این واژه در نسخه به صورت YTYBW[N]ym ضبط شده است. واژۀ dādestān را انکلساریا به dānāg تصحیح کرده است (Anklesaria, 1913, p.1). dādestān (در نسخه: DYNA) در اینجا به معنی «حکم، رأی، فتوی» است (تفضلی، 1379، ص 16، پا1). "
+ },
+ {
+  "Code": "151000001",
+  "Sequence": 1,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ فقثم ا‌ فقثآ‌غئفقثآ‌ا‌ : ا‌ئئفل‌غآا ‌صقآ‌ت‌ا‌ صـت‌غج غآغآسغ"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad nām ud šnāyišn ī wispān-sūd dādār ohrmazd. (Anklesaria, 1913, p.2)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "به نام و ستایش آفریدگار اورمزد که دهندۀ همۀ سودهاست. (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": "یادداشت: در هر دو نسخۀ پهلوی (K43, TD2) صفحاتی که شامل بند 1 تا بند 28 از این فصل است، مفقود شده است؛ بنابراین انکلساریا، این 28 بند را بر اساس نسخه‌های پازند مینوی خرد به پهلوی نوشته است (Anklesaria, 1913, p.2, note1)."
+ },
+ {
+  "Code": "151000002",
+  "Sequence": 2,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ غجا‌ضل‌ا‌ سثآ‌ا‌ئ ا‌ ئصت‌خقث صقثفقثآ‌غآ‌ا صـقثآا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud harwisp mēnōg ud gētīg dahišnān yazadān. (Anklesaria, 1913, p.2)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و همۀ ایزدان آفریده در مینو و گیتی. (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000003",
+  "Sequence": 3,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ فل‌جخقثآ‌صقثآا‌ فل‌جخقثآ‌ئ : صقآ‌ا‌ : سغئئصت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud frahangān frahang ī dēn ī māzdēsn, (Anklesaria, 1913, p.2)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و فرهنگِ فرهنگ‌ها، دین مزدیسنی، (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000004",
+  "Sequence": 4,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ه‌ا‌فقث غآ‌غ غصت‌ا‌ا‌ا‌ ب‌ا‌ا‌ خقثآ‌ا‌ : صقثآ‌غی‌صقث فل‌ا‌خل‌ا ‌ا‌چ‌صت‌غج خل‌فقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kē-š ēd ēdōn bun-xān ī dānāgīh frāz-wizīdār az-iš. (Anklesaria, 1913, p.2)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که سرچشمۀ دانایی و تشخیص از آن [است]. (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": "یادداشت: احتمالاً «که سرچشمۀ داناییِ تمیزدهنده (=جداکننده نیکی و بدی) از آن [است]»."
+ },
+ {
+  "Code": "151000005",
+  "Sequence": 5,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ صقه‌ ا‌ ی‌غم : ثب خقثآ‌غآ‌ا‌ خل‌گا‌ا‌ظ‌غآا‌ خل‌جغصق [:] صـت‌غج غآغآسغ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad xwarrah ud kām ī dō axwān abzōnīgān, āfrāh [ī] dādār ohrmazd, (Anklesaria, 1913, p.2)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "به فره و کام مقدسان دو جهان، تعلیمات آفریدگار اورمزد، (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000006",
+  "Sequence": 6,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ غجا‌ضل‌ا‌ سصق غآ‌چ‌غآا‌ صـقثآا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud harwisp meh-ōzān yazadān, (Anklesaria, 1913, p.2)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و همۀ ایزدان بسیار نیرومند، (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000007",
+  "Sequence": 7,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ فل‌ا‌ج ‌غضقثآ‌ا‌ فل‌نت‌خل‌فقثآ‌صقث : صـقثآا ا‌غضل‌ا‌غجی‌غآ‌ا‌ چ‌ثشظ‌ا ‌ا‌نل‌فقثآ‌غآ‌ صقثآ‌غی‌غآ‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud purr-āsān pardazišn ī yazadān, wāspuhragān čimīg-warzišnān dānāgān (Anklesaria, 1913, p.2)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و توجه دربردارندۀ آسایش فراوان از سوی ایزدان، دانایان خاصی که کارشان منطقی است. (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000008",
+  "Sequence": 8,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "فل‌خت‌صقثفقثآ‌صـقث ا‌ا‌ی‌ا ‌ا‌ا‌ی‌ا‌ ا# غآ‌ئفقفقآ‌صت‌غجصقث : غنت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pādāšnīhā nōg-nōg ō xwēšēnīdārīh ī xrad, (Anklesaria, 1913, p.2)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پاداش‌های نو‌نو به دارندۀ خرد [رسد]، (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000009",
+  "Sequence": 9,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا ‌ضت‌فل‌جصـقث ا‌ئجمت‌ا‌ ا‌ا‌ئفقثآ‌صقث : ثب خقثآ‌غآ‌ظ‌ ا# ت‌ا‌ا‌ ا‌ جا‌ب‌غآ‌ا‌ ب‌ئفقثگئنت‌ا‌م/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad-stabrīhā nirmad-windišnīh ī dō-axwānīg, ō tan ud ruwān bēšazgartom. (Anklesaria, 1913, p.3)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "از راه یافتن سود دو جهانی به فراوانی، [که] (=خرد) شفابخش‌ترین است برای تن و روان. (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000010",
+  "Sequence": 10,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "چ‌صقآ‌ا‌ % خل‌صل‌ی‌ا‌ خل‌صقثآ‌ا‌ خل‌ئ خل‌صقآ‌سغآ‌ا‌ ا‌ غآ‌غآ‌ثآ‌فقثصت‌ی‌ا‌ فقثفل‌ئج صقآ‌ا‌ : سغئئصت‌غآ‌ا‌ فل‌ا‌ا‌ ثآ‌ب‌فقثآ‌ا‌ : صـت‌غج غآغآسغ ا‌ ئئفل‌صت‌غمقثآ‌ا‌ گنت‌ا‌فقفت‌ا‌ فل‌ا‌ا‌ ی‌ب‌ئ صقآ‌غی‌ا‌ ا‌چ‌ئنقآ‌صت‌ا‌ ظ‌ا‌ثه‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čiyōn andar abēzag abdān abd abēgumān ud huhangōšīdag weh-dēn ī māzdēsnān pad gōwišn ī dādār ohrmazd ud spitāmān zardušt pad was gyāg *wizārēnīd ēstēd (Anklesaria, 1913, p.3)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "چنان که در بهدین پاک مزدیسنان، معجزۀ معجزات، منزه از گمان، بی‌مثال، بنابر گفتار آفریدگار اورمزد و زرتشت سپیتمان در جاهای بسیاری فتوی داده شده است (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": "یادداشت: واژه‌ای که به‌صورت wizārēnīd ēstēd احتمالاً به معنی «گزارش شده است، شرح داده شده است» تصحیح شده است، در متن به این صورت نوشته شده است: wcylynyt'-YKOYMWNyt."
+ },
+ {
+  "Code": "151000011",
+  "Sequence": 11,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "عط اجه‌ : ا‌ئئفل‌ا‌ فقثفل‌ئج صـت‌غج ثآ‌ه‌ صقثم فل‌ا‌ا‌ غنت‌ا‌ صقثب‌ا‌ا‌ت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū ōy ī wisp-weh dādār ēn dām pad xrad dād, (Anklesaria, 1913, p.3)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که آفریدگار بسیار نیک این مخلوقات را به خرد آفرید، (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000012",
+  "Sequence": 12,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "خل‌فقث غآ‌ثآ‌ا‌ ئنت‌صـقث صقثفقفت‌غجصقث فل‌ا‌ا‌ غنت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "u-š ʾwgwn-gltyhʾ(?)-dāštārīh pad xrad, (Anklesaria, 1913, p.3)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و آنان را ...(؟) به خرد نگاه می‌دارد، (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": "یادداشت: پیشنهاد سایت «تیتوس» برای آوانویسی واژۀ ʾwgwn-gltyhʾ(?)-dāštārīh چنین است: +wanīgardīh-dāštārīh. این واژه در پازند چنین آمده است: a-vīn-gardīhā-dāštārī (Anklesaria, 1913, p.3)."
+ },
+ {
+  "Code": "151000013",
+  "Sequence": 13,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ غئئصل‌فقثآ‌صقث ا‌ خل‌ت‌خقثجی‌ا‌ فل‌ا‌ا‌ ة‌: غشغی‌ ‌ا‌‌ غشغی‌‌ جا‌ب‌فقثآ‌صـقث غآ‌ا‌فقثی‌ا‌صقث ا‌ئجمت‌ا‌غآ‌ه‌صت‌ا‌م خل‌گغج : غنت‌ جع جغآ‌غج ا# ا‌فل‌فقثه‌ اخقآا‌‌صت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud *asazišnīg ud apetyārag pad ān ī *hamē-ud-hamē-rawišnīh anōšagīh nīrmadōmandtom abzār ī xrad rāy abāz ō xwēš kunēd. (Anklesaria, 1913, p.3)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و به سبب افزار (=قدرت) خرد که سودبخش‌ترین است، آنان را پایدار و بی‌دشمن، به جاودانگی همیشگی، از آنِ خود کند. (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000014",
+  "Sequence": 14,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "غم‌ چ‌ثم‌ جع فل‌صت‌غی‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ham čim rāy paydāg (Anklesaria, 1913, p.3)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "به همین دلیل پیداست (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000015",
+  "Sequence": 15,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "عط صقثآ‌غی‌ا‌ب صقثآ‌ا‌ا‌ت‌ا‌ ه‌ا‌فقث ثه‌ا‌ا‌ا‌ت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū dānāg-ē būd kē-š guft (Anklesaria, 1913, p.3)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که دانایی بود که گفت (تفضلی، 1379، ص 17)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000016",
+  "Sequence": 16,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "عط خت‌ا ثآ‌ه‌ غفقثآ‌غی‌ عط صـقثآا صقآ‌ا‌ جغضت‌صقث ا‌ صـت‌ فل‌جغجا‌ا‌صقث ا‌ ^ صقثمقثآ‌ا‌ ا‌ثآ‌ی‌صقث‌ ی‌غشی‌ ا‌ خل‌غفقفقثئفقثآ‌صقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū: agar ēn āšnāg kū yazadān dēn rāstīh ud dād frārōnīh ud abar dāmān nēkīh-kāmag ud *abaxšāyišnīg, (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که: اگر این معلوم است که دین ایزدان راستی و قانونشان خوبی است و بر مخلوقات نیک‌کامه و بخشاینده‌اند، (تفضلی، 1379، ص 17- 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000017",
+  "Sequence": 17,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "سه‌‌ جع فل‌جغضت‌ا‌ غآ‌فقثآ‌ت‌خقثآ‌ ی‌ب‌ئ‌ ی‌ئفقث ا‌ ی‌ب‌ئ‌ ا‌جا‌ئفقثآ‌ا‌ ا‌ ی‌ب‌ئ‌ ب‌ا‌ا‌ئفقفت‌ا‌ غآ‌ه‌ا‌ئ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē rāy frahist mardōmān was-kēš ud was-wurrōyišn ud was-buništ hēnd? (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "به چه علت است که بیشتر مردمان دارای کیش‌ها و گروش‌ها و اصول بسیارند؟ (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000018",
+  "Sequence": 18,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ فل‌جغئضت‌ا‌ ة‌ ه‌ا‌ ی‌ئفقث ا‌ صـت‌ا‌ ا‌ ا‌جا‌ئفقثآ‌صقث فل‌ا‌ا‌ چ‌ب‌ا‌ا‌ : صـقثآا ا‌گا‌ئئج ا‌ جغ غآ‌فل‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud frahist ān <kē> kēš ud dād ud wurrōyišnīh pad xīr ī yazadān wizendgar ud nē xūb? (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "بیشتر آن کیش‌ها و قانون‌ها و گروش‌ها به کار ایزدان گزند رسانند و خوب نیستند؟ (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000019",
+  "Sequence": 19,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ثآ‌ه‌چ‌ جی‌غآ‌ا‌ت‌ا‌ا‌ عط ا‌چ‌صت‌غج صقثآ‌ا‌ا‌ت‌ا‌ا‌ (20)فل‌ا‌ا‌ ثآ‌ه‌ ه‌ثآم جع جا‌چ‌ا‌ ^‌ ئئجا‌ا‌فقثآ‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud ēn-iz handēšīd kū: wizīdār būdan pad ēn tis rāy ranǰ abar-barišn, (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و این را نیز اندیشید که: برای تشخیص این امر باید رنج برد، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": "یادداشت: واژه‌ای که اینجا handēšīdan خوانده شده است، در متن پهلوی به‌صورت lkʾrntn و در متن پازند به‌صورت aṇdǝšīdan  ضبط شده است.  (Anklesaria, 1913, p.4)"
+ },
+ {
+  "Code": "151000021",
+  "Sequence": 21,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ فل‌ا‌ا‌ ثآ‌ه‌ ه‌ثآم غی‌غصق خل‌غصت‌ا‌ صقثآ‌ا‌ا‌ت‌ا‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud pad ēn tis āgāh abāyēd būdan, (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و به این چیز آگاه باید بود، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000022",
+  "Sequence": 22,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "سه‌ فل‌ا‌ا‌ فل‌نل‌غشئجصقث ت‌ا‌ا‌ ا# خل‌جغصقث ثآ‌سصل‌صقثصت‌ا‌ ا‌ خل‌ضت‌غم ا# جا‌ب‌غآ‌ا‌ صقثآ‌ا‌ا‌صت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē pad *frazām-kārīh tan ō xākīh gumēzīhēd ud abestām ō ruwān bawēd, (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زیرا که در پایان کار، تن به خاک آمیخته شود و اتکاء بر روان باشد، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000023",
+  "Sequence": 23,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ی‌ا‌غ غئفقث جا‌ب‌غآ‌ا‌ جع جا‌چ‌ا‌ ^ ئئجا‌ا‌فقثآ‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud har kas ruwān rāy ranǰ abar-barišn, (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و هر کسی باید برای روان رنج بَرَد، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000024",
+  "Sequence": 24,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ه‌ ی‌غج ا‌ ی‌ا‌فل‌ی‌ا‌ غی‌غصق صقثآ‌ا‌ا‌فقثآ‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud az kār ud kirbag āgāh bawišn, (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و از کار نیک آگاه باشد، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000025",
+  "Sequence": 25,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "سه‌ ة‌ ی‌ا‌فل‌ی‌ا‌ : غآ‌فقثآ‌ت‌غ غآ‌غی‌غصقصـقث اخقآا‌‌صت‌ا‌ ی‌ا‌فل‌ی‌ا‌ ی‌ثم/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē ān kirbag ī mardōm anāgāhīhā kunēd kirbag kem, (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زیرا که آن کار نیکی که مردم ناآگاهانه کنند، کار نیک کمتری به شمار می‌آید، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000026",
+  "Sequence": 26,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ة‌ ا‌ا‌غصق : غآ‌فقثآ‌ت‌غ غآ‌غی‌غصقصـقث اخقآا‌‌صت‌ا‌ ا‌ا‌غصق فل‌ا‌ا‌ ب‌ا‌ا‌ : اجه‌ صقثآ‌ا‌ا‌صت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud ān wināh ī mardōm anāgāhīhā kunēd wināh pad bun ī ōy bawēd. (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "[ولی] آن گناهی که ناآگاهانه کنند، آن گناه بر ذمه‌شان باشد. (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000027",
+  "Sequence": 27,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ه‌ خل‌ضت‌غی‌ا‌ فل‌صت‌غی‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud az abestāg paydāg (Anklesaria, 1913, p.4)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و از اوستا پیداست (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000028",
+  "Sequence": 28,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "عط‌ جغ ه‌ثآم اخقآا‌‌ت‌ا‌ ه‌ا‌فقث جغ جا‌ب‌غآ‌ا‌ اخقآا‌ت‌ا ا‌ ا‌ئ ی‌ا‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū nē-š tis kard kē-š nē ruwān kard <ud> tā nūn, (Anklesaria, 1913, p.5)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که: «کسی که تاکنون کاری برای روانش نکرده است، کاری نکرده است»، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": "یادداشت: در هر دو نسخۀ پهلوی (K43, TD2) صفحاتی که شامل بند 1 تا بند 28 از این فصل است، مفقود شده است؛ بنابراین انکلساریا، این 28 بند را بر اساس نسخه‌های پازند مینوی خرد به پهلوی نوشته است (Anklesaria, 1913, p.2, note1). عبارت kū nē-š طبق دستنویس آوانویسی شده است، انکلساریا در متن خود، آن را به‌صورت kū-š nē تصحیح کرده است (Ibid., p.5). عبارت ud tā nūn بر اساس متن انکساریا، در ابتدای بند 29 قرار دارد، که با توجه به معنای بند به اینجا انتقال داده شد."
+ },
+ {
+  "Code": "151000029",
+  "Sequence": 29,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "جغ ه‌ثآم اخقآا‌‌صت‌ ه‌ا‌ جغ جا‌ب‌غآ‌ اخقآا‌‌صت‌ (30)ه‌ ی‌ا‌ا فل‌ا‌خل‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "nē tis kunēd kē nē ruwān kunēd az-iz nūn frāz, (Anklesaria, 1913, p.5)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "«و از این به بعد نیز کاری نمی‌کند، کسی که برای روانش کار نکند»، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000031",
+  "Sequence": 31,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "سه‌ سثآ‌ا‌ئ ا‌ ئصت‌خقث غصت‌ا‌ا‌ا‌ غآ‌سغآ‌غی‌ چ‌صقآ‌ا‌ا‌ ئجفل‌ا‌فقفت‌ا‌صقث ت‌نقآ‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē mēnōg ud gētīg ēdōn homānāg (čiyōn) drubuštīh dō, (Anklesaria, 1913, p.5)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "«زیرا که مینو و گیتی مانند دو دژند»، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000032",
+  "Sequence": 32,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "خقآ‌ی‌ا‌ خقآ‌ج فل‌صت‌غی‌ عط ب‌ا‌غ ثآ‌ضقآ‌ا‌ئ ا‌ خقآ‌ی‌ا‌ ثآ‌ضقآ‌ا‌ت‌ا‌ا‌ جغ فقفقثصت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ēk ēwar paydāg kū be stānēnd ud ēk stadan nē šāyēd. (Anklesaria, 1913, p.5)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "«و مسلم است که یکی را می‌ستانند (=تسخیر می‌کنند) و دیگری را نمی‌توان گرفت». (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000033",
+  "Sequence": 33,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "خقث# غآ‌ب‌غج ة‌ ی‌ا‌ا‌فقثآ‌ا‌ : فقثفل‌ئج ه‌ا‌ خقآ‌ج فل‌صت‌غی‌ عط ثآ‌ضقآ‌ا‌ت‌ا‌ا‌ جغ فقفقثصت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pas hambār ān kunišn ī weh, kē ēwar paydāg kū stadan nē šāyēd. (Anklesaria, 1913, p.5)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پس آن چیزی را انبار کن که نیک است و مسلماً پیداست که کسی نمی‌تواند آن را بگیرد. (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000034",
+  "Sequence": 34,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ غمت‌ فل‌ا‌ا‌ غآ‌غ جغصقآ‌فقثآ‌ا‌ ^ ا‌ی‌ئجصت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud ka pad ēd rāyēnišn abar nigerīd, (Anklesaria, 1913, p.5)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و چون به این ترتیب نگریست، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000035",
+  "Sequence": 35,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ل‌ا‌ا‌ غنت‌ غآ‌غضت‌غجصقث % ثآ‌ه‌ ئصـقثآ‌ فقفت‌ا‌ا‌ فقفت‌ا‌ا‌ ا‌ فل‌خت‌ی‌ا‌صق فل‌خت‌ی‌ا‌صق فل‌جا‌فل‌ت‌ا‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad xrad-xwāstārīh andar ēn gēhān šahr šahr ud pāygōs pāygōs franaft, (Anklesaria, 1913, p.5)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "به خواستاری خرد در این جهان شهر به شهر و ناحیه به ناحیه درآمد، (تفضلی، 1379، ص 18) "
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000036",
+  "Sequence": 36,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ه‌ ی‌ب‌ئ ی‌ئفقث ا‌ ا‌جا‌ئفقثآ‌ : اجه‌فقفقثآ‌ غآ‌فقثآ‌ت‌خقثآ‌ ة‌فقفقثآ‌ فل‌ا‌ا‌ صقثآ‌غی‌صقث خل‌ئنت‌ج سثآ‌صت‌ ا‌ فل‌ا‌ا‌ئئصت‌ا‌ ا‌ ا‌چ‌ا‌ضت‌ا‌ ا‌ ^ س‌ت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud az was kēš ud wurrōyišn ī ōyšān mardōmān *ī-šān pad dānāgīh abērtar menīd, <ud> pursīd ud wizōst ud abar mad, (Anklesaria, 1913, p.5-6)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و از بسیار کیش‌ها و گروش‌های مردمانی که آنان را در دانایی برتر می‌اندیشید، پرسید و پژوهش کرد و بر آنها اطلاع یافت، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000037",
+  "Sequence": 37,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ غمت‌ غئصت‌ا‌ا‌ت‌ عط خقآ‌ی‌ % ت‌ا‌ئ غصت‌ا‌ا‌ا‌ غآ‌ب‌ضقثآ‌ ا‌ غشثشغج غآ‌ه‌ئ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud ka dīd kū ēk andar did ēdōn hambasān ud hamēmāl hēnd, (Anklesaria, 1913, p.6)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و چون دید که هر یک از آنها چنان متناقض و مخالف دیگری است، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000038",
+  "Sequence": 38,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "غصقآ‌ا‌ غآ‌صت‌ا‌ا‌ضت‌ عط ثآ‌ه‌ ی‌ئفقث ا‌ ا‌جا‌ئفقثآ‌ ا‌ ثآ‌صت‌ا ‌جئضت‌ی‌صقث : فل‌ا‌ا‌ ثآ‌ه‌ ئصـقثآ‌ خقآ‌ی‌ % ت‌ا‌ئ غصت‌ا‌ا‌ا‌ غآ‌ب‌ضقثآ‌ظ‌ غآ‌ه‌ئ جغ ه‌ صقثفقثآ‌ا‌ : صـقثآ ضل‌صت‌ صقثآ‌ا‌ا‌ت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ēg dānist kū ēn kēš ud wurrōyišn ud ǰud-ristagīh ī pad ēn gēhān ēk andar did ēdōn hambasānīg hēnd nē az dahišn ī yazadān sazēd būdan, (Anklesaria, 1913, p.6)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "آنگاه دانست که این کیش‌ها و گروش‌ها و فرقه‌ها که در این جهان با یکدیگر چنین متناقض‌اند، نمی‌توانند از آفرینش ایزدان باشند، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000039",
+  "Sequence": 39,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "سه‌ صـقثآ صقآ‌ا‌ جغضت‌صقث ا‌ صـت‌ فل‌جغجا‌ا‌صقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē yazadān dēn rāstīh ud dād frārōnīh, (Anklesaria, 1913, p.6)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زیرا که دین ایزدان راستی و قانونشان درستی است، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000040",
+  "Sequence": 40,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ فل‌ا‌ا‌ ثآ‌ه‌ خل‌خقآ‌سغآ‌ صقثآ‌ا‌ا‌ت‌ عط ی‌ا‌غ ه‌ا‌ جغ فل‌ا‌ا‌ ثآ‌ه‌ خل‌صل‌ی‌ا‌ صقآ‌ا‌ غصقآ‌ا‌فقفقثآ‌ فل‌ا‌ا‌ ی‌ا‌غ ه‌ثآم ثآ‌سغآ‌ظ‌صقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud pad ēn abēgumān būd kū har kē nē pad ēn abēzag dēn ēg-išān pad har tis gumānīgīh, (Anklesaria, 1913, p.6)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و به این [مطلب] بی‌گمان شد که کسانی که به این دین پاک نیستند، در هر چیزی شک دارند، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000041",
+  "Sequence": 41,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ فل‌ا‌ا‌ غشغی‌ چ‌ثم فقثئفل‌فقثآ‌ا‌ غئصت‌ا‌ا‌ئ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud pad hamāg čim šēbišn wēnēnd. (Anklesaria, 1913, p.6)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و به همین دلیل دچار آشفتگی می‌شوند. (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000042",
+  "Sequence": 42,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "خقث# ه‌ ة‌ فل‌ا‌ا‌ فل‌ا‌ا‌ئئصت‌غجصقث ا‌ ا‌نل‌صت‌غجصقث : صقآ‌ا‌ ت‌ا‌غفقفقثی‌ت‌ج صقثآ‌ا‌ا‌ت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pas az ān pad pursīdārīh ud warzīdārīh ī dēn tuxšāgtar būd, (Anklesaria, 1913, p.6)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پس از آن در جستجو و عمل دین کوشاتر شد، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000043",
+  "Sequence": 43,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ه‌ ئضت‌ا‌ب‌جغآ‌ا‌ : فل‌ا‌ا‌ ثآ‌ه‌ صقآ‌ا‌ صقثآ‌غی‌ت‌ج ا‌ صقآ‌ا‌ غی‌غضت‌ج ب‌ا‌ت‌ا‌ غآ‌ه‌ئ فل‌ا‌ا‌ئئصت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud az dastwarān ī (pad) ēn dēn dānāgtar ud dēn-āgāhtar būd hēnd pursīd (Anklesaria, 1913, p.6-7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و از دستورانی که در دین داناتر و آگاه‌تر بودند، پرسید (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000044",
+  "Sequence": 44,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "عط فل‌ا‌ا‌ صقثصقآ‌ا‌فقثآ‌ا‌ : ت‌ا‌ا‌ ا‌ ب‌ا‌چ‌فقثآ‌ا‌ : جا‌ب‌غآ‌ ه‌ثآم سه‌ فقثفل‌ئج ا‌ فل‌خقثجا‌س‌ت‌ج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū: pad dārišn ī tan ud bōzišn ī ruwān tis čē weh ud pahlomtar? (Anklesaria, 1913, p.7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که: برای نگاهداری تن و نجات روان چه چیز بهتر و برتر است؟ (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000045",
+  "Sequence": 45,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "خل‌فقفقثآ‌ فل‌ا‌ا‌ فل‌صت‌غی‌صقث : ه‌ صقآ‌ا‌ ثآ‌فل‌ت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "u-šān pad paydāgīh (ī az dēn, guft (Anklesaria, 1913, p.7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و آنان بنابر آنچه در [دین] معلوم شده است، [گفتند (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": "یادداشت: عبارت داخل پرانتز را انکساریا (1913, p.7) بر اساس متن پازند به جمله اضافه کرده است."
+ },
+ {
+  "Code": "151000046",
+  "Sequence": 46,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "عط ه‌ ا‌ثآ‌ی‌صقث : ا# غآ‌فقثآ‌ت‌خقثآ‌ا‌ صقثمت‌ا‌ا‌صت‌ا‌ غنت‌ا‌ فقثفل‌ئج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū: az nēkīh ī ō mardōmān rasēd) xrad weh, (Anklesaria, 1913, p.7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که: از همۀ نیکی‌هایی که به مردمان می‌رسد،] خرد بهتر است، (تفضلی، 1379، ص 18)"
+   }
+  ],
+  "Note": "یادداشت: عبارت داخل پرانتز را انکساریا (1913, p.7) بر اساس متن پازند به جمله اضافه کرده است."
+ },
+ {
+  "Code": "151000047",
+  "Sequence": 47,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "سه‌ ئصت‌خقث فل‌ا‌ا‌ ا‌ئجا‌ی‌ا‌ : غنت‌ا‌ فقفقثصت‌ا‌ جغصقآ‌صت‌ا‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē gētīg (pad nērōg) ī xrad šāyēd rāyēnīdan, (Anklesaria, 1913, p.7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زیرا که گیتی را به [نیروی] خرد می‌توان اداره کرد، (تفضلی، 1379، ص 18-19)"
+   }
+  ],
+  "Note": "یادداشت: عبارت nērōg ī در متن پهلوی نیست، انکساریا (1913, p.7) آن را بر اساس متن پازند به جمله اضافه کرده است."
+ },
+ {
+  "Code": "151000048",
+  "Sequence": 48,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ سثآ‌ا‌ئچ‌ فل‌ا‌ا‌ ا‌ئجا‌ی‌ا‌ : غنت‌ا‌ ا# ا‌فل‌فقثه‌ فقفقثصت‌ا‌ ی‌ا‌ت‌ا‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud mēnōg-iz pad nērōg ī xrad ō xwēš šāyēd kardan, (Anklesaria, 1913, p.7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و مینو را هم به نیروی خرد می‌توان از آنِ خود کرد، (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000049",
+  "Sequence": 49,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ثآ‌ه‌چ‌ فل‌صت‌غی‌ عط غآغآسغ ثآ‌ه‌ صقثم ا‌ صقثفقثآ‌ا‌ : % ئصت‌خقث فل‌ا‌ا‌ غصقآ‌ا‌ غنت‌ا‌ صقثب‌ا‌ا‌ت‌ ظ‌ا‌ثه‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud ēn-iz paydāg kū ohrmazd ēn dām ud dahišn ī andar gētīg pad āsn xrad dād ēstēd, (Anklesaria, 1913, p.7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و این نیز پیداست که اورمزد این آفریدگان در گیتی را به «خرد غریزی» آفریده است، (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000050",
+  "Sequence": 50,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ئصت‌خقثچ‌ ا‌ سثآ‌ا‌ئ جغصقآ‌صت‌غجصقث فل‌ا‌ا‌ غنت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud gētīg-iz ud mēnōg rāyēnīdārīh pad xrad. (Anklesaria, 1913, p.7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و ادارۀ گیتی و مینو نیز به خرد است. (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000051",
+  "Sequence": 51,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ غمت‌ ا‌چ‌ا‌جئ صقآ‌ت‌ا‌صقث ا‌ غنل‌غآ‌ه‌ئصقث : غنت‌ فل‌ا‌ا‌ ة‌ خقآ‌ثآ‌ی‌ا‌ غئصت‌ا‌ا‌ت‌ % غآغآسغ : غآ‌ت‌ع ا‌ غمقثآ‌ضل‌ا‌صقثآ‌ ا‌ سثآ‌ا‌ئ : غنت‌ ضل‌غصقصقثنت‌ج صقثآ‌ا‌ا‌ت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud ka wuzurg-sūdīh ud arzōmandīh ī xrad pad ān ēwēnag dīd, andar ohrmazd ī xwadāy ud amahraspandān ud mēnōg ī xrad spās-dārtar būd, (Anklesaria, 1913, p.7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و چون بزرگ‌سودی و ارجمندی خرد را به این گونه دید، نسبت به اورمزد خدا و امشاسپندان و مینوی خرد سپاسگزارتر شد، (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000052",
+  "Sequence": 52,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ سثآ‌ا‌ئ : غنت‌ فل‌ا‌ا‌ فل‌ا‌خقثصقث ا‌خقآ‌ا‌ت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud mēnōg ī xrad pad panāh grift, (Anklesaria, 1913, p.7)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و مینوی خرد را به پناه گرفت، (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000053",
+  "Sequence": 53,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ سثآ‌ا‌ئ : غنت‌ جع ا‌سخل‌ ا‌ فل‌جضت‌فقثآ‌ا‌ ا‌ئفقث ی‌ا‌ت‌ا‌ عط خل‌غآ‌ظ‌ غمقثآ‌ضل‌ا‌صقثآ‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud mēnōg [ī] xrad rāy namāz ud paristišn wēš kard kū abārīg amahraspandān. (Anklesaria, 1913, p.8)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و به مینوی خرد نماز و پرستش بیشتر کرد تا به دیگر امشاسپندان. (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000054",
+  "Sequence": 54,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ثآ‌ه‌چ‌ غآ‌صت‌ا‌ا‌ضت‌ عط غشغی‌ ی‌غج ا‌ ی‌ا‌فل‌ی‌ا‌ ا‌ ی‌ا‌ا‌فقثآ‌ا‌ : فل‌جغجا‌ا‌ا‌ فل‌ا‌ا‌ ا‌ئجا‌ی‌ا‌ : غنت‌ا‌ ا# ا‌فل‌فقثه‌ فقفقثصت‌ ی‌ا‌ت‌ا‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud ēn-iz dānist kū hamāg kār ud kirbag ud kunišn ī frārōn pad nērōg ī xrad ō xwēš šāyēd kardan, (Anklesaria, 1913, p.8)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و این را دانست که همۀ کارهای نیک و اعمال خوب را به نیروی خرد می‌توان از آنِ خود کرد، (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000055",
+  "Sequence": 55,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ت‌ا‌غفقفقثی‌ا‌ خل‌غصت‌ا‌ صقثآ‌ا‌ا‌ت‌ا‌ا‌ فل‌ا‌ا‌ غآ‌فقثآ‌ا‌ت‌صقث : سثآ‌ا‌ئ : غنتا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud tuxšāg abāyēd būdan pad hušnūdīh ī mēnōg ī xrad, (Anklesaria, 1913, p.8)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و باید در خشنودی مینوی خرد کوشاتر شد، (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000056",
+  "Sequence": 56,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "ا‌ ه‌ ة‌ فل‌ا‌خل‌ فل‌ا‌ا‌ صل‌فقثآ‌ : سثآ‌ا‌ئ : غنت‌ا‌ ی‌ا‌ت‌ا‌ا‌ ت‌ا‌غفقفقثی‌ت‌ج صقثآ‌ا‌ا‌ت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud az ān frāz pad yazišn ī mēnōg ī xrad kardan tuxšāgtar būd. (Anklesaria, 1913, p.8)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و از آن به بعد، در ستایش کردن مینوی خرد کوشاتر شد. (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": "یادداشت: آنکساریا (1913, p.8) املای ʾycšn (ēzišn) در هر دو نسخۀ پهلوی (K43, TD2) را به‌صورت ycšn تصحیح کرده است."
+ },
+ {
+  "Code": "151000057",
+  "Sequence": 57,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "خقث# ه‌ ة‌ سثآ‌ا‌ئ : غنت‌ا‌ سثآ‌فقثآ‌ ا‌ ی‌غشی‌ا‌ : ة‌ صقثآ‌غی‌ جع ت‌ا‌ا‌ غآ‌ب‌فقث فل‌صت‌غی‌ثآ‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pas az ān mēnōg ī xrad menišn ud kāmag ī ān dānāg rāy tan awiš paydāgēnīd, (Anklesaria, 1913, p.8)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پس از آن، مینوی خرد برای اندیشه و کامۀ آن دانا، تنِ [خویش] را بدو نمایاند، (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000058",
+  "Sequence": 58,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "خل‌فقث غآ‌ب‌فقث ثآ‌فل‌ت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "u-š awiš guft (Anklesaria, 1913, p.8)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بدو گفت"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000059",
+  "Sequence": 59,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "عط ثآ‌ضت‌ا‌ : ضت‌غئصت‌غج فقثفل‌ئج ه‌ خقثجغئصقث : فل‌خقثجا‌م/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū: dōst ī stāyīdār weh az ahlāyīh ī pahlom. (Anklesaria, 1913, p.8)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که: ای دوستِ ستاینده، نیکی (متن: نیک) از برترین تقدس است، (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": "یادداشت: «برترین تقدس» ترجمۀ ahlāyīh ī pahlom است که خود برگردانیدۀ دو کلمۀ اوستایی «اشم‌وهو» است که نام دعای معروف زردشتیان است (صورت کامل آن «اشم‌وهو اَستی» است، یسن 27، بند14). به احتمال زیاد در اینجا غرض همین دعاست. زیرا پس از این که «دانا» به دین مزدیسنی ایمان کامل پیدا می‌کند، روح خرد این دعا را که در واقع در حکم ایمان به دین است بر او می‌خواند. (تفضلی، 1379، ص 19، پا 3)"
+ },
+ {
+  "Code": "151000060",
+  "Sequence": 60,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "خل‌جغصق ب‌ا‌صقثآ‌ا‌ ه‌ ج سثآ‌ا‌ئ : غنت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "āfrāh xwāh az man, mēnōg [ī] xrad, (Anklesaria, 1913, p.8)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "از من، مینوی خرد، تعلیم خواه، (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ },
+ {
+  "Code": "151000061",
+  "Sequence": 61,
+  "ChapterCode": "151000",
+  "Text": [
+   {
+    "Section": "عط‌ت‌ جغصقآ‌سع صقثآ‌ا‌ا‌م ا# غآ‌فقثآ‌ا‌ت‌صقث : صـقثآ ا‌ فقثفل‌ئجغآ‌ ا‌ فل‌ا‌ا‌ ئصت‌خقث صقثجفقثآ‌ا‌ : ت‌ا‌ا‌ ا‌ فل‌ا‌ا‌ سثآ‌ا‌ئ ب‌ا‌خت‌غجصقث : جا‌ب‌غآ‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū-t rāh-nimāy bawēm ō hušnūdīh ī yazadān ud wehān ud pad gētīg dārišn ī tan ud pad mēnōg bōxtārīh ī ruwān. (Anklesaria, 1913, p.8)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "تا تو را به‌سوی خشنودی ایزدان و نیکان، و در گیتی به نگاهداری تن و در مینو به رستگاری روان راهنما باشم. (تفضلی، 1379، ص 19)"
+   }
+  ],
+  "Note": ""
+ }
+]

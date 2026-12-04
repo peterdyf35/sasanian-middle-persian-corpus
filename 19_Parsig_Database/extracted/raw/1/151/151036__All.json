@@ -1,0 +1,741 @@
+[
+ {
+  "Code": "151036000",
+  "Sequence": 0,
+  "ChapterCode": "151036",
+  "Transcription": [
+   {
+    "Section": "sīh ud šašom pursišn bun"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": ""
+   }
+  ]
+ },
+ {
+  "Code": "151036001",
+  "Sequence": 1,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ئئصت‌ا‌ صقثآ‌غی‌ ا# سثآ‌ا‌ئ : غنت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pursīd dānāg ō mēnōg ī xrad (Anklesaria, 1913, p.106)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پرسید دانا از مینوی خرد (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036002",
+  "Sequence": 2,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "عط غآ‌فقثآ‌ت‌خقثآ‌ا‌ فل‌ا‌ا‌ چ‌ا‌ئ جغصق ا‌ ب‌خقثآ‌ : ی‌ا‌فل‌ی‌ا‌ ا# ا‌غفقفت‌ا‌ ا‌ئفقث صقثمت‌ا‌ا‌ئ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū: mardōmān pad čand rāh ud wihān ī kirbag ō wahišt wēš rasēnd? (Anklesaria, 1913, p.106)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که مردمان به چند راه و بهانه نیک، به بهشت بیشتر می‌رسند؟ (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036003",
+  "Sequence": 3,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "سثآ‌ا‌ئ : غنت‌ا‌ فل‌ضقثآ‌ا‌ ی‌ا‌ت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "mēnōg ī xrad passox kard (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "مینوی خرد پاسخ داد (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036004",
+  "Sequence": 4,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "عط فل‌نت‌ا‌م ی‌ا‌فل‌ی‌ا‌ جخت‌صقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kū: fradom kirbag rādīh, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "که نخستین کارِ نیک، رادی (=بخشندگی)، (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036005",
+  "Sequence": 5,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ صت‌ظ‌ج جغضت‌صقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud dudīgar rāstīh, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و دوم راستی، (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036006",
+  "Sequence": 6,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ضت‌ظ‌ج ضل‌غصقصقثجصقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud sidīgar spās-dārīh, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و سوم سپاسداری، (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036007",
+  "Sequence": 7,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ چ‌خقثجا‌م غآ‌ا‌صقآ‌ئصقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud čahārom hunsandīh, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و چهارم خرسندی (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036008",
+  "Sequence": 8,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ فل‌ا‌چ‌ا‌م ا‌ثآ‌ی‌صقث ی‌ا‌ت‌ا‌ا‌ خل‌غضت‌ا‌ا‌ : فل‌ا‌ا‌ فقثفل‌ئجغآ‌ ا‌ ثآ‌ضت‌ا‌ صقثآ‌ا‌ا‌ت‌ا‌ا‌ : ا# ی‌ا‌غ غئفقث/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud panǰom nēkīh kardan *abāyistan ī pad wehān ud dōst būdan ī ō har kas, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و پنجم آرزوی نیکی کردن برای نیکان و دوست بودن با هر کس (نک: تفضلی، 1379، ص 51)"
+   }
+  ],
+  "Note": "یادداشت: تفضلی احتمالاً با تصحیح واژه dōst به drust چنین ترجمه کرده است: «... و درست بودن به هر کس»."
+ },
+ {
+  "Code": "151036009",
+  "Sequence": 9,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ فقثفقثآ‌م فل‌ا‌ا‌ ثآ‌ه‌ خل‌خقآ‌سغآ‌ا‌ صقثآ‌ا‌ا‌ت‌ا‌ا‌ عط غصقمقثآ‌ ا‌ ثشظ‌ ا‌ ی‌ا‌غ ا‌ثآ‌ی‌صقث : ئصت‌خقث ا‌ سثآ‌ا‌ئ ه‌ صـت‌غج غآغآسغ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud šašom pad ēn abēgumān būdan kū asmān ud zamīg ud har nēkīh ī gētīg ud mēnōg az dādār ohrmazd, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و ششم به این بی‌گمان بودن که آسمان و زمین و هر نیکی گیتی و مینو آفریدگار اورمزد است، (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036010",
+  "Sequence": 10,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ خل‌ت‌ا‌م خل‌ئصقآ‌سغآ‌صقث : فل‌ا‌ا‌ ثآ‌ه‌ عط غشغی‌ غآ‌غی‌صقث ا‌ فل‌صت‌خقثجی‌ا‌ ه‌ خقثجه‌ا‌ : ئجا‌ا‌ئ : صل‌ئضت‌ی‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud haftom abēgumānīh ī pad ēn kū hamāg anāgīh ud petyārag az ahreman ī druwand ī gizistag, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و هفتم بی‌گمانی به این که هر بدی و آسیب از اهریمن بدکار ملعون است، (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036011",
+  "Sequence": 11,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ غفقفت‌ا‌م خل‌خقآ‌سغآ‌صقث : فل‌ا‌ا‌ جئضت‌خقثصل‌ ا‌ ت‌ا‌ا‌ : فل‌ضقآ‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud haštom abēgumānīh ī pad rist-āxēz ud tan ī pasēn, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و هشتم بی‌گمانی به رستاخیز و تن پسین (تفضلی، 1379، ص 51)"
+   }
+  ]
+ },
+ {
+  "Code": "151036012",
+  "Sequence": 12,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ا‌غآ‌م ه‌ا‌ جا‌ب‌غآ‌ا‌ ثآ‌فقفقثجم جع غآ‌صت‌ا‌ی‌صـت‌ا‌ اخقآا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud nohom kē ruwān dōšāram rāy xwēdōdah kunēd, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و نهم کسی که برای دوستی با روان با نزدیکان ازدواج کند، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036013",
+  "Sequence": 13,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ صـقثآ‌م ه‌ا‌ ضت‌ا‌جصقث جغصقآ‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud dahom kē stūrīh rāyēnēd, (Anklesaria, 1913, p.107)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و دهم کسی که امور قیمومت را بر عهده گیرد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036014",
+  "Sequence": 14,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ﺀ ب‌ا‌م ه‌ا‌ فل‌جغجا‌ا‌ا‌ت‌ا‌غفقفقثی‌صقث اخقآ‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud yāzdahom kē frārōn-tuxšāgīh kunēd, (Anklesaria, 1913, p.108)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و یازدهم کسی که کوشش نیکوکارانه کند، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036015",
+  "Sequence": 15,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ثآ‌خل‌صقثآ‌م ه‌ا‌ فل‌ا‌ا‌ ثآ‌ه‌ خل‌صل‌ی‌ا‌ ا‌صقثصقآ‌ا‌ : سغئئصت‌غآ‌ا‌ خل‌ئصقآ‌سغآ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud dwāzdahom kē pad ēn abēzag weh-dēn ī māzdēsnān abēgumān, (Anklesaria, 1913, p.108)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و دوازدهم کسی که به این بهدین پاک مزدیسنان بی‌گمان باشد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036016",
+  "Sequence": 16,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ئئصل‌صقثآ‌م ه‌ا‌ فل‌ا‌ا‌ غآ‌ا‌ج ا‌ خل‌گغج : ی‌ا‌غ غئفقث غآ‌چ‌فقثم صقثآ‌ا‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud sēzdahom kē pad hunar ud abzār ī har kas hučašm bawēd, (Anklesaria, 1913, p.108)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و سیزدهم کسی که نسبت به هنر و افزار هر کسی نیک‌چشم (=بی‌حسد) باشد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036017",
+  "Sequence": 17,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ چ‌خقثجصقثآ‌م ه‌ا‌ غآ‌چ‌فقثشصقث : فقثفل‌ئجغآ‌ا‌ ب‌ا‌صقثآ‌ا‌صت‌ ا‌ ب‌ا‌فل‌فقثه‌چ‌ فل‌ا‌ا‌ فقثفل‌ئجصقث : % فقثفل‌ئجغآ‌ا‌ غئصت‌ا‌ا‌صت‌ا‌ غآ‌چ‌فقثم صقثآ‌ا‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud čahārdahom kē hučašmīh ī wehān xwāhēd ud xwad-iz pad wehīh ī andar wehān wēnēd hučašm bawēd, (Anklesaria, 1913, p.108)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و چهاردهم کسی که نیک‌چشمی نیکان را خواهد و خود نیز نسبت به نیکیی که در نیکان می‌بیند نیک‌چشم باشد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036018",
+  "Sequence": 18,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ فل‌غآ‌چ‌صقثآ‌م ه‌ا‌ ثآ‌فقفقثجم : فقثفل‌ئجغآ‌ا‌ ب‌ا‌صقثآ‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud pānzdahom kē dōšāram ī wehān xwāhēd, (Anklesaria, 1913, p.108)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و پانزدهم کسی که دوستی نیکان را خواهد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036019",
+  "Sequence": 19,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ فقفقثآ‌گصقثآ‌م ه‌ا‌ ی‌ثآ‌ا‌ ا‌ ا‌ت‌ثآ‌فقفقثجشصقث ه‌ سثآ‌فقثآ‌ا‌ جغظ‌ صقثصقآ‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud šāzdahom kē kēn ud wad-dōšāramīh az menišn dūr dārēd, (Anklesaria, 1913, p.108)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و شانزدهم کسی که کین و دشمنی را از اندیشه دور دارد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036020",
+  "Sequence": 20,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ خل‌ت‌صقثآ‌م ه‌ا‌ غجئفقثی‌ا‌ : خل‌غجا‌ا‌ا‌ جغ ئئجا‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud haftdahom kē arešk ī abārōn nē barēd, (Anklesaria, 1913, p.108)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و هفدهم کسی که رشک زشت نبرد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036021",
+  "Sequence": 21,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ غفقفت‌صقثآ‌م ه‌ا‌ ا‌جا‌ا‌ی‌غشی‌صقث جغ اخقآا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud haštdahom kē waran-kāmagīh nē kunēd, (Anklesaria, 1913, p.108)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و هجدهم کسی که میل به شهوت نکند، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036022",
+  "Sequence": 22,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ا‌ا‌گصقثآ‌م ه‌ا‌ غآ‌غفقفت‌صقث جا‌ت‌ه‌ غئفقث جغ اخقآ‌اصت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud nōzdahom kē anāštīh abāg kas nē kunēd, (Anklesaria, 1913, pp.108-109)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و نوزدهم کسی که دشمنی با کسی نکند، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036023",
+  "Sequence": 23,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ا‌ئضت‌ا‌م ه‌ا‌ فل‌ا‌ا‌ ه‌ثآم : ا‌ت‌نت‌ ا‌ غآ‌چ‌صت‌ا‌ ب‌ئفقث جغ ئئجا‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud wīstom kē pad tis ī widard ud uzīd bēš nē barēd, (Anklesaria, 1913, p.109)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیستم کسی که برای چیز گذشته و از‌دست‌رفته غم نخورد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036024",
+  "Sequence": 24,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ج‌ب‌ا‌م ه‌ا‌ غئفقثم ا# ت‌ا‌ا‌ جغ فقثظ‌ا‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "wīst [ud] yakom kē xēšm ō tan nē hilēd, (Anklesaria, 1913, p.109)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیست و یکم کسی که خشم را به تن راه ندهد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036025",
+  "Sequence": 25,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ج‌ثب‌ا‌م ه‌ا‌ ا‌ا‌ئ جع ا‌ا‌غصق جغ اخقآا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud wīst [ud] dowom kē nang rāy wināh nē kunēd, (Anklesaria, 1913, p.109)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیست و دوم کسی که برای ننگ (=آبرو) گناه نکند، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036026",
+  "Sequence": 26,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ج‌غب‌ا‌م ه‌ا‌ غفقثئصـقثآ‌صقث جع ب‌ا‌فقفقثضل‌ ی‌غشی‌ جغ ا‌نل‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud wīst [ud] seyom kē aǰgahānīh rāy būšāsp kāmag nē warzēd, (Anklesaria, 1913, p.109)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیست و سوم کسی که از روی کاهلی میل به خواب مفرط (تحت‌اللفظی: بوشاسب، گوشاسب) نکند، (تفضلی، 1379، ص 52)"
+   }
+  ],
+  "Note": "یادداشت: būšāsp kāmag nē warzēd تحت‌اللفظی به معنی «کامِ بوشاسب را برنیاورَد، خواست بوشاسب را انجام ندهد». بوشاسب، دیوِ کاهلی و خواب مفرط است. (نیز نک: مینوی خرد فصل1، بند29؛ فصل15، بند57)"
+ },
+ {
+  "Code": "151036027",
+  "Sequence": 27,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ج‌عب‌ا‌م ه‌ا‌ فل‌ا‌ا‌ صـقثآ خل‌خقآ‌سغآ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud wīst [ud] čahārom kē pad yazadān abēgumān, (Anklesaria, 1913, p.109)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیست و چهارم کسی که نسبت به ایزدان بی‌گمان باشد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036028",
+  "Sequence": 28,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ج‌غب‌ثب‌ا‌م ه‌ا‌ فل‌ا‌ا‌ غصت‌صقث : ا‌غفقفت‌ ا‌ ثآ‌فقفقثآ‌ ا‌ غشغج : فل‌ا‌ا‌ جا‌ب‌غآ‌ ا‌ غآ‌خقثجصقث : فل‌ا‌ا‌ ا‌غفقفت‌ا‌ ا‌ غآ‌غی‌صقث : فل‌ا‌ا‌ ثآ‌فقفقثآ‌ا‌ خل‌خقآ‌سغآ‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud wīst [ud] panǰom kē pad astīh ī wahišt ud dušox ud āmār ī pad ruwān ud xwāhrīh ī pad wahišt ud anāgīh ī pad dušox abēgumān, (Anklesaria, 1913, p.109)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیست و پنجم کسی که به هستی بهشت و دوزخ و حساب روان و خوشی در بهشت و بدی در دوزخ بی‌گمان باشد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036029",
+  "Sequence": 29,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ج‌غب‌غب‌ا‌م ه‌ا‌ ه‌ ضل‌گئصقث ا‌ چ‌فقثم غجئفقثی‌ا‌ا‌صقث ا‌فل‌فقثه‌ ت‌ا‌ا‌ فل‌خقثجصل‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud wīst [ud] šašom kē az spazgīh ud čašm-areškīh (xwēš-tan) pahrēzēd, (Anklesaria, 1913, p.109)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیست و ششم کسی که از افترا و رشک با چشم پرهیز کند، (تفضلی، 1379، ص 52)"
+   }
+  ],
+  "Note": "یادداشت: xwēš-tan را انکساریا بر اساس متن پازند افزوده است، تحت‌اللفظی به معنی «...خویشتن را محافظت کند؛ ...خود را دور دارد». (نیز نک: مینوی خرد، همین فصل، بند32 و 34) "
+ },
+ {
+  "Code": "151036030",
+  "Sequence": 30,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ج‌عب‌غب‌ا‌م ه‌ا‌ ب‌ا‌فل‌فقثه‌ ا‌ثآ‌ی‌صقث اخقآا‌صت‌ ا‌ ا‌#چ‌ غئفقفقثآ‌ خل‌جغصق : ا‌ثآ‌ی‌ صقثب‌ا‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud wīst [ud] haftom kē xwad nēkīh kunēd ud ō-z kasān āfrāh ī nēk dahēd, (Anklesaria, 1913, p.109)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیست و هفتم  کسی که خود نیکی کند و به دیگران نیز تعلیم نیک دهد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036031",
+  "Sequence": 31,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ج‌عب‌عب‌ا‌م ه‌ا‌ فقثفل‌ئجغآ‌ غصقب‌غج ا‌ ئئجصت‌جغآ‌ا‌ غشثشغج صقثآ‌ا‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud wīst [ud] haštom kē wehān ayār ud wattarān hamēmāl bawēd, (Anklesaria, 1913, pp.109-110)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیست و هشتم کسی که نیکان را یار و بدان را دشمن باشد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036032",
+  "Sequence": 32,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ ج‌غب‌غب‌‌غب‌ا‌م ه‌ا‌ ه‌ فل‌جئفل‌ ا‌ غآ‌ت‌ ثآ‌فقثصقث ا‌فل‌فقثه‌ ت‌ا‌ا‌ فل‌خقثجصل‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud wīst [ud] nohom kē az frēb ud *(xwad-)dōšagīh xwēš-tan pahrēzēd, (Anklesaria, 1913, p.110)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و بیست و نهم کسی که از فریب و [خود]خواهی خود را دور دارد، (تفضلی، 1379، ص 52)"
+   }
+  ],
+  "Note": "یادداشت: املای واژۀ (xwad-)dōšagīh را انکساریا به‌صورت (hwt)-dwšyh نوشته است و hwt را بر اساس متن پازند به کلمه افزوده است."
+ },
+ {
+  "Code": "151036033",
+  "Sequence": 33,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ جي‌ا‌م ه‌ا‌ ئجا‌ب‌ا‌ ا‌ غآ‌غضت‌ا‌ جغ ثه‌ا‌ا‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud sīhom kē drō ud anāst nē gōwēd, (Anklesaria, 1913, p.110)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و سی‌ام کسی که دروغ و ناراست نگوید، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036034",
+  "Sequence": 34,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ جي‌ب‌ا‌م ه‌ا‌ ه‌ س‌ت‌ا‌غآ‌ئجا‌چ‌صقث ا‌فل‌فقثه‌ ت‌ا‌ا‌ ضـت‌ا‌ فل‌خقثجصل‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud sīh [ud] yakom kē az mihrōdruǰīh xwēš-tan saxt pahrēzēd, (Anklesaria, 1913, p.110)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و سی و یکم کسی که خود را از پیمان‌شکنی سخت دور دارد، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036035",
+  "Sequence": 35,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ جي‌اثب‌ا‌م ه‌ا‌ صقآ‌ت‌ ا‌ ا‌ثآ‌ی‌صقث : ا‌فل‌فقثه‌ ب‌ا‌صقثآ‌ا‌ضت‌ا‌ا‌ جع ه‌ غآ‌غی‌صقث : غئفقفقثآ‌ فل‌خقثجصل‌ اخقآا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud sīh ud dowom kē sūd ud nēkīh ī xwēš xwāstan rāy az anāgīh ī kasān pahrēz kunēd, (Anklesaria, 1913, p.110)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و سی و دوم کسی که برای خواستن سود و نیکی خویش از بدی به دیگران پرهیز کند، (تفضلی، 1379، ص 52)"
+   }
+  ]
+ },
+ {
+  "Code": "151036036",
+  "Sequence": 36,
+  "ChapterCode": "151036",
+  "Text": [
+   {
+    "Section": "ا‌ جي‌اغب‌ا‌م ه‌ا‌ ا‌ثشغجغآ‌ ا‌ غجشئفقفت‌غآ‌ ا ی‌غجصقثی‌غآ‌ جع ئئفل‌ا‌چ‌غآ‌ی‌صقث اخقآا‌صت‌ا‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ud sīh ud seyom kē wēmārān ud armēštān ud kārdāgān rāy spinǰānagīh kunēd. (Anklesaria, 1913, p.110)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "و سی و سوم کسی که بیماران و عاجزان و مسافران را مهمانی کند. (تفضلی، 1379، ص 52)"
+   }
+  ]
+ }
+]

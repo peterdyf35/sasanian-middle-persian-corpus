@@ -1,0 +1,9 @@
+{
+ "groups": 4,
+ "books": 126,
+ "chapters": 334,
+ "paragraph_fetches": 334,
+ "paragraph_fa_fetches": 0,
+ "skipped_existing": 0,
+ "failures": []
+}

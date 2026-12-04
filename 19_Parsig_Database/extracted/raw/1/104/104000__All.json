@@ -1,0 +1,827 @@
+[
+ {
+  "Code": "104000000",
+  "Sequence": 0,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "ا‌صقثحـت فل‌جغآ‌ فل‌ئجا‌چ‌ : جغضت ‌ثآ‌فل‌ت‌غج : فل‌نل‌غآ‌ی‌ ه‌صقث [ثآ‌فل‌ت]‌ عط‌م غآ‌گه‌ت‌ غآ‌ه‌صت‌ا‌ غنت‌ ا‌صقث سثآ‌ا‌ئ ی‌ا‌ا‌فقثآ‌ : ئصت‌ثب ی‌ا‌غ ه‌ثآم‌ب فل‌ا‌ا‌ غنت‌ ب‌خت‌ ظ‌ا‌ثه‌ا‌صت‌ اجه‌ [:] فل‌ا‌ج‌ غنت‌ غشئفقثی‌ غضقثآ‌ اجه‌ : ثآ‌فقفقثنت‌ غشئفقثی‌ فل‌ا‌ا‌ جا‌چ‌ ثب غآ‌ه‌ئ گئفقفقثآ‌ ه‌‌ ا‌فل‌فقثه‌ ی‌ا‌ا‌فقثآ‌ غضقثآ‌ خقآ‌ی‌ ة‌ : ا‌چ‌صت‌غج ا‌ خقآ‌ی‌ ة‌ : ا‌ت‌ غنت‌ ة‌ : ا‌چ‌صت‌غج ه‌‌‌ غنت‌ گئفقث غصت‌ ة‌ : ا‌ت‌غنت‌ ه‌‌ غآ‌فقث گئفقث فل‌ا‌ا‌ ت‌ا‌ا‌ جا‌صت‌ ثب غآ‌ه‌ئ صقثآ‌غی‌ : ا‌چ‌صت‌غج : خل‌گغجغآ‌ه‌ئ ئضت‌ا‌ب‌ج : غنت‌ ئضت‌ا‌ب‌ج غمت‌ جغ غآ‌غضت‌ی‌ صقآ‌ا‌ خل‌گغجغآ‌ه‌ئ غمت‌ جغ خل‌نت‌ا‌ا‌ ثب غآ‌ه‌ئ ا‌ثشغج : ا‌خـل‌غآ‌ [خقآ‌ی]‌ ه‌‌ا‌ فل‌ا‌ا‌ ا‌فل‌فقثه‌ت‌ا‌ا‌ ه‌‌ضت‌ی‌ج ا‌ ضت‌غشب‌ی‌"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "wehzād farrox pērōz ī rāst-guftār ī frazānag-saxwan [guft] kū-m uzmūd hēd: xrad weh mēnōg; kunišn ī gētīg har tis-ē pad xrad baxt ēstēd; ōy [ī] purr-xrad hamēšag āsān ōy ī duš-xrad hamēšag pad ranǰ; dō hēnd ī-šān az xwēš kunišn āsān ēk ān ī wizīdār ud ēk ān ī wad-xrad; ān ī wizīdār az xrad ī-š ast ān ī wad-xrad az ōš ī-š pad tan nēst; dō hēnd dānāg ī wizīdār ī abzārōmand: dastwar ī xrad dastwar ka nē xwāstag, dēn-abzārōmand ka nē abar-tan. dō hēnd wēmār ī wiyābān: [ēk] kē pad xwēš-tan mustgar ud stambag…. (Jamasp-Asana, 1913, p.73)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "[به نام دادار اورمزد؛ اندرز بهزاد فرخ پیروز]؛ بهزاد فرخ پیروز راست‌گفتارِ فرزانه‌سخن [گفت] که من آزمودم: خرد بهترین مینو [است]؛ در کنش گیتی هر چیزی بر اساس خرد مقدر شده است؛ او [که] پرخرد [است]  همیشه در آسایش و او که دُش‌خرد [است] همیشه در رنج [است]؛ دو [کس] هستند که ایشان را از کنش خویش آسایش [است] یکی آن که گزیدار و یکی آن که بدخرد، آن که گزیدار از خردی که دارد، آن بدخرد از هوشی که در تن ندارد؛ دو [گروه] هستند دانای گزیدارِ ابزارمند: دستور که [او را] خرد دستور [است] حتی اگر دارایی نه [دارد]، [دوم کسی که او را] دین ابزار است اگر مغرور نه [باشد]؛ دو [کس] بیمارِ سرگردان هستند: [یکی] کسی که نسبت به خویش ظالم و ستمگر [است]... (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Wehzād Farrox Pērōz, true-speaking and of wise words said: I have experienced [that] wisdom is best. Everything concerning spiritual and material actions is ordained by wisdom. He who is full of wisdom is always at ease; he who is unwise is always in trouble. There are two [persons] who are always at ease as a result of their own deeds: one who is discriminating and one who is foolish. He who is discriminating owing to the wisdom he possesses, and he who is foolish owing to the awareness which is not in his person. There are two wise, discriminating and talented men: the man of religious authority whose [own] authority is wisdom, even if he has no wealth, and the talented man in religion as long as he is not arrogant. There are two ailing and deluded [men]: he who is oppressive and tyrannous to himself. . . (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000001",
+  "Sequence": 1,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "جا‌ت‌ه‌ ت‌ا‌غفقفقثی‌ صقثآ‌ا‌ا‌صت‌ ا‌ ی‌ا‌فل‌ی‌ غآ‌ثآ‌چ‌صت‌ ا‌ ه‌‌ غآ‌ئفقثی‌غجصقث ب‌ا‌غ جغ ا‌نت‌صت‌ ا‌صت‌ا‌ج صقثآ‌ا‌ا‌صت‌ فل‌ا‌ا‌ ب‌خت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "…abāg tuxšāg bawēd ud kirbag handōzēd ud az xwēš-kārīh be nē wardēd wīdwar bawēd pad baxt. (Jamasp-Asana, 1913, p.74)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": " با...کوشا باشید، و کرفه اندوزید و از خویشکاری برنگردید، به بخت راضی باشید. (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "who is diligent and stores up good deeds, and does not turn away from his duty, and is resigned to his lot, (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000002",
+  "Sequence": 2,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ ا‌فل‌فقثه‌ت‌ا‌ا‌ : ا‌ضت‌خقثآ‌ جغ صقثآ‌ا‌ا‌صت‌ ا‌ فل‌ا‌ا‌ ا‌ئصقآ‌ت‌ا‌م ا‌ا‌غصق خقثآ‌ا‌صقآ‌ئ ا‌ فل‌ا‌ا‌ خل‌نت‌م خل‌گغج غصت‌ جغ ئجغصقآ‌صت‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad xwēš-tan <ī> wistāx nē bawēd ud pad *nihangtom wināh ahunsand ud pad abardom abzār ast nē drāyēnēd. (Jamasp-Asana, 1913, p.74)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "به خویشتن مغرور نباشید، نسبت به کوچک‌ترین گناه ناخرسند [و ناراضی باشید] و [حتی] به‌سبب برترین ابزار [و مهارت و قابلیتی که شما را] است، هرزه‌ نگویید .  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "and is not over-confident in himself, and is discontented with the least sin [he has committed], and does not boast about his greatest resources, (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000003",
+  "Sequence": 3,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ خل‌گغج [:] غئفقث ی‌غج جغ اخقآا‌‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad abzār [ī] kas kār nē kunēd. (Jamasp-Asana, 1913, p.74)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": " با ابزارِ [دیگر] کس کار نکنید. (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "and does not do his work with the help or other people's means, (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000004",
+  "Sequence": 4,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "[فل‌ا‌ا]‌ غفقثصـقثآ‌صقث ب‌خت‌ جغ ب‌ا‌غ ی‌ا‌ا‌فقثآ‌ جغ غم‌غنقآ‌صتا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "[pad] aǰgahānīh, baxt *nē bē kunišn *rāy āmārēnēd. (Jamasp-Asana, 1913, p.74)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "[از روی] سستی [و کاهلی]، نه بخت را، بلکه کنش را به حساب آورید.  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "and attributes sloth not to destiny but to [his own] doing, (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000005",
+  "Sequence": 5,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "فل‌ا‌ا‌ صقآ‌ت‌ ت‌ا‌غفقفقثی‌ [ا]‌ ا‌چ‌صت‌غج ا‌ فل‌ا‌ا‌ ب‌خت‌ ا‌ضت‌خقثآ‌ غآ‌سغآ‌غی‌ غآ‌ی‌غشی‌ فل‌ا‌ا‌ ب‌خت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "pad sūd tuxšāg [ud] wizīdār ud pad baxt wistāx <homānāg> hukāmag pad baxt. (Jamasp-Asana, 1913, p.74)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "برای سود کوشا [و] گزیدار، و به بخت معتمِد [و] کامکار به بخت [باشید]. (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "and is diligent and discriminating as to attaining profit, and relies on destiny and is happy (hukāmag) with it. (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000006",
+  "Sequence": 6,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "سه‌م غآ‌گه‌ت‌ ی‌ا‌غ ئئجصقث ه‌‌ صقثم غشغی‌ ب‌ا‌نت‌ا‌ا ه‌‌ غنت‌ فل‌جخقثآ‌صقث ا‌ فل‌جئصـت‌فقثآ‌ا ه‌‌ غنت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē-m uzmūd: har wad az dām hamāg burdan az xrad frāxīh ud frayādišn az xrad. (Jamasp-Asana, 1913, p.74)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زیرا آزمودم: هر بدی را از همۀ آفریدگان بردن [و دور کردن] از خرد [است] و فراخی و یاری نیز از خرد [است].  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "For I have experienced that every evil can be removed from all creatures by means of wisdom. Prosperity and help come from wisdom. (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000007",
+  "Sequence": 7,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "سه‌ ثب‌ا‌غ ا# جب‌غ خل‌جخل‌ ه‌‌ غنت‌ ئگئجا‌ا‌صت‌ ا‌ ه‌‌ فقثی‌خل‌ت‌ت‌ا‌م غجا‌ئئفل‌ غنت‌ ب‌ا‌چ‌ثآ‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē mard ō wuzurg abrāz <az> xrad nayēd ud az škefttom … (?) xrad bōzēnēd. (Jamasp-Asana, 1913, p.74)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زیرا مرد را به سربلندی بزرگ، خرد راهنمایی می‌کند و  از سخت‌ترین [بلا] خرد می‌رهاند.   (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "For wisdom leads man to a high position and saves him from the harshest calamities. (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000008",
+  "Sequence": 8,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "غنت‌ صقثفقفت‌غج ا‌ فل‌غآ‌غی‌ : صقثآ‌ غنت‌ ب‌ا‌خت‌غج ا‌ فل‌جصـت‌غی‌ : ت‌ا‌ا/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "xrad dāštār [ud] pānāg ī gyān, xrad bōxtār ud frayādāg ī tan. (Jamasp-Asana, 1913, pp.74-75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "خرد، داشتار [و نگهدارنده و] پناهِ جان، خرد نجات‌دهنده و فریادرس [و یاور] تن [است].  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Wisdom is the protector and supporter of the soul. Wisdom is the saviour and helper of the body. (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000009",
+  "Sequence": 9,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "صقثمت‌ا‌ا‌ئ % ت‌ا‌ب‌غآظ‌صقث غنت‌ فقثفل‌ئج ا‌ فل‌ا‌ا‌چ‌ ی‌م چ‌ب‌ا‌صقث غنت‌ فل‌غآ‌ی‌ت‌ج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "<rasēnd> andar tuwānīgīh xrad weh, ud pad-iz kam-xīrīh xrad pānagtar. (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "در توانایی (توانگری؟) خرد بهتر [است]، نیز در کم‌چیزی، خرد پناه‌تر [است].  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "In opulence wisdom is best. In indigence, too, wisdom is more protecting. (Tafazzoli, 1972, p. 211)"
+   }
+  ]
+ },
+ {
+  "Code": "104000010",
+  "Sequence": 10,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "نت‌سه‌ فل‌ا‌ا‌ غصقب‌غجصقث : غنت‌ فقثفل‌ئج ت‌سه‌ فل‌ا‌ا‌ فل‌ا‌فقفت‌فل‌ا‌خقثصقث غنت‌ فل‌غآ‌ی‌ت‌ج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ēdar pad ayārīh <ī> xrad weh, ānōh pad pušt-panāhīh xrad pānagtar. (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اینجا [و در این جهان] برای یاری، خرد بهتر [است]، آنجا [و در آن جهان] برای پشتیبانی [و اتکاء] خرد پناه‌تر [است]. (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Here 1 wisdom is best for help, There wisdom is more protecting as a support…(Tafazzoli, 1972, p. 213) "
+   }
+  ]
+ },
+ {
+  "Code": "104000011",
+  "Sequence": 11,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "خل‌گغج فل‌ا‌ا‌ غنت‌ فل‌خت‌خقثآ‌ا‌صت‌ج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "…abzār pad xrad pādyāwandtar. (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": " ........... ابزار با خرد نیرومندتر [است] (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Resources are more powerful on account of wisdom. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000012",
+  "Sequence": 12,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "فقثم فل‌ئجخقي‌ ه‌‌ غنت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "nām payrāyag az xrad (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پیرایۀ نام از خرد [است].  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "The adornment of one's name is from wisdom. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000013",
+  "Sequence": 13,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "جخت‌صقث فل‌ا‌ا‌ غنت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "rādīh pad xrad (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "رادی به خرد [است] (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "13-14: Generosity is of more help through wisdom. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000014",
+  "Sequence": 14,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "فل‌جصـت‌فقثآ‌ظ‌ت‌ج غنت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "frayādišnīgtar xrad. (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "فریادرس‌تر خرد [است]. (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "13-14: Generosity is of more help through wisdom. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000015",
+  "Sequence": 15,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "ثآ‌ت‌ی ‌خل‌جا‌چ‌فقثآ‌صقث خل‌گغج فل‌ا‌ا‌ غنت‌ فقثئصت‌ا‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "dūdag-abrōzišnīh abzār pad xrad wihēd. (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "ابزارِ افروزش (/ افروختنِ) دوده، با خرد افکنده شود (= انجام شود(؟)). (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "The means of illuminating one's family are based ( ?) on wisdom. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000016",
+  "Sequence": 16,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "صقآا‌ خقآ‌جصقث ت‌ا‌غفقثصت‌غج [غنت]‌ جع صقثآ‌فقثآ‌ غنت‌ جع ضت‌غئئصت‌ی‌ت‌ج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "dēn-ēwarīh *tāštīgtar [xrad] rāy, dānišn xrad rāy stāyīdagtar. (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "دین‌باوری، برای [خرد] مطمئن‌تر، دانش برای خرد ستاییده‌تر [است].  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Certainty in religion is better established' on account of wisdom. Knowledge is more praised on account of wisdom. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000017",
+  "Sequence": 17,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "فل‌ت‌سغآ فل‌صت‌غی‌ت‌ج غنت‌ [جع] صقثآ‌فقثآ‌ غنت‌ جع ی‌غجظ‌ت‌ج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "paymān paydāgtar xrad [rāy], dānišn xrad rāy kārīgtar. (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "میانه‌روی [برای] خرد آشکارتر، و دانش برای خرد کارآمدتر [است].  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Moderation is more manifest on account of wisdom. Knowledge is more effective on account of wisdom. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000018",
+  "Sequence": 18,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "سه‌ ی‌ا‌غ ه‌‌ا‌فقث غنت‌ غصت‌ غآ‌ا‌نل‌ غصت‌ا‌ سه‌ ی‌ا‌غ ه‌‌ا‌فقث غنت‌ غصت‌ غآ‌غضت‌ی‌چ‌ غصت‌ سه‌ ی‌ا‌غ [ه‌‌ا]‌ ی‌غج ا‌ثآ‌ی‌ ب‌ا‌ا‌ فل‌ا‌ا‌ غنت‌ فقثئصت‌ا‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē har kē-š xrad ast hunar-iz ast, čē har kē-š xrad ast xwāstag-iz ast, čē har [kē] kār nēk bun pad xrad wihēd. (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زیرا هر که خرد دارد، هنر نیز دارد، هر که خرد دارد، خواسته [و ثروت] نیز دارد، زیرا هر [کسی] کار نیک را بر اساس خرد انجام می‌دهد.  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "For he who has wisdom also has virtue; for he who has wisdom also has wealth.For he whose deeds are good lays the foundation wisely. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000019",
+  "Sequence": 19,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "سه‌ ی‌ا‌غ ه‌‌ا‌ % غآ‌ب‌غم غمت‌ جگ فقثآ‌ت‌ گثآ‌ضت‌ ب‌ا‌غ خقث#صل‌ صـت‌ا‌ا‌ت‌ جغصق ا# فل‌ا‌غج/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē har kē andar āwām ka sad sāl zīwist bē pas-iz āmad rāh ō puhl. (Jamasp-Asana, 1913, p.75)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زیرا هر کس در زمان، حتی اگر صد سال زیست، اما سپس راه [او] به پل آمد [و ختم شد].  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "For everyone in time, even if he lived for a hundred years, eventually went the way to the Bridge. (Tafazzoli, 1972, p. 213) "
+   }
+  ]
+ },
+ {
+  "Code": "104000020",
+  "Sequence": 20,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "غآ‌صقثج عط ثآ‌ت‌ی‌ ت‌ا‌ب‌غظ‌ ب‌ا‌غ غمت‌ ه‌‌ ج‌ خل‌غج صقثآ‌ا‌ا‌صت‌ ج‌ سه‌ صقآ‌ت‌ غگ جغی‌ [ا]‌ جم غآ‌ثآ‌خت‌ : ی‌ب‌ئ غآ‌ب‌غجی‌ فقثآ‌ئ ا‌ئفقثه‌ : ا‌فل‌فقثه‌ جع/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "hangār kū dūdag tuwānīg, bē ka az tō appār bawēd tō čē sūd? *az *rāγ [ud] ram handōxt <ī> was hambārag šōy zan ī xwēš rāy…. (Jamasp-Asana, 1913, pp.75-76)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "انگار [و بیندیش] که دوده[ات] توانا [است]، اما اگر از تو ربوده شود، تو را چه سود؟ از راغ و رمه اندوختن، بسیار انبار، شوی زن خویش را... (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Supposing your family is rich, when [you die] and they are separated from you, what benefit will there be for you? What is the advantage to the husband in avariciously (āz rāy) gathering up money (dram) of which he has made a large store for his wife [to enjoy after his death] ? (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000021",
+  "Sequence": 21,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "سه‌ صقثآ‌غی‌ فل‌ا‌ا‌ ب‌ا‌ا‌ ی‌غج غآصت‌ا‌ا‌صت‌ ثآ‌فقفقثی‌غصق فل‌ا‌ا‌ جا‌ئفقثه‌ غئصت‌ا‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē dānāg pad bun kār dānēd dušāgāh pad sar wēnēd. (Jamasp-Asana, 1913, p.76)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "آنچه دانا در آغاز کار می‌داند، دش‌آگاه در پایان می‌بیند. (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "For a wise man knows his work at the beginning, [whereas] the ignorant sees it at the end. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000022",
+  "Sequence": 22,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "سه‌ غمت‌ ت‌ا‌ا‌ ا‌فقثآ‌فل‌ت‌ ا‌ ی‌غجفل‌ا‌ت‌ فقثی‌ضت‌ صقثآ‌چ‌ ه‌‌ ت‌ا‌ا‌ فل‌جه‌فقفت‌ ب‌ا‌غ ا‌گجا‌ا‌ت‌ ی‌جا‌ی‌غج ه‌‌ ی‌غج خقثضت‌ ا‌ ی‌غجفل‌ا‌ت‌ خل‌ثب‌ج ب‌ا‌غ ی‌ت‌جا‌ا‌ت‌ ی‌ئجا‌ی‌ ا‌گجا‌ا‌ت‌ ه‌‌ ی‌غجفل‌ا‌ت‌ ی‌ا‌ت‌ا‌ جا‌چ‌ا‌ج ا‌گجا‌ا‌ت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "čē ka tan wišuft ud kālbod škast gyān-iz az tan framōš be šud kirrōg-kār az kār āxist ud kālbod abēbar bē mānd kirrōg šud az kālbod kard ranǰwar šud. (Jamasp-Asana, 1913, p.76)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "زیرا زمانی‌که تن آشفت و کالبد شکست، جان نیز از تن فراموش بشد، صنعتگر از کار برخاست و کالبد بی‌بر بماند، هنر/ هنرور شد (=رفت)، از کالبد ساختن رنجور شد.  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "For when the body is decomposed and the form broken, the soul, too, is forgotten by the body, the artisan abandons his work (lit. rose up from work) and the form remains useless; the artisan goes away, having become wearied of making the form. (Tafazzoli, 1972, p. 213)"
+   }
+  ]
+ },
+ {
+  "Code": "104000023",
+  "Sequence": 23,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "ه‌‌ا‌ ثمقثآ‌ غآ‌ثآخت‌ چ‌فقثم ة‌ ثب‌ه‌ ا‌خقآ‌ا‌ت‌ : جغ خقثصل‌صت‌ جب‌ب‌سه‌ ة‌ ئنت‌ صـت‌ا‌ا‌ت‌ : جغ چ‌ا‌صقآ‌صت‌ صقه‌ ة‌ فقثی‌ضت‌ : جغ جا‌ئصت‌ ا‌ جئجه‌ ة‌ فقثی‌ضت‌ [:] جغ ضقفت‌ا‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "kē zamān hanǰuxt čašm ān xwamn grift ī nē āxēzēd dil ān dard āmad ī nē *čandēd dast ān škast ī nē rōyēd ud pāy ān škast [ī] nē rawēd. (Jamasp-Asana, 1913, p.76)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "کسی که زمان را جفت شد (=به آخر زندگی رسید)، چشم آن [گونه] خواب گرفت که [دیگر] برنخیزد، دل آن [گونه] درد آمد که [دیگر] نتپد، دست آن [گونه] شکست که [دیگر] نروید، پا آن [گونه] شکست که[دیگر]  نرود.  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "As to him whose eye Time has sewn up, it bends his back in such a way that he will never rise again; his heart aches in such a way that it will beat no more; his hand is broken in such a way that it will grow [together] no more; his foot is broken in such a way that it will walk no more. (Tafazzoli, 1972, pp. 213, 215)"
+   }
+  ]
+ },
+ {
+  "Code": "104000024",
+  "Sequence": 24,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "ضت‌ا‌ج س‌ت‌ ثآ‌صت ‌ب‌غج جغ ا‌گجا‌ا‌صت‌ ب‌خت‌ س‌ت‌ ئئفل‌ا‌خت‌ا‌ا‌ جغ فقفقثصت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "stōr mad ǰud-bār nē šawēd baxt mad spōxtan nē šāyēd. (Jamasp-Asana, 1913, pp.76-77)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "ستور آمده، بی‌بار نرود؛ بختِ آمده را نمی‌توان دور کرد. (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "A pack-animal has come and it will not go away without a load; fate has come and cannot be driven off. (Tafazzoli, 1972, p. 215)"
+   }
+  ]
+ },
+ {
+  "Code": "104000025",
+  "Sequence": 25,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "ی‌ا‌ا‌ ت‌ا‌ا‌ فل‌ا‌ا‌ صقثصقآ‌ی‌ ا‌ ا‌ضقغ فل‌ا‌ا‌ صقثشی‌ضت‌غآ‌ ظ‌ا‌ثه‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "nūn tan pad gāhūg ud nasā pad daxmagestān ēstēd. (Jamasp-Asana, 1913, p.77)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "اکنون تن در تابوت و نسا به دخمه قرار دارد.  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Now the body lies on its bier, and the corpse in the daxmagistān. (Tafazzoli, 1972, p. 215)"
+   }
+  ]
+ },
+ {
+  "Code": "104000026",
+  "Sequence": 26,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "ثآ‌ه‌ عط ثآ‌ت‌ی‌ ا# ت‌ا‌ئ ثآ‌ت‌ی‌ ثآ‌سصل‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ēn kū dūdag ō did dūdag gumēzēd. (Jamasp-Asana, 1913, p.77)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "این که دوده با دیگر دوده می‌آمیزد.  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "And so it happens that one family mixes with another family, (Tafazzoli, 1972, p. 215)"
+   }
+  ]
+ },
+ {
+  "Code": "104000027",
+  "Sequence": 27,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "چ‌ب‌ا‌ ا‌ فل‌جمقثآ‌ ا# غآ‌ت‌ع ت‌ا‌ئ ا‌گجا‌ا‌صت‌ ا‌ئفقثه‌ فقثآ‌ئ [ت‌ا‌ئ] فل‌ا‌ا‌ سثآ‌فقثآ‌ ع ا‌خقآ‌ا‌صت‌ ا‌ غآ‌غضت‌ی‌چ‌ غآ‌غضت‌ی‌صقثج صـت‌ا‌ا‌صت‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "xīr ud framān ō xwadāy did šawēd zan šōy [did] pad menišn ē gīrēd ud xwāstag-iz xwāstagdār āyēd. (Jamasp-Asana, 1913, p.77)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "مال و فرمان به دیگر خدای (=صاحب) شود، زن شوی [دیگری] در اندیشه گیرد و دارایی نیز به خواسته‌دار [و وارث] آید.  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "and the wealth and rule go to another lord, the wife thinks of [another] husband, and the property, too, comes to [another] proprietor. (Tafazzoli, 1972, p. 215)"
+   }
+  ]
+ },
+ {
+  "Code": "104000028",
+  "Sequence": 28,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "صقثآ‌ خقآ‌ت‌غی‌ ا‌ ت‌ا‌ا‌ ت‌ا‌ا‌صـقث ا‌ضقغ فل‌ا‌ا‌ صقآ‌غی‌ : ا‌فل‌فقثه‌ ی‌إب‌غ ا‌ ا‌ع فل‌ا‌ا‌ غشثشغجصقث % صت‌ثب‌ا‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "gyān ēw-tāg ud tan tanīhā nasā pad gyāg ī xwēš sag ud way pad hamēmālīh andar nišīnēd. (Jamasp-Asana, 1913, p.77)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "جان یکتا و تن تنها و نسا در جای خویش، سگ و پرنده به‌دشمنی [بر نسا] اندرنشیند. (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "The soul [remains] single and the body alone; and the corpse [lies] in its own place, and dogs and birds sit near it in rivalry. (Tafazzoli, 1972, p. 215)"
+   }
+  ]
+ },
+ {
+  "Code": "104000029",
+  "Sequence": 29,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "غم سصق ا‌ غم ی‌صق ا‌ غم غآ‌ت‌ع ا‌ غم ب‌ا‌ا‌ظ‌ ئنقآ‌فقث غآ‌فقثآ‌ت‌غ ا‌ غگخت‌ سنت‌غآ‌ فل‌جا‌ت‌ت‌ج‌صل‌ ثب‌ا‌غ فل‌ا‌ا‌ اجه‌ سغآ‌ صـت‌ا‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "ham meh ud ham keh ud ham xwadāy ud ham bandag driyōš mardōm ud āzād-mardān frōdtar-iz mard pad ōy mān āyēd. (Jamasp-Asana, 1913, p.77)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "هم بزرگتر و هم کوچکتر، هم خدای و هم بنده، [هم] درویش مردم و [هم] آزادمردان (=اشراف)، نیز فروتر مرد به آن خانه آید.  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Both the great and the low, the master and the slaves, the poor and the nobles, and even the lowest man come to the abode. (Tafazzoli, 1972, p. 215)"
+   }
+  ]
+ },
+ {
+  "Code": "104000030",
+  "Sequence": 30,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "ه‌‌ فل‌جمقثآ‌ غگخت ‌سنت‌غآ‌ فل‌ئئی‌ا‌ا‌ئ ا‌ ا‌چ‌ئج : خل‌ئج ب‌ا‌غ % ا# سثآ‌ا‌ئ ا‌ت‌غنقآ‌ئ چ‌صقآ‌ا‌ ة‌ ب‌ا‌ه‌ع ه‌‌ا‌ ه‌‌ غب‌صت‌ج ا‌نت‌ی‌ اخقآا‌‌ئ/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "az framān āzād-mardān brīnēnd ud wizīr ī abēr be andar ō mēnōg widārēnd čiyōn ān pus-ē kē az pidar wardag kunēnd. (Jamasp-Asana, 1913, p.77)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "از فرمان [خدا] برای آزادمردان ببُرند و داوری برتر را به مینو بگذارند، مانند آن پسری که از پدر دور کنند. (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "By the command [of the God] they (i.e. the gods) issue many decrees for the nobles, and cause them to pass to the spiritual world like a son who is abducted from his father. (Tafazzoli, 1972, p. 215)"
+   }
+  ]
+ },
+ {
+  "Code": "104000031",
+  "Sequence": 31,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "فل‌ا‌خل‌ ا# ا‌ت‌جئ : ثب جغصق ئئج غصت‌ثآ‌ا‌ئ چ‌ثآ‌ا‌ت‌ فل‌ا‌غج : ب‌ا‌إا‌ئ ی‌ا‌غ سه‌ ت‌ا‌ا‌ ا‌نل‌صت‌ ظ‌ا‌ثه‌ا‌صت‌ جا‌ب‌غآ‌ غئصت‌ا‌ا‌صت/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "frāz ō widarag ī dō rāh sar ānayēnd čīnwad puhl [ī] buland har čē tan warzīd ēstēd ruwān wēnēd. (Jamasp-Asana, 1913, p.77)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پیش به سوی گذری که آغاز دو راه [است]، هدایت کنند، [یعنی] چینود پل بلند؛ هر چه تن انجام داده است، روان ببیند.  (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "And they lead him towards a passage, which is the beginning of two paths, namely the lofty Činwat Bridge. Whatever the body has done, the soul thus sees. (Tafazzoli, 1972, p. 215)"
+   }
+  ]
+ },
+ {
+  "Code": "104000032",
+  "Sequence": 32,
+  "ChapterCode": "104000",
+  "Text": [
+   {
+    "Section": "فل‌نل‌فل‌ت‌ فل‌ا‌ا‌ فقثآ‌م ا‌ فقفـت‌صقث ا‌ جغشفقثآ‌/"
+   }
+  ],
+  "Transcription": [
+   {
+    "Section": "frazaft pad drōd ud šādīh ud rāmišn. (Jamasp-Asana, 1913, p.77)"
+   }
+  ],
+  "Translation": [
+   {
+    "Section": "پایان یافت به درود و شادی و رامش (گشتاسب و حاجي‌پور، 1398)"
+   }
+  ],
+  "EnTranslation": [
+   {
+    "Section": "Finished with praise and happiness and joy. (Tafazzoli, 1972, p. 215)"
+   }
+  ]
+ }
+]
