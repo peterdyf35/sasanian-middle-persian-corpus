@@ -53,16 +53,29 @@ Each paragraph object has:
   edition cited inside the section text
 - `Translation` — Persian translation (English too where the site has it)
 
-## ⚠️ The script text is NOT Unicode Pahlavi
+## ⚠️ The Book Pahlavi script text is NOT Unicode Pahlavi
 
-`Text` is rendered on the site with the Ham-dibirih font, which maps Pahlavi
-glyphs onto Arabic codepoints. Copying it yields garbled Arabic letters —
-those codepoints are **not** the text. The font's cmap carries only Arabic
+`Text` on Book Pahlavi lines is rendered on the site with the Ham-dibirih font
+(v1.00, 26 January 2004; `@font-face{font-family:Ham-dib2;src:url(/static/media/Ham-dib2.4e16593cf5561ea3c0a3.ttf)}`,
+applied via `.Pahlavi` / `.rtlDataPahlavi` / `p.right_align_pahlavi`, all RTL),
+which maps Pahlavi glyphs onto Arabic codepoints. Copying it yields garbled
+Arabic letters — those codepoints are **not** the text. The raw string is
+Arabic letters separated by ZWNJ (`U+200C`), with tatweel (`U+0640`) and
+`:` (`U+003A`) as the sentence divider. The font's cmap carries only Arabic
 glyph names, so there is no codepoint→sign table in the font itself.
 
 The decode path is statistical alignment of each line's `Text` against its own
 `Transcription` (same line, same order). Until that map is built and validated,
 use `Transcription` as the data and treat `Text` as raw font-mapped bytes.
+
+**Exception — Manichaean lines ARE real Unicode.** Manichaean `Text` uses
+genuine Manichaean codepoints (`U+10AC0`–`U+10AEF`, e.g. `𐫛` U+10ADB),
+rendered with `NotoSansManichaean-Regular`. Those lines can be read and
+processed directly as Unicode (ZWNJ separators included).
+
+`Text` coverage by group: Zoroastrian (group 1) 3,796/3,858 lines; Zand Avesta
+(group 2) only 3/97 lines (the site itself has almost no script text there);
+inscriptions (group 3) 152/152; Manichaean (group 5) 400/400. Total 4,351/4,507.
 
 ## Re-running the extraction
 
