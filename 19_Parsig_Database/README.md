@@ -73,9 +73,9 @@ genuine Manichaean codepoints (`U+10AC0`–`U+10AEF`, e.g. `𐫛` U+10ADB),
 rendered with `NotoSansManichaean-Regular`. Those lines can be read and
 processed directly as Unicode (ZWNJ separators included).
 
-`Text` coverage by group: Zoroastrian (group 1) 3,796/3,858 lines; Zand Avesta
+`Text` coverage by group: Zoroastrian (group 1) 3,796/3,858 lines; inscriptions
 (group 2) only 3/97 lines (the site itself has almost no script text there);
-inscriptions (group 3) 152/152; Manichaean (group 5) 400/400. Total 4,351/4,507.
+Zand Avesta (group 3) 152/152; Manichaean (group 5) 400/400. Total 4,351/4,507.
 
 ## Re-running the extraction
 
